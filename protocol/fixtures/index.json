@@ -1,0 +1,188 @@
+{
+    "protocolVersion": 2,
+    "generatedFrom": "tests/renderer/cases",
+    "cases": [
+        {
+            "id": "asset-path-denied",
+            "runs": 1,
+            "source": "cases/asset-path-denied.json"
+        },
+        {
+            "id": "asset-url-and-path-denied",
+            "runs": 1,
+            "source": "cases/asset-url-and-path-denied.json"
+        },
+        {
+            "id": "assets",
+            "runs": 3,
+            "source": "cases/assets.json"
+        },
+        {
+            "id": "data-not-strict-json",
+            "runs": 1,
+            "source": "cases/data-not-strict-json.json"
+        },
+        {
+            "id": "data-schema-refused",
+            "runs": 1,
+            "source": "cases/data-schema-refused.json"
+        },
+        {
+            "id": "document-formats",
+            "runs": 4,
+            "source": "cases/document-formats.json"
+        },
+        {
+            "id": "expression-unknown-function",
+            "runs": 1,
+            "source": "cases/expression-unknown-function.json"
+        },
+        {
+            "id": "fonts",
+            "runs": 6,
+            "source": "cases/fonts.json"
+        },
+        {
+            "id": "house-styles",
+            "runs": 1,
+            "source": "cases/house-styles.json"
+        },
+        {
+            "id": "intl",
+            "runs": 5,
+            "source": "cases/intl.json"
+        },
+        {
+            "id": "invoice",
+            "runs": 38,
+            "source": "cases/invoice.json"
+        },
+        {
+            "id": "iso20022-camt053",
+            "runs": 1,
+            "source": "cases/iso20022-camt053.json"
+        },
+        {
+            "id": "iso20022-pain001",
+            "runs": 1,
+            "source": "cases/iso20022-pain001.json"
+        },
+        {
+            "id": "iso20022-pain008",
+            "runs": 1,
+            "source": "cases/iso20022-pain008.json"
+        },
+        {
+            "id": "iso20022-refused-mapping",
+            "runs": 1,
+            "source": "cases/iso20022-refused-mapping.json"
+        },
+        {
+            "id": "iso20022-refused-value",
+            "runs": 1,
+            "source": "cases/iso20022-refused-value.json"
+        },
+        {
+            "id": "json-format",
+            "runs": 1,
+            "source": "cases/json-format.json"
+        },
+        {
+            "id": "label-cpcl",
+            "runs": 2,
+            "source": "cases/label-cpcl.json"
+        },
+        {
+            "id": "label-dymo-unknown-roll",
+            "runs": 1,
+            "source": "cases/label-dymo-unknown-roll.json"
+        },
+        {
+            "id": "label-dymo",
+            "runs": 1,
+            "source": "cases/label-dymo.json"
+        },
+        {
+            "id": "label-epl2",
+            "runs": 4,
+            "source": "cases/label-epl2.json"
+        },
+        {
+            "id": "label-tspl-no-font",
+            "runs": 1,
+            "source": "cases/label-tspl-no-font.json"
+        },
+        {
+            "id": "label-tspl",
+            "runs": 2,
+            "source": "cases/label-tspl.json"
+        },
+        {
+            "id": "label-zpl-no-font",
+            "runs": 1,
+            "source": "cases/label-zpl-no-font.json"
+        },
+        {
+            "id": "label-zpl",
+            "runs": 3,
+            "source": "cases/label-zpl.json"
+        },
+        {
+            "id": "model3d-prc-wrong-header",
+            "runs": 1,
+            "source": "cases/model3d-prc-wrong-header.json"
+        },
+        {
+            "id": "model3d-prc",
+            "runs": 2,
+            "source": "cases/model3d-prc.json"
+        },
+        {
+            "id": "model3d-u3d-wrong-header",
+            "runs": 1,
+            "source": "cases/model3d-u3d-wrong-header.json"
+        },
+        {
+            "id": "model3d-u3d",
+            "runs": 2,
+            "source": "cases/model3d-u3d.json"
+        },
+        {
+            "id": "notes",
+            "runs": 2,
+            "source": "cases/notes.json"
+        },
+        {
+            "id": "peppol-invoice",
+            "runs": 1,
+            "source": "cases/peppol-invoice.json"
+        },
+        {
+            "id": "receipt-escpos",
+            "runs": 5,
+            "source": "cases/receipt-escpos.json"
+        },
+        {
+            "id": "template-not-strict-json",
+            "runs": 1,
+            "source": "cases/template-not-strict-json.json"
+        },
+        {
+            "id": "template-schema-refused",
+            "runs": 1,
+            "source": "cases/template-schema-refused.json"
+        },
+        {
+            "id": "template-version-refused",
+            "runs": 1,
+            "source": "cases/template-version-refused.json"
+        }
+    ],
+    "totals": {
+        "cases": 35,
+        "runs": 100,
+        "wire": 73,
+        "refusals": 14,
+        "engineOnly": 13
+    }
+}

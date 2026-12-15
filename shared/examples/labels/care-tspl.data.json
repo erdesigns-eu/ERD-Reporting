@@ -1,0 +1,12 @@
+{
+  "care": {
+    "brand": "ATELIER NOORD",
+    "size": "M",
+    "origin": "Portugal",
+    "url": "https://example.invalid/care/8823",
+    "composition_1": "80% merino wool",
+    "composition_2": "20% polyamide",
+    "instructions_1": "Hand wash 30C",
+    "instructions_2": "Do not tumble dry"
+  }
+}

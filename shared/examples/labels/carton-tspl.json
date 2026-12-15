@@ -1,0 +1,154 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "carton-tspl",
+    "name": "Carton label",
+    "description": "A 4 x 3 inch TSPL label at 8 dots/mm: supplier, part number and quantity above a Code 128 of the part, with the digits repeated in a monospace face beneath it."
+  },
+  "target": {
+    "kind": "label",
+    "language": "tspl",
+    "density": 8,
+    "darkness": 8,
+    "media": {
+      "width": 101.6,
+      "height": 76.2,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 288.0,
+      "height": 216.0,
+      "elements": [
+        {
+          "id": "supplier",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 14.1732,
+            "y": 11.3386,
+            "width": 257.9528,
+            "height": 19.8425
+          },
+          "expression": "carton.supplier",
+          "bold": true
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.4,
+          "frame": {
+            "x": 14.1732,
+            "y": 34.0157,
+            "width": 257.9528,
+            "height": 2.8346
+          }
+        },
+        {
+          "id": "part-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "PART",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 45.3543,
+            "width": 127.5591,
+            "height": 14.1732
+          },
+          "bold": true
+        },
+        {
+          "id": "part",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 59.5276,
+            "width": 127.5591,
+            "height": 22.6772
+          },
+          "expression": "carton.part"
+        },
+        {
+          "id": "qty-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "QUANTITY",
+          "size": 7,
+          "frame": {
+            "x": 147.4016,
+            "y": 45.3543,
+            "width": 124.7244,
+            "height": 14.1732
+          },
+          "bold": true
+        },
+        {
+          "id": "qty",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 147.4016,
+            "y": 59.5276,
+            "width": 124.7244,
+            "height": 22.6772
+          },
+          "expression": "carton.quantity"
+        },
+        {
+          "id": "desc",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 14.1732,
+            "y": 90.7087,
+            "width": 257.9528,
+            "height": 19.8425
+          },
+          "expression": "carton.description"
+        },
+        {
+          "id": "code",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "carton.part",
+          "frame": {
+            "x": 14.1732,
+            "y": 119.0551,
+            "width": 257.9528,
+            "height": 62.3622
+          }
+        },
+        {
+          "id": "code-text",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 9,
+          "frame": {
+            "x": 14.1732,
+            "y": 187.0866,
+            "width": 257.9528,
+            "height": 19.8425
+          },
+          "expression": "carton.part"
+        }
+      ]
+    }
+  ]
+}

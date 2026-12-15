@@ -1,0 +1,125 @@
+{
+    "protocolVersion": 2,
+    "case": "label-dymo-unknown-roll",
+    "name": "A DYMO roll the catalogue does not carry is refused, not guessed at",
+    "source": "tests/renderer/cases/label-dymo-unknown-roll.json",
+    "runs": [
+        {
+            "id": "label-dymo-unknown-roll/0",
+            "name": "dymo: an unknown SKU leaves nothing to lay the design out on",
+            "format": "dymo",
+            "request": {
+                "format": "dymo",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "label-dymo-unknown-roll",
+                        "name": "Label (DYMO, unknown roll)"
+                    },
+                    "target": {
+                        "kind": "label",
+                        "language": "dymo",
+                        "media": {
+                            "sku": "not-a-roll"
+                        }
+                    },
+                    "pages": [
+                        {
+                            "id": "label",
+                            "width": 284.16,
+                            "height": 595.2,
+                            "margins": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "elements": [
+                                {
+                                    "id": "heading",
+                                    "kind": "text",
+                                    "text": "DELIVER TO",
+                                    "font": "Arimo",
+                                    "size": 10,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 17,
+                                        "width": 250,
+                                        "height": 14
+                                    }
+                                },
+                                {
+                                    "id": "name",
+                                    "kind": "text",
+                                    "text": "Ernst Reidinga",
+                                    "font": "Arimo",
+                                    "size": 13,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 34,
+                                        "width": 250,
+                                        "height": 18
+                                    }
+                                },
+                                {
+                                    "id": "town",
+                                    "kind": "text",
+                                    "text": "Groningen",
+                                    "font": "Arimo",
+                                    "size": 11,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 54,
+                                        "width": 250,
+                                        "height": 15
+                                    }
+                                },
+                                {
+                                    "id": "rule",
+                                    "kind": "line",
+                                    "direction": "horizontal",
+                                    "thickness": 1,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 76,
+                                        "width": 250,
+                                        "height": 2
+                                    }
+                                },
+                                {
+                                    "id": "code",
+                                    "kind": "text",
+                                    "text": "ERD1234567890",
+                                    "font": "Cousine",
+                                    "size": 9,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 86,
+                                        "width": 250,
+                                        "height": 12
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 1013,
+                "sha256": "cff0a76ba023e199db695603c0e9cfdb83d8d12a87131163dbcd3e4f883c7a96",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":943,\"data\":2},\"format\":\"dymo\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 3,
+                "code": "ETEMPLATE_TARGET",
+                "category": "invalid_template"
+            }
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "invoice",
+    "category": "Business",
+    "name": "Invoice",
+    "description": "A banded A4 invoice: letterhead, addressee and column headers repeat from the page header, line items paginate in the detail band, and the totals block flows in the report footer after the last line."
+  },
+  {
+    "slug": "quotation",
+    "category": "Business",
+    "name": "Quotation",
+    "description": "An A4 quotation: letterhead and addressee in the page header, one detail row per quoted line, and a totals block with discount, VAT, terms and a signature line in the report footer."
+  },
+  {
+    "slug": "purchase-order",
+    "category": "Business",
+    "name": "Purchase order",
+    "description": "An A4 purchase order: supplier and ship-to blocks in the page header, article rows in the detail band, and subtotal, shipping, VAT and conditions in the report footer."
+  },
+  {
+    "slug": "account-statement",
+    "category": "Business",
+    "name": "Account statement",
+    "description": "An A4 account statement grouped by month: a group header per month, one detail row per movement with a running balance, and a month total in the group footer (summary.runningSum)."
+  },
+  {
+    "slug": "delivery-note",
+    "category": "Logistics",
+    "name": "Delivery note",
+    "description": "An A4 delivery note with a Code 128 tracking barcode: recipient and shipment details in the page header, ordered against shipped quantities per line, and package summary with signature lines in the report footer."
+  },
+  {
+    "slug": "shipping-label",
+    "category": "Logistics",
+    "name": "Shipping label",
+    "description": "A 4 × 6 inch shipping label with fixed page elements only: sender and recipient blocks, a routing box, a Code 128 tracking barcode and a QR code."
+  },
+  {
+    "slug": "price-list",
+    "category": "Catalogue",
+    "name": "Price list",
+    "description": "An A4 price list grouped by product category: the group header band opens each category, the detail band lists its articles, and the report footer carries the conditions. Shows groupExpression and keepWithNext."
+  },
+  {
+    "slug": "timesheet",
+    "category": "Human resources",
+    "name": "Timesheet",
+    "description": "An A4 timesheet grouped by ISO week: entries in the detail band, a running total per week in the group footer (summary.runningSum), and totals with signature lines in the report footer."
+  },
+  {
+    "slug": "sales-summary",
+    "category": "Analytics",
+    "name": "Sales summary",
+    "description": "A landscape A4 management summary: key figures, a bar chart of revenue by month and a donut of revenue by channel in the report header, and a top-products detail band."
+  }
+]

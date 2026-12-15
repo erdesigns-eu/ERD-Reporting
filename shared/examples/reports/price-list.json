@@ -1,0 +1,419 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "price-list",
+    "name": "Price list",
+    "description": "An A4 price list grouped by product category: the group header band opens each category, the detail band lists its articles, and the report footer carries the conditions. Shows groupExpression and keepWithNext."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 18,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 9,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 9,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 9
+    },
+    {
+      "id": "house-text",
+      "size": 8
+    },
+    {
+      "id": "house-footer",
+      "size": 9,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "subtitle-11-bold",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "minimum-quantity",
+      "condition": "row.minimumQuantity > 1",
+      "formatting": {
+        "color": "#b54708"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 112,
+          "elements": [
+            {
+              "id": "head-logo",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 40,
+                "height": 40
+              }
+            },
+            {
+              "id": "head-title",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.name, ' price list')",
+              "frame": {
+                "x": 98,
+                "y": 28,
+                "width": 352.0,
+                "height": 26
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "head-valid",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Valid from ', format.date(priceList.validFrom, 'long'), '  ·  prices in ', priceList.currency, ' excluding VAT')",
+              "frame": {
+                "x": 98,
+                "y": 56,
+                "width": 400,
+                "height": 12
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "head-version",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Edition ', priceList.edition)",
+              "frame": {
+                "x": 447,
+                "y": 68,
+                "width": 100,
+                "height": 12
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "head-rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 80,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "head-col-sku",
+              "kind": "text",
+              "text": "Article",
+              "frame": {
+                "x": 48,
+                "y": 88,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-desc",
+              "kind": "text",
+              "text": "Description",
+              "frame": {
+                "x": 144,
+                "y": 88,
+                "width": 230,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-unit",
+              "kind": "text",
+              "text": "Unit",
+              "frame": {
+                "x": 380,
+                "y": 88,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-price",
+              "kind": "text",
+              "text": "List price",
+              "frame": {
+                "x": 436,
+                "y": 88,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-moq",
+              "kind": "text",
+              "text": "Min. qty",
+              "frame": {
+                "x": 502,
+                "y": 88,
+                "width": 45,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-rule-bottom",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 106,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "category",
+          "kind": "groupHeader",
+          "height": 26,
+          "groupExpression": "row.category",
+          "groupSortOrder": "none",
+          "keepWithNext": true,
+          "elements": [
+            {
+              "id": "category-name",
+              "kind": "text",
+              "text": "",
+              "expression": "row.category",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 400,
+                "height": 16
+              },
+              "styleName": "subtitle-11-bold"
+            }
+          ]
+        },
+        {
+          "id": "article",
+          "kind": "detail",
+          "height": 16,
+          "dataSource": "articles",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "article-sku",
+              "kind": "text",
+              "text": "",
+              "expression": "row.sku",
+              "frame": {
+                "x": 48,
+                "y": 1,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "article-description",
+              "kind": "text",
+              "text": "",
+              "expression": "row.description",
+              "frame": {
+                "x": 144,
+                "y": 1,
+                "width": 230,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "article-unit",
+              "kind": "text",
+              "text": "",
+              "expression": "row.unit",
+              "frame": {
+                "x": 380,
+                "y": 1,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "article-price",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.price, priceList.currency)",
+              "frame": {
+                "x": 436,
+                "y": 1,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "article-moq",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(row.minimumQuantity)",
+              "frame": {
+                "x": 502,
+                "y": 1,
+                "width": 45,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "minimum-quantity"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "category-end",
+          "kind": "groupFooter",
+          "height": 12,
+          "elements": [
+            {
+              "id": "category-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 6,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "kind": "reportFooter",
+          "height": 60,
+          "elements": [
+            {
+              "id": "closing-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 10,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "closing-1",
+              "kind": "text",
+              "text": "Prices are per unit, excluding VAT and shipping, and may change without notice.",
+              "frame": {
+                "x": 48,
+                "y": 20,
+                "width": 499,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "closing-2",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Orders: ', company.email, '  ·  ', company.phone)",
+              "frame": {
+                "x": 48,
+                "y": 34,
+                "width": 499,
+                "height": 12
+              },
+              "styleName": "house-text"
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "canGrow": false,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

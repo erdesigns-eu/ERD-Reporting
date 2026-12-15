@@ -1,0 +1,372 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "account-statement",
+    "name": "Account statement",
+    "description": "An A4 account statement grouped by month: a group header per month, one detail row per movement with a running balance, and a month total in the group footer (summary.runningSum)."
+  },
+  "target": { "kind": "paper" },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 10
+    },
+    {
+      "id": "house-total",
+      "size": 10
+    },
+    {
+      "id": "house-footer",
+      "size": 10,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "negative-amount",
+      "condition": "row.amount < 0",
+      "formatting": {
+        "color": "#b42318"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 102,
+          "elements": [
+            {
+              "id": "statement-title",
+              "kind": "text",
+              "text": "Account statement",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 300,
+                "height": 22
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "account-line",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(account.holder, '  ·  ', account.iban)",
+              "frame": {
+                "x": 48,
+                "y": 54,
+                "width": 340,
+                "height": 14
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "period",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.date(period.from), ' – ', format.date(period.to))",
+              "frame": {
+                "x": 396,
+                "y": 54,
+                "width": 151,
+                "height": 14
+              },
+              "styleName": "house-subtitle",
+              "zIndex": 1
+            },
+            {
+              "id": "col-date",
+              "kind": "text",
+              "text": "Date",
+              "frame": {
+                "x": 48,
+                "y": 78,
+                "width": 72,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-counterparty",
+              "kind": "text",
+              "text": "Counterparty",
+              "frame": {
+                "x": 128,
+                "y": 78,
+                "width": 204,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-reference",
+              "kind": "text",
+              "text": "Ref",
+              "frame": {
+                "x": 336,
+                "y": 78,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-amount",
+              "kind": "text",
+              "text": "Amount",
+              "frame": {
+                "x": 400,
+                "y": 78,
+                "width": 68,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-balance",
+              "kind": "text",
+              "text": "Balance",
+              "frame": {
+                "x": 472,
+                "y": 78,
+                "width": 75,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 96,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "month-header",
+          "kind": "groupHeader",
+          "height": 24,
+          "groupExpression": "row.month",
+          "groupSortOrder": "none",
+          "keepWithNext": true,
+          "elements": [
+            {
+              "id": "month-label",
+              "kind": "text",
+              "text": "",
+              "expression": "row.month",
+              "frame": {
+                "x": 48,
+                "y": 6,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-subtitle"
+            }
+          ]
+        },
+        {
+          "id": "movement",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "movements",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "booked-on",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(row.bookedOn)",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 72,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "counterparty",
+              "kind": "text",
+              "text": "",
+              "expression": "row.counterparty",
+              "frame": {
+                "x": 128,
+                "y": 2,
+                "width": 204,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "reference",
+              "kind": "text",
+              "text": "",
+              "expression": "coalesce(row.reference, '—')",
+              "frame": {
+                "x": 336,
+                "y": 2,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "amount",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.amount, account.currency)",
+              "frame": {
+                "x": 400,
+                "y": 2,
+                "width": 68,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "negative-amount"
+                }
+              ]
+            },
+            {
+              "id": "balance",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(summary.runningSum(row.amount), account.currency)",
+              "summary": {
+                "running": "group"
+              },
+              "frame": {
+                "x": 472,
+                "y": 2,
+                "width": 75,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            }
+          ]
+        },
+        {
+          "id": "month-footer",
+          "kind": "groupFooter",
+          "height": 22,
+          "elements": [
+            {
+              "id": "month-total-label",
+              "kind": "text",
+              "text": "Month total",
+              "frame": {
+                "x": 376,
+                "y": 4,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "month-total",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(summary.runningSum(row.amount), account.currency)",
+              "summary": {
+                "running": "group"
+              },
+              "frame": {
+                "x": 464,
+                "y": 4,
+                "width": 83,
+                "height": 14
+              },
+              "styleName": "house-total"
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber())",
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            },
+            {
+              "id": "footer-count",
+              "kind": "pageCount",
+              "text": "",
+              "expression": "concat('of ', report.pageCount())",
+              "frame": {
+                "x": 470,
+                "y": 12,
+                "width": 77,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

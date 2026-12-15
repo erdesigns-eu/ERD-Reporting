@@ -1,0 +1,221 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "dymo-shipping",
+    "name": "Shipping (LabelWriter 5XL)",
+    "description": "A DYMO S0904980 roll, 104 x 159 mm: carrier, recipient and sender blocks above a Code 128 of the tracking number. A DYMO label names its roll by SKU and the printer reads the length from the roll itself."
+  },
+  "target": {
+    "kind": "label",
+    "language": "dymo",
+    "media": {
+      "sku": "S0904980"
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 288.0,
+      "height": 432.0,
+      "elements": [
+        {
+          "id": "carrier",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 13,
+          "frame": {
+            "x": 14.1732,
+            "y": 14.1732,
+            "width": 259.6535,
+            "height": 25.5118
+          },
+          "expression": "parcel.carrier",
+          "bold": true
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.4,
+          "frame": {
+            "x": 14.1732,
+            "y": 45.3543,
+            "width": 259.6535,
+            "height": 2.8346
+          }
+        },
+        {
+          "id": "to-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "DELIVER TO",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 56.6929,
+            "width": 259.6535,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "to-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.recipient_1",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 76.5354,
+            "width": 259.6535,
+            "height": 21.2598
+          }
+        },
+        {
+          "id": "to-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.recipient_2",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 97.7953,
+            "width": 259.6535,
+            "height": 21.2598
+          }
+        },
+        {
+          "id": "to-3",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.recipient_3",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 119.0551,
+            "width": 259.6535,
+            "height": 21.2598
+          }
+        },
+        {
+          "id": "to-4",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.recipient_4",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 140.315,
+            "width": 259.6535,
+            "height": 21.2598
+          }
+        },
+        {
+          "id": "from-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SENDER",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 170.0787,
+            "width": 259.6535,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "from-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.sender_1",
+          "size": 8,
+          "frame": {
+            "x": 14.1732,
+            "y": 187.0866,
+            "width": 259.6535,
+            "height": 15.5906
+          }
+        },
+        {
+          "id": "from-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.sender_2",
+          "size": 8,
+          "frame": {
+            "x": 14.1732,
+            "y": 202.6772,
+            "width": 259.6535,
+            "height": 15.5906
+          }
+        },
+        {
+          "id": "from-3",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "parcel.sender_3",
+          "size": 8,
+          "frame": {
+            "x": 14.1732,
+            "y": 218.2677,
+            "width": 259.6535,
+            "height": 15.5906
+          }
+        },
+        {
+          "id": "tracking",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "parcel.tracking",
+          "frame": {
+            "x": 14.1732,
+            "y": 255.1181,
+            "width": 259.6535,
+            "height": 102.0472
+          }
+        },
+        {
+          "id": "tracking-text",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 14.1732,
+            "y": 362.8346,
+            "width": 259.6535,
+            "height": 25.5118
+          },
+          "expression": "parcel.tracking"
+        },
+        {
+          "id": "service",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 9,
+          "frame": {
+            "x": 14.1732,
+            "y": 394.0157,
+            "width": 259.6535,
+            "height": 22.6772
+          },
+          "expression": "parcel.service",
+          "bold": true
+        }
+      ]
+    }
+  ]
+}

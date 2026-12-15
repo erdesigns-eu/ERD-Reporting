@@ -1,0 +1,110 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "asset-tag",
+    "name": "Asset tag",
+    "description": "A 50 x 25 mm ZPL tag at 8 dots/mm: a QR the printer generates beside the asset number and its owner, and a fixed line of text that needs no quoting because it is a literal."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "darkness": 20,
+    "media": {
+      "width": 50,
+      "height": 25,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 141.732,
+      "height": 70.866,
+      "elements": [
+        {
+          "id": "qr",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "text": "",
+          "expression": "asset.id",
+          "frame": {
+            "x": 5.6693,
+            "y": 8.5039,
+            "width": 48.189,
+            "height": 48.189
+          }
+        },
+        {
+          "id": "owner",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "ERDesigns BV",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 59.5276,
+            "y": 8.5039,
+            "width": 76.5354,
+            "height": 8.1496
+          }
+        },
+        {
+          "id": "id",
+          "kind": "text",
+          "text": "",
+          "expression": "asset.id",
+          "font": "Cousine",
+          "size": 11,
+          "frame": {
+            "x": 59.5276,
+            "y": 18.4252,
+            "width": 76.5354,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "asset.name",
+          "size": 8,
+          "frame": {
+            "x": 59.5276,
+            "y": 31.1811,
+            "width": 76.5354,
+            "height": 8.1496
+          }
+        },
+        {
+          "id": "notice",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "Property of ERDesigns",
+          "size": 6,
+          "frame": {
+            "x": 59.5276,
+            "y": 49.6063,
+            "width": 76.5354,
+            "height": 7.0866
+          }
+        },
+        {
+          "id": "notice-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "Do not remove",
+          "size": 6,
+          "frame": {
+            "x": 59.5276,
+            "y": 56.6929,
+            "width": 76.5354,
+            "height": 7.0866
+          }
+        }
+      ]
+    }
+  ]
+}

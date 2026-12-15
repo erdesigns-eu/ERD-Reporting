@@ -1,0 +1,853 @@
+{
+  "account": {
+    "holder": "Nordwind Logistiek BV",
+    "iban": "NL91 ABNA 0417 1643 00",
+    "currency": "EUR"
+  },
+  "period": {
+    "from": "2025-11-01",
+    "to": "2026-08-31"
+  },
+  "movements": [
+    {
+      "bookedOn": "2025-11-01",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8003",
+      "amount": -280.25,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-02",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -192.25,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-05",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -73.75,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-08",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8012",
+      "amount": -208.5,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-13",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8019",
+      "amount": -569.75,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-14",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8026",
+      "amount": -323.0,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-17",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8027",
+      "amount": -184.25,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-18",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -202.0,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-19",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8037",
+      "amount": -605.5,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-20",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -113.75,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-25",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8046",
+      "amount": 674.75,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-11-27",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8050",
+      "amount": -452.25,
+      "month": "November 2025"
+    },
+    {
+      "bookedOn": "2025-12-01",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8054",
+      "amount": -592.75,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-05",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8062",
+      "amount": -242.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-08",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8070",
+      "amount": 1105.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-09",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8074",
+      "amount": -490.75,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-12",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8082",
+      "amount": -129.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-13",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8087",
+      "amount": -500.25,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-14",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8088",
+      "amount": -586.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-15",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8093",
+      "amount": -51.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-16",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8097",
+      "amount": -167.25,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-21",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8100",
+      "amount": 345.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-24",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8107",
+      "amount": -532.5,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2025-12-26",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -484.25,
+      "month": "December 2025"
+    },
+    {
+      "bookedOn": "2026-01-01",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8122",
+      "amount": -127.0,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-02",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8124",
+      "amount": 1143.25,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-04",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -389.5,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-08",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -155.5,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-11",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8141",
+      "amount": 624.25,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-15",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8146",
+      "amount": -239.25,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-16",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8150",
+      "amount": 1198.75,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-18",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8151",
+      "amount": 848.0,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-19",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8152",
+      "amount": -208.0,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-20",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8159",
+      "amount": -631.75,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-24",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8160",
+      "amount": -91.75,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-01-25",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8161",
+      "amount": -178.75,
+      "month": "January 2026"
+    },
+    {
+      "bookedOn": "2026-02-01",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8164",
+      "amount": -308.75,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-02",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8169",
+      "amount": -315.0,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-03",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8176",
+      "amount": -158.75,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-06",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -371.75,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-07",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8188",
+      "amount": -563.5,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-08",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8190",
+      "amount": -521.5,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-11",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8198",
+      "amount": -306.75,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-12",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8200",
+      "amount": -100.0,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-15",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8202",
+      "amount": -408.75,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-17",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -44.0,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-18",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8212",
+      "amount": -36.25,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-02-23",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8215",
+      "amount": -621.5,
+      "month": "February 2026"
+    },
+    {
+      "bookedOn": "2026-03-04",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8222",
+      "amount": -113.25,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-05",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8228",
+      "amount": -452.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-06",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8232",
+      "amount": 570.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-10",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8235",
+      "amount": -547.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-16",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8237",
+      "amount": -126.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-18",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8242",
+      "amount": -606.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-19",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -226.5,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-20",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8245",
+      "amount": -603.0,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-22",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -258.75,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-23",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8258",
+      "amount": -242.25,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-24",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8259",
+      "amount": -530.75,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-03-26",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8264",
+      "amount": -454.75,
+      "month": "March 2026"
+    },
+    {
+      "bookedOn": "2026-04-01",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8265",
+      "amount": -219.0,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-02",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8271",
+      "amount": -16.0,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-06",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8276",
+      "amount": -228.0,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-10",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8277",
+      "amount": -169.0,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-11",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8280",
+      "amount": -241.75,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-12",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -364.5,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-14",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8284",
+      "amount": -528.5,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-16",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8291",
+      "amount": -558.25,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-18",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8294",
+      "amount": -422.75,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-20",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -500.5,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-22",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -496.0,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-04-27",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -64.75,
+      "month": "April 2026"
+    },
+    {
+      "bookedOn": "2026-05-01",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8313",
+      "amount": 620.25,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-02",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8316",
+      "amount": -466.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-05",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -343.5,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-06",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8321",
+      "amount": -450.25,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-08",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8328",
+      "amount": 1182.25,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-12",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8335",
+      "amount": -234.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-14",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8341",
+      "amount": -450.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-19",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8344",
+      "amount": 329.0,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-20",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8349",
+      "amount": -526.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-22",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8354",
+      "amount": 1116.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-24",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8359",
+      "amount": 840.0,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-05-25",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8366",
+      "amount": -23.75,
+      "month": "May 2026"
+    },
+    {
+      "bookedOn": "2026-06-02",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8370",
+      "amount": -299.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-05",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8373",
+      "amount": -532.5,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-10",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -212.5,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-11",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8376",
+      "amount": -255.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-13",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8382",
+      "amount": 402.75,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-16",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8388",
+      "amount": 896.75,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-18",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8391",
+      "amount": 232.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-19",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8396",
+      "amount": 852.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-20",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8397",
+      "amount": -332.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-22",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8404",
+      "amount": 986.0,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-23",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8410",
+      "amount": -596.5,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-06-24",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -78.25,
+      "month": "June 2026"
+    },
+    {
+      "bookedOn": "2026-07-03",
+      "counterparty": "Elektro Groothandel Zuid",
+      "reference": "EG-8421",
+      "amount": -473.5,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-04",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -369.25,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-05",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8429",
+      "amount": 936.0,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-07",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8437",
+      "amount": 333.0,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-08",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8444",
+      "amount": -33.75,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-11",
+      "counterparty": "Belastingdienst",
+      "reference": null,
+      "amount": -563.25,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-12",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8451",
+      "amount": -47.25,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-13",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8454",
+      "amount": -487.0,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-16",
+      "counterparty": "Noordzee Datacenter BV",
+      "reference": "ND-8455",
+      "amount": -534.0,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-17",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8456",
+      "amount": -606.25,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-20",
+      "counterparty": "Kamer van Koophandel",
+      "reference": null,
+      "amount": -371.25,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-07-25",
+      "counterparty": "Meridian Controls Ltd",
+      "reference": "PO-8467",
+      "amount": 275.75,
+      "month": "July 2026"
+    },
+    {
+      "bookedOn": "2026-08-04",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8469",
+      "amount": -415.0,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-07",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8470",
+      "amount": 1257.75,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-08",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8471",
+      "amount": 273.0,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-09",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8472",
+      "amount": -506.25,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-10",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8473",
+      "amount": -260.0,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-12",
+      "counterparty": "Maas Verzekeringen",
+      "reference": "MV-8474",
+      "amount": -150.75,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-16",
+      "counterparty": "Stadswarmte Rotterdam",
+      "reference": "SW-8481",
+      "amount": -418.25,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-17",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8482",
+      "amount": -183.0,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-22",
+      "counterparty": "Van Dijk Techniek",
+      "reference": "INV-8488",
+      "amount": -349.0,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-24",
+      "counterparty": "Havenbedrijf Rotterdam",
+      "reference": "HR-8494",
+      "amount": -222.75,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-26",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8501",
+      "amount": 963.75,
+      "month": "August 2026"
+    },
+    {
+      "bookedOn": "2026-08-27",
+      "counterparty": "Fjord Sensor AS",
+      "reference": "FS-8508",
+      "amount": 900.0,
+      "month": "August 2026"
+    }
+  ]
+}

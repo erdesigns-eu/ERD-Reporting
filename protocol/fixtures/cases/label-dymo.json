@@ -1,0 +1,140 @@
+{
+    "protocolVersion": 2,
+    "case": "label-dymo",
+    "name": "A DYMO job names its roll, and every line is a whole number of bytes",
+    "source": "tests/renderer/cases/label-dymo.json",
+    "runs": [
+        {
+            "id": "label-dymo/0",
+            "name": "dymo: the roll's printable extent plus its 5.59 mm lead-in (66 blank lines), framed as one job of one label",
+            "format": "dymo",
+            "request": {
+                "format": "dymo",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "label-dymo",
+                        "name": "Label (DYMO)"
+                    },
+                    "target": {
+                        "kind": "label",
+                        "language": "dymo",
+                        "media": {
+                            "sku": "2166659"
+                        }
+                    },
+                    "pages": [
+                        {
+                            "id": "label",
+                            "width": 284.16,
+                            "height": 595.2,
+                            "margins": {
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "elements": [
+                                {
+                                    "id": "heading",
+                                    "kind": "text",
+                                    "text": "DELIVER TO",
+                                    "font": "Arimo",
+                                    "size": 10,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 17,
+                                        "width": 250,
+                                        "height": 14
+                                    }
+                                },
+                                {
+                                    "id": "name",
+                                    "kind": "text",
+                                    "text": "Ernst Reidinga",
+                                    "font": "Arimo",
+                                    "size": 13,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 34,
+                                        "width": 250,
+                                        "height": 18
+                                    }
+                                },
+                                {
+                                    "id": "town",
+                                    "kind": "text",
+                                    "text": "Groningen",
+                                    "font": "Arimo",
+                                    "size": 11,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 54,
+                                        "width": 250,
+                                        "height": 15
+                                    }
+                                },
+                                {
+                                    "id": "rule",
+                                    "kind": "line",
+                                    "direction": "horizontal",
+                                    "thickness": 1,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 76,
+                                        "width": 250,
+                                        "height": 2
+                                    }
+                                },
+                                {
+                                    "id": "code",
+                                    "kind": "text",
+                                    "text": "ERD1234567890",
+                                    "font": "Cousine",
+                                    "size": 9,
+                                    "frame": {
+                                        "x": 17,
+                                        "y": 86,
+                                        "width": 250,
+                                        "height": 12
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 983,
+                "sha256": "ed9d659016797cae7f02996873b5b5bfed97f3173ed56ffb659fdb6054e0738a",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":913,\"data\":2},\"format\":\"dymo\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "label_target": {
+                    "dots_per_mm": 11.811024,
+                    "media_width_mm": 102.023333,
+                    "media_height_mm": 209.973333
+                },
+                "job_contains": [
+                    "\u001bs",
+                    "\u001bn",
+                    "\u001bD",
+                    "\u001bE",
+                    "\u001bQ"
+                ],
+                "dymo": {
+                    "lines": 2546,
+                    "dots": 1184
+                }
+            }
+        }
+    ]
+}

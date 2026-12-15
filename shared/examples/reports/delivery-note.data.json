@@ -1,0 +1,78 @@
+{
+  "company": {
+    "name": "Elektro Groothandel Zuid",
+    "addressLine1": "Industrieweg 88",
+    "postcode": "5651 GH",
+    "city": "Eindhoven",
+    "email": "logistiek@egz.example",
+    "phone": "+31 40 555 0192"
+  },
+  "delivery": {
+    "number": "DN-26-30871",
+    "orderNumber": "PO-26-01184",
+    "shippedOn": "2026-09-18",
+    "carrier": "PostNL Cargo",
+    "trackingNumber": "3SEGZ4418827601",
+    "packages": 3,
+    "packaging": "europallet box",
+    "grossWeightKg": 142.6
+  },
+  "recipient": {
+    "name": "Meridian Controls - Goods in",
+    "addressLine1": "Unit 4, Parkway Works",
+    "postcode": "S9 2BL",
+    "city": "Sheffield",
+    "contact": "A. Okafor, +44 114 000 1234"
+  },
+  "lines": [
+    {
+      "position": 1,
+      "sku": "ESP32-S3-GW",
+      "description": "ESP32-S3 gateway board",
+      "ordered": 40,
+      "shipped": 40
+    },
+    {
+      "position": 2,
+      "sku": "DIN-ENC-6M",
+      "description": "DIN-rail enclosure, 6 modules",
+      "ordered": 40,
+      "shipped": 40
+    },
+    {
+      "position": 3,
+      "sku": "PSU-24-60",
+      "description": "Industrial PSU 24 V 60 W",
+      "ordered": 20,
+      "shipped": 12
+    },
+    {
+      "position": 4,
+      "sku": "RS485-ISO",
+      "description": "RS-485 isolator",
+      "ordered": 40,
+      "shipped": 40
+    },
+    {
+      "position": 5,
+      "sku": "CANFD-TRX",
+      "description": "CAN-FD transceiver module",
+      "ordered": 25,
+      "shipped": 0
+    },
+    {
+      "position": 6,
+      "sku": "CBL-M12-2M",
+      "description": "M12 sensor cable, 2 m",
+      "ordered": 100,
+      "shipped": 100
+    },
+    {
+      "position": 7,
+      "sku": "LBL-POLY-A6",
+      "description": "Polyester labels A6, roll of 500",
+      "ordered": 4,
+      "shipped": 4
+    }
+  ]
+}

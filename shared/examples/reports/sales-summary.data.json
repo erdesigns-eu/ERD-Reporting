@@ -1,0 +1,297 @@
+{
+  "period": {
+    "label": "March – August 2026",
+    "currency": "EUR"
+  },
+  "report": {
+    "generatedAt": "2026-08-22T09:15:00Z"
+  },
+  "months": [
+    {
+      "month": "Mar",
+      "revenue": 148200,
+      "orders": 412
+    },
+    {
+      "month": "Apr",
+      "revenue": 161750,
+      "orders": 455
+    },
+    {
+      "month": "May",
+      "revenue": 155900,
+      "orders": 431
+    },
+    {
+      "month": "Jun",
+      "revenue": 178300,
+      "orders": 502
+    },
+    {
+      "month": "Jul",
+      "revenue": 169400,
+      "orders": 470
+    },
+    {
+      "month": "Aug",
+      "revenue": 191650,
+      "orders": 538
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Direct",
+      "revenue": 512400
+    },
+    {
+      "channel": "Distributor",
+      "revenue": 389750
+    },
+    {
+      "channel": "Web shop",
+      "revenue": 103050
+    }
+  ],
+  "products": [
+    {
+      "rank": 1,
+      "name": "ERD-TSVM runtime licence",
+      "units": 150,
+      "revenue": 270000
+    },
+    {
+      "rank": 2,
+      "name": "ESP32-S3 gateway board",
+      "units": 1700,
+      "revenue": 125800
+    },
+    {
+      "rank": 3,
+      "name": "Commissioning day",
+      "units": 96,
+      "revenue": 61440
+    },
+    {
+      "rank": 4,
+      "name": "DIN-rail enclosure kit",
+      "units": 1310,
+      "revenue": 44540
+    },
+    {
+      "rank": 5,
+      "name": "RS-485 isolator",
+      "units": 1175,
+      "revenue": 35250
+    },
+    {
+      "rank": 6,
+      "name": "CAN-FD transceiver module",
+      "units": 820,
+      "revenue": 22960
+    },
+    {
+      "rank": 7,
+      "name": "Industrial PSU 24 V 60 W",
+      "units": 580,
+      "revenue": 22040
+    },
+    {
+      "rank": 8,
+      "name": "M12 sensor cable 5 m",
+      "units": 1560,
+      "revenue": 18720
+    },
+    {
+      "rank": 9,
+      "name": "Modbus TCP coupler",
+      "units": 290,
+      "revenue": 17980
+    },
+    {
+      "rank": 10,
+      "name": "LoRa antenna kit",
+      "units": 640,
+      "revenue": 16640
+    },
+    {
+      "rank": 11,
+      "name": "ESP32-C6 sensor node",
+      "units": 445,
+      "revenue": 16020
+    },
+    {
+      "rank": 12,
+      "name": "Panel-mount e-paper display",
+      "units": 240,
+      "revenue": 15840
+    },
+    {
+      "rank": 13,
+      "name": "Zigbee door contact",
+      "units": 710,
+      "revenue": 15620
+    },
+    {
+      "rank": 14,
+      "name": "Pt100 probe class A",
+      "units": 380,
+      "revenue": 15580
+    },
+    {
+      "rank": 15,
+      "name": "SD industrial 32 GB",
+      "units": 755,
+      "revenue": 15100
+    },
+    {
+      "rank": 16,
+      "name": "IP67 junction box",
+      "units": 490,
+      "revenue": 14700
+    },
+    {
+      "rank": 17,
+      "name": "Rail-mount relay block",
+      "units": 435,
+      "revenue": 14355
+    },
+    {
+      "rank": 18,
+      "name": "USB isolator adapter",
+      "units": 320,
+      "revenue": 14080
+    },
+    {
+      "rank": 19,
+      "name": "Vibration sensor puck",
+      "units": 260,
+      "revenue": 14040
+    },
+    {
+      "rank": 20,
+      "name": "4-20 mA converter",
+      "units": 305,
+      "revenue": 13725
+    },
+    {
+      "rank": 21,
+      "name": "Thermal label roll (12)",
+      "units": 915,
+      "revenue": 12810
+    },
+    {
+      "rank": 22,
+      "name": "Edge AI camera module",
+      "units": 105,
+      "revenue": 12390
+    },
+    {
+      "rank": 23,
+      "name": "RFID reader panel",
+      "units": 170,
+      "revenue": 12240
+    },
+    {
+      "rank": 24,
+      "name": "Backup supercap module",
+      "units": 230,
+      "revenue": 11960
+    },
+    {
+      "rank": 25,
+      "name": "Stepper driver 2 A",
+      "units": 280,
+      "revenue": 11760
+    },
+    {
+      "rank": 26,
+      "name": "Firmware support pack",
+      "units": 65,
+      "revenue": 11700
+    },
+    {
+      "rank": 27,
+      "name": "PoE splitter 12 V",
+      "units": 360,
+      "revenue": 11520
+    },
+    {
+      "rank": 28,
+      "name": "Air quality sensor",
+      "units": 240,
+      "revenue": 11280
+    },
+    {
+      "rank": 29,
+      "name": "Rotary encoder kit",
+      "units": 295,
+      "revenue": 11210
+    },
+    {
+      "rank": 30,
+      "name": "OLED status display",
+      "units": 415,
+      "revenue": 10790
+    },
+    {
+      "rank": 31,
+      "name": "Terminal block set",
+      "units": 735,
+      "revenue": 10290
+    },
+    {
+      "rank": 32,
+      "name": "Cellular modem card",
+      "units": 95,
+      "revenue": 9975
+    },
+    {
+      "rank": 33,
+      "name": "GNSS receiver module",
+      "units": 130,
+      "revenue": 9880
+    },
+    {
+      "rank": 34,
+      "name": "Current clamp 100 A",
+      "units": 155,
+      "revenue": 9765
+    },
+    {
+      "rank": 35,
+      "name": "Sensor calibration service",
+      "units": 37,
+      "revenue": 9620
+    },
+    {
+      "rank": 36,
+      "name": "Rugged tablet mount",
+      "units": 140,
+      "revenue": 9520
+    },
+    {
+      "rank": 37,
+      "name": "Solar charge controller",
+      "units": 165,
+      "revenue": 9240
+    },
+    {
+      "rank": 38,
+      "name": "Din-rail UPS module",
+      "units": 85,
+      "revenue": 9180
+    },
+    {
+      "rank": 39,
+      "name": "Spare fan tray",
+      "units": 205,
+      "revenue": 9020
+    },
+    {
+      "rank": 40,
+      "name": "Training webinar seat",
+      "units": 125,
+      "revenue": 9000
+    }
+  ]
+}

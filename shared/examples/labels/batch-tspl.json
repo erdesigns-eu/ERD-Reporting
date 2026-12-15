@@ -1,0 +1,114 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "batch-tspl",
+    "name": "Batch and expiry",
+    "description": "A 57 x 32 mm TSPL label at 8 dots/mm: lot number and expiry side by side in a monospace face, above a Code 128 of the lot. Small stock, so every frame is close to its neighbour."
+  },
+  "target": {
+    "kind": "label",
+    "language": "tspl",
+    "density": 8,
+    "darkness": 8,
+    "media": {
+      "width": 57,
+      "height": 32,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 161.5748,
+      "height": 90.7087,
+      "elements": [
+        {
+          "id": "product",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 5.6693,
+            "width": 144.5669,
+            "height": 17.0079
+          },
+          "expression": "batch.product",
+          "bold": true
+        },
+        {
+          "id": "lot-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "LOT",
+          "size": 6,
+          "frame": {
+            "x": 8.5039,
+            "y": 25.5118,
+            "width": 68.0315,
+            "height": 11.3386
+          },
+          "bold": true
+        },
+        {
+          "id": "lot",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 36.8504,
+            "width": 68.0315,
+            "height": 17.0079
+          },
+          "expression": "batch.lot"
+        },
+        {
+          "id": "exp-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "EXPIRY",
+          "size": 6,
+          "frame": {
+            "x": 82.2047,
+            "y": 25.5118,
+            "width": 70.8661,
+            "height": 11.3386
+          },
+          "bold": true
+        },
+        {
+          "id": "exp",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 82.2047,
+            "y": 36.8504,
+            "width": 70.8661,
+            "height": 17.0079
+          },
+          "expression": "batch.expiry"
+        },
+        {
+          "id": "lot-code",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "batch.lot",
+          "frame": {
+            "x": 8.5039,
+            "y": 59.5276,
+            "width": 144.5669,
+            "height": 22.6772
+          }
+        }
+      ]
+    }
+  ]
+}

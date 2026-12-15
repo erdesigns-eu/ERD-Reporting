@@ -1,0 +1,126 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "invoice",
+    "name": "Invoice",
+    "description": "The invoice every SDK builder rebuilds"
+  },
+  "defaults": {
+    "locale": "nl-BE",
+    "timeZone": "Europe/Brussels"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR42mO4o6EBRwzEcQDzAxLBy9ItygAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "target": {
+    "kind": "paper"
+  },
+  "pages": [
+    {
+      "id": "a4",
+      "width": 595.28,
+      "height": 841.89,
+      "elements": [],
+      "bands": [
+        {
+          "id": "pageHeader-1",
+          "kind": "pageHeader",
+          "height": 80,
+          "elements": [
+            {
+              "id": "logo",
+              "kind": "image",
+              "assetId": "logo",
+              "fit": "contain",
+              "frame": { "x": 40, "y": 8, "width": 64, "height": 64 }
+            },
+            {
+              "id": "title",
+              "kind": "text",
+              "text": "",
+              "expression": "'Invoice ' + order.id",
+              "size": 18,
+              "bold": true,
+              "frame": { "x": 120, "y": 12, "width": 220, "height": 24 }
+            },
+            {
+              "id": "text-1",
+              "kind": "text",
+              "text": "Issued",
+              "frame": { "x": 350, "y": 12, "width": 60, "height": 16 }
+            },
+            {
+              "id": "text-2",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(order.issuedAt, 'long')",
+              "size": 10,
+              "align": "end",
+              "frame": { "x": 415, "y": 12, "width": 140, "height": 16 }
+            },
+            {
+              "id": "barcode-1",
+              "kind": "barcode",
+              "barcodeKind": "code128",
+              "text": "INV-0001",
+              "expression": "order.id",
+              "frame": { "x": 350, "y": 34, "width": 205, "height": 40 }
+            }
+          ]
+        },
+        {
+          "id": "detail-1",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "order.lines",
+          "elements": [
+            {
+              "id": "qty",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(line.qty, 0)",
+              "frame": { "x": 40, "y": 2, "width": 40, "height": 14 }
+            },
+            {
+              "id": "text-3",
+              "kind": "text",
+              "text": "",
+              "expression": "line.description",
+              "frame": { "x": 90, "y": 2, "width": 300, "height": 14 }
+            },
+            {
+              "id": "net",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(line.net, 'EUR')",
+              "align": "end",
+              "frame": { "x": 400, "y": 2, "width": 155, "height": 14 }
+            }
+          ]
+        },
+        {
+          "id": "reportFooter-1",
+          "kind": "reportFooter",
+          "height": 60,
+          "elements": [
+            {
+              "id": "table-1",
+              "kind": "table",
+              "dataSource": "order.taxes",
+              "columns": [
+                { "id": "rate", "header": "VAT", "value": "row.rate", "width": 80 },
+                { "id": "amount", "header": "Amount", "value": "row.amount" }
+              ],
+              "frame": { "x": 40, "y": 4, "width": 300, "height": 50 }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

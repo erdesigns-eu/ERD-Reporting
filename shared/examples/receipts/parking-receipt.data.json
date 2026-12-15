@@ -1,0 +1,28 @@
+{
+  "garage": {
+    "name": "P Centrum Garage"
+  },
+  "ticket": {
+    "number": "PK0048213",
+    "fee": 4.2,
+    "currency": "EUR"
+  },
+  "details": [
+    {
+      "label": "Plate",
+      "value": "12-ABC-3"
+    },
+    {
+      "label": "In",
+      "value": "10:04"
+    },
+    {
+      "label": "Out",
+      "value": "12:41"
+    },
+    {
+      "label": "Time",
+      "value": "2 h 37 min"
+    }
+  ]
+}

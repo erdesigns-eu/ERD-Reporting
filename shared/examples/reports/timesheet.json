@@ -1,0 +1,667 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "timesheet",
+    "name": "Timesheet",
+    "description": "An A4 timesheet grouped by ISO week: entries in the detail band, a running total per week in the group footer (summary.runningSum), and totals with signature lines in the report footer."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 20,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 10,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 9,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 9
+    },
+    {
+      "id": "house-total",
+      "size": 9
+    },
+    {
+      "id": "house-text",
+      "size": 8
+    },
+    {
+      "id": "house-footer",
+      "size": 9,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "text-9",
+      "size": 9
+    },
+    {
+      "id": "text-9-bold",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "total-9-bold",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "not-billable",
+      "condition": "row.billable == false",
+      "formatting": {
+        "color": "#8a94a3"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 122,
+          "elements": [
+            {
+              "id": "head-title",
+              "kind": "text",
+              "text": "Timesheet",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 300,
+                "height": 26
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "head-employee-label",
+              "kind": "text",
+              "text": "Employee",
+              "frame": {
+                "x": 360,
+                "y": 28,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-employee",
+              "kind": "text",
+              "text": "",
+              "expression": "employee.name",
+              "frame": {
+                "x": 444,
+                "y": 28,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "head-number-label",
+              "kind": "text",
+              "text": "Employee no.",
+              "frame": {
+                "x": 360,
+                "y": 42,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-number",
+              "kind": "text",
+              "text": "",
+              "expression": "employee.number",
+              "frame": {
+                "x": 444,
+                "y": 42,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-period-label",
+              "kind": "text",
+              "text": "Period",
+              "frame": {
+                "x": 360,
+                "y": 56,
+                "width": 45,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-period",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.date(period.from), ' – ', format.date(period.to))",
+              "frame": {
+                "x": 415.0,
+                "y": 56,
+                "width": 132.0,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-manager-label",
+              "kind": "text",
+              "text": "Approver",
+              "frame": {
+                "x": 360,
+                "y": 70,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-manager",
+              "kind": "text",
+              "text": "",
+              "expression": "employee.manager",
+              "frame": {
+                "x": 444,
+                "y": 70,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-department",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(employee.department, '  ·  ', employee.costCentre)",
+              "frame": {
+                "x": 48,
+                "y": 56,
+                "width": 300,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 90,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "head-col-date",
+              "kind": "text",
+              "text": "Date",
+              "frame": {
+                "x": 48,
+                "y": 98,
+                "width": 70,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-project",
+              "kind": "text",
+              "text": "Project",
+              "frame": {
+                "x": 122,
+                "y": 98,
+                "width": 140,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-activity",
+              "kind": "text",
+              "text": "Activity",
+              "frame": {
+                "x": 266,
+                "y": 98,
+                "width": 150,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-hours",
+              "kind": "text",
+              "text": "Hours",
+              "frame": {
+                "x": 420,
+                "y": 98,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-running",
+              "kind": "text",
+              "text": "Week Σ",
+              "frame": {
+                "x": 466,
+                "y": 98,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-billable",
+              "kind": "text",
+              "text": "Billable",
+              "frame": {
+                "x": 508.0,
+                "y": 98,
+                "width": 39.0,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-rule-bottom",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 116,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "kind": "groupHeader",
+          "height": 22,
+          "groupExpression": "row.week",
+          "keepWithNext": true,
+          "elements": [
+            {
+              "id": "week-label",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Week ', row.week)",
+              "frame": {
+                "x": 48,
+                "y": 6,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "house-subtitle"
+            }
+          ]
+        },
+        {
+          "id": "entry",
+          "kind": "detail",
+          "height": 16,
+          "dataSource": "entries",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "entry-date",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(row.date, 'medium')",
+              "frame": {
+                "x": 48,
+                "y": 1,
+                "width": 70,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "entry-project",
+              "kind": "text",
+              "text": "",
+              "expression": "row.project",
+              "frame": {
+                "x": 122,
+                "y": 1,
+                "width": 140,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "entry-activity",
+              "kind": "text",
+              "text": "",
+              "expression": "row.activity",
+              "frame": {
+                "x": 266,
+                "y": 1,
+                "width": 150,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "entry-hours",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(row.hours, 2)",
+              "frame": {
+                "x": 420,
+                "y": 1,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "not-billable"
+                }
+              ]
+            },
+            {
+              "id": "entry-running",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(summary.runningSum(row.hours), 2)",
+              "summary": {
+                "running": "group"
+              },
+              "frame": {
+                "x": 466,
+                "y": 1,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "entry-billable",
+              "kind": "text",
+              "text": "",
+              "expression": "if(row.billable, 'yes', 'no')",
+              "frame": {
+                "x": 512,
+                "y": 1,
+                "width": 35,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "not-billable"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "week-total",
+          "kind": "groupFooter",
+          "height": 22,
+          "keepTogether": true,
+          "elements": [
+            {
+              "id": "week-rule",
+              "kind": "line",
+              "frame": {
+                "x": 266,
+                "y": 3,
+                "width": 281,
+                "height": 1
+              }
+            },
+            {
+              "id": "week-total-label",
+              "kind": "text",
+              "text": "Week total",
+              "frame": {
+                "x": 266,
+                "y": 6,
+                "width": 150,
+                "height": 12
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "week-total-hours",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(summary.runningSum(row.hours), 2)",
+              "summary": {
+                "running": "group"
+              },
+              "frame": {
+                "x": 466,
+                "y": 6,
+                "width": 40,
+                "height": 12
+              },
+              "styleName": "total-9-bold"
+            }
+          ]
+        },
+        {
+          "id": "summary",
+          "kind": "reportFooter",
+          "height": 110,
+          "elements": [
+            {
+              "id": "summary-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "summary-title",
+              "kind": "text",
+              "text": "Period summary",
+              "frame": {
+                "x": 48,
+                "y": 16,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "total-hours-label",
+              "kind": "text",
+              "text": "Total hours",
+              "frame": {
+                "x": 48,
+                "y": 34,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "total-hours",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(sum(entries.hours), 2)",
+              "frame": {
+                "x": 170,
+                "y": 34,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "billable-label",
+              "kind": "text",
+              "text": "Billable hours",
+              "frame": {
+                "x": 48,
+                "y": 48,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "billable-hours",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(sum(if(entries.billable, entries.hours, 0)), 2)",
+              "frame": {
+                "x": 170,
+                "y": 48,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "days-label",
+              "kind": "text",
+              "text": "Entries",
+              "frame": {
+                "x": 48,
+                "y": 62,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "days",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(count(entries.hours))",
+              "frame": {
+                "x": 170,
+                "y": 62,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "sig-employee-label",
+              "kind": "text",
+              "text": "Employee signature",
+              "frame": {
+                "x": 300,
+                "y": 62,
+                "width": 120,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "sig-employee",
+              "kind": "line",
+              "frame": {
+                "x": 300,
+                "y": 78,
+                "width": 110,
+                "height": 1
+              }
+            },
+            {
+              "id": "sig-manager-label",
+              "kind": "text",
+              "text": "Approved by",
+              "frame": {
+                "x": 430,
+                "y": 62,
+                "width": 117,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "sig-manager",
+              "kind": "line",
+              "frame": {
+                "x": 430,
+                "y": 78,
+                "width": 117,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "canGrow": false,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

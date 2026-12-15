@@ -1,0 +1,777 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "purchase-order",
+    "name": "Purchase order",
+    "description": "An A4 purchase order: supplier and ship-to blocks in the page header, article rows in the detail band, and subtotal, shipping, VAT and conditions in the report footer."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 17,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 12,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 9,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 10
+    },
+    {
+      "id": "house-total",
+      "size": 12,
+      "bold": true
+    },
+    {
+      "id": "house-text",
+      "size": 9
+    },
+    {
+      "id": "house-footer",
+      "size": 9,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "text-8",
+      "size": 8
+    },
+    {
+      "id": "text-10",
+      "size": 10
+    },
+    {
+      "id": "text-9-bold",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "text-10-bold",
+      "size": 10,
+      "bold": true
+    },
+    {
+      "id": "cell-9",
+      "size": 9
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "large-line",
+      "condition": "row.amount > 1000",
+      "formatting": {
+        "color": "#1f3a5f"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 216,
+          "elements": [
+            {
+              "id": "head-logo",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 40,
+                "height": 40
+              }
+            },
+            {
+              "id": "head-company",
+              "kind": "text",
+              "text": "",
+              "expression": "company.name",
+              "frame": {
+                "x": 98,
+                "y": 28,
+                "width": 240,
+                "height": 18
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "head-company-address",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.addressLine1, ', ', company.postcode, ' ', company.city)",
+              "frame": {
+                "x": 98,
+                "y": 48,
+                "width": 260,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-company-contact",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.email, '  ·  ', company.phone)",
+              "frame": {
+                "x": 98,
+                "y": 60,
+                "width": 260,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-title",
+              "kind": "text",
+              "text": "PURCHASE ORDER",
+              "frame": {
+                "x": 360,
+                "y": 28,
+                "width": 187,
+                "height": 30
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "head-r0-label",
+              "kind": "text",
+              "text": "PO number",
+              "frame": {
+                "x": 360,
+                "y": 62,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-r0",
+              "kind": "text",
+              "text": "",
+              "expression": "order.number",
+              "frame": {
+                "x": 444,
+                "y": 62,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r1-label",
+              "kind": "text",
+              "text": "Order date",
+              "frame": {
+                "x": 360,
+                "y": 76,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-r1",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(order.orderedOn)",
+              "frame": {
+                "x": 444,
+                "y": 76,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r2-label",
+              "kind": "text",
+              "text": "Requested delivery",
+              "frame": {
+                "x": 360,
+                "y": 90,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-r2",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(order.deliverBy)",
+              "frame": {
+                "x": 444,
+                "y": 90,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r3-label",
+              "kind": "text",
+              "text": "Buyer",
+              "frame": {
+                "x": 360,
+                "y": 104,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "text-8"
+            },
+            {
+              "id": "head-r3",
+              "kind": "text",
+              "text": "",
+              "expression": "order.buyer",
+              "frame": {
+                "x": 444,
+                "y": 104,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-l0",
+              "kind": "text",
+              "text": "Supplier",
+              "frame": {
+                "x": 48,
+                "y": 92,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "head-l1",
+              "kind": "text",
+              "text": "",
+              "expression": "supplier.name",
+              "frame": {
+                "x": 48,
+                "y": 106,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-10-bold"
+            },
+            {
+              "id": "head-l2",
+              "kind": "text",
+              "text": "",
+              "expression": "supplier.addressLine1",
+              "frame": {
+                "x": 48,
+                "y": 120,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-l3",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(supplier.postcode, ' ', supplier.city)",
+              "frame": {
+                "x": 48,
+                "y": 134,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-l4",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Supplier no. ', supplier.vendorNumber)",
+              "frame": {
+                "x": 48,
+                "y": 148,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "ship-label",
+              "kind": "text",
+              "text": "Ship to",
+              "frame": {
+                "x": 360,
+                "y": 124,
+                "width": 187,
+                "height": 14
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "ship-name",
+              "kind": "text",
+              "text": "",
+              "expression": "shipTo.name",
+              "frame": {
+                "x": 360,
+                "y": 138,
+                "width": 187,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "ship-address",
+              "kind": "text",
+              "text": "",
+              "expression": "shipTo.addressLine1",
+              "frame": {
+                "x": 360,
+                "y": 150,
+                "width": 187,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "ship-city",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(shipTo.postcode, ' ', shipTo.city)",
+              "frame": {
+                "x": 360,
+                "y": 162,
+                "width": 187,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 184,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "head-col-sku",
+              "kind": "text",
+              "text": "Article",
+              "frame": {
+                "x": 48,
+                "y": 192,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-desc",
+              "kind": "text",
+              "text": "Description",
+              "frame": {
+                "x": 136,
+                "y": 192,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-qty",
+              "kind": "text",
+              "text": "Qty",
+              "frame": {
+                "x": 344,
+                "y": 192,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-unit",
+              "kind": "text",
+              "text": "Unit price",
+              "frame": {
+                "x": 400,
+                "y": 192,
+                "width": 70,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-amount",
+              "kind": "text",
+              "text": "Amount",
+              "frame": {
+                "x": 478,
+                "y": 192,
+                "width": 69,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-rule-bottom",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 210,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "line",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "lines",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "line-sku",
+              "kind": "text",
+              "text": "",
+              "expression": "row.sku",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "cell-9"
+            },
+            {
+              "id": "line-description",
+              "kind": "text",
+              "text": "",
+              "expression": "row.description",
+              "frame": {
+                "x": 136,
+                "y": 2,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-quantity",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.number(row.quantity), ' ', row.unit)",
+              "frame": {
+                "x": 344,
+                "y": 2,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-unit",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.unitPrice, order.currency)",
+              "frame": {
+                "x": 400,
+                "y": 2,
+                "width": 70,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-amount",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.amount, order.currency)",
+              "frame": {
+                "x": 478,
+                "y": 2,
+                "width": 69,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "large-line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 120,
+          "elements": [
+            {
+              "id": "totals-rule",
+              "kind": "line",
+              "frame": {
+                "x": 344,
+                "y": 8,
+                "width": 203,
+                "height": 1
+              }
+            },
+            {
+              "id": "subtotal-label",
+              "kind": "text",
+              "text": "Subtotal",
+              "frame": {
+                "x": 344,
+                "y": 18,
+                "width": 120,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "subtotal-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(lines.amount), order.currency)",
+              "frame": {
+                "x": 478,
+                "y": 18,
+                "width": 69,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "shipping-label",
+              "kind": "text",
+              "text": "Shipping",
+              "frame": {
+                "x": 344,
+                "y": 36,
+                "width": 120,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "shipping-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(order.shipping, order.currency)",
+              "frame": {
+                "x": 478,
+                "y": 36,
+                "width": 69,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "vat-label",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('VAT ', format.number(order.vatRate * 100), '%')",
+              "frame": {
+                "x": 344,
+                "y": 54,
+                "width": 120,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "vat-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency((sum(lines.amount) + order.shipping) * order.vatRate, order.currency)",
+              "frame": {
+                "x": 478,
+                "y": 54,
+                "width": 69,
+                "height": 16
+              },
+              "styleName": "text-10"
+            },
+            {
+              "id": "total-rule",
+              "kind": "line",
+              "frame": {
+                "x": 344,
+                "y": 74,
+                "width": 203,
+                "height": 1
+              }
+            },
+            {
+              "id": "total-label",
+              "kind": "text",
+              "text": "Order total",
+              "frame": {
+                "x": 344,
+                "y": 80,
+                "width": 120,
+                "height": 18
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "total-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency((sum(lines.amount) + order.shipping) * (1 + order.vatRate), order.currency)",
+              "frame": {
+                "x": 475.0,
+                "y": 80,
+                "width": 72.0,
+                "height": 18
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "notes-label",
+              "kind": "text",
+              "text": "Conditions",
+              "frame": {
+                "x": 48,
+                "y": 18,
+                "width": 250,
+                "height": 14
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "notes-1",
+              "kind": "text",
+              "text": "Quote the PO number on all delivery notes and invoices.",
+              "frame": {
+                "x": 48,
+                "y": 34,
+                "width": 296,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "notes-2",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Payment: ', order.paymentTerms)",
+              "frame": {
+                "x": 48,
+                "y": 48,
+                "width": 280,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "notes-3",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Incoterms: ', order.incoterms)",
+              "frame": {
+                "x": 48,
+                "y": 62,
+                "width": 280,
+                "height": 12
+              },
+              "styleName": "house-text"
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "canGrow": false,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            },
+            {
+              "id": "footer-note",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.name, '  ·  ', company.email)",
+              "frame": {
+                "x": 220,
+                "y": 12,
+                "width": 327,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

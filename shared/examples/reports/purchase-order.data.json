@@ -1,0 +1,92 @@
+{
+  "company": {
+    "name": "Meridian Controls Ltd",
+    "addressLine1": "18 Foundry Lane",
+    "postcode": "S9 2BL",
+    "city": "Sheffield",
+    "email": "purchasing@meridian.example",
+    "phone": "+44 114 000 1234"
+  },
+  "order": {
+    "number": "PO-26-01184",
+    "orderedOn": "2026-09-15",
+    "deliverBy": "2026-10-06",
+    "buyer": "A. Okafor",
+    "currency": "EUR",
+    "shipping": 85.0,
+    "vatRate": 0.21,
+    "paymentTerms": "45 days end of month",
+    "incoterms": "DAP Sheffield"
+  },
+  "supplier": {
+    "name": "Elektro Groothandel Zuid",
+    "addressLine1": "Industrieweg 88",
+    "postcode": "5651 GH",
+    "city": "Eindhoven",
+    "vendorNumber": "V-0412"
+  },
+  "shipTo": {
+    "name": "Meridian Controls - Goods in",
+    "addressLine1": "Unit 4, Parkway Works",
+    "postcode": "S9 2BL",
+    "city": "Sheffield"
+  },
+  "lines": [
+    {
+      "sku": "ESP32-S3-GW",
+      "description": "ESP32-S3 gateway board",
+      "quantity": 40,
+      "unit": "pcs",
+      "unitPrice": 74.5,
+      "amount": 2980.0
+    },
+    {
+      "sku": "DIN-ENC-6M",
+      "description": "DIN-rail enclosure, 6 modules",
+      "quantity": 40,
+      "unit": "pcs",
+      "unitPrice": 34.25,
+      "amount": 1370.0
+    },
+    {
+      "sku": "PSU-24-60",
+      "description": "Industrial PSU 24 V 60 W",
+      "quantity": 20,
+      "unit": "pcs",
+      "unitPrice": 38.0,
+      "amount": 760.0
+    },
+    {
+      "sku": "RS485-ISO",
+      "description": "RS-485 isolator",
+      "quantity": 40,
+      "unit": "pcs",
+      "unitPrice": 29.75,
+      "amount": 1190.0
+    },
+    {
+      "sku": "CANFD-TRX",
+      "description": "CAN-FD transceiver module",
+      "quantity": 25,
+      "unit": "pcs",
+      "unitPrice": 28.5,
+      "amount": 712.5
+    },
+    {
+      "sku": "CBL-M12-2M",
+      "description": "M12 sensor cable, 2 m",
+      "quantity": 100,
+      "unit": "pcs",
+      "unitPrice": 6.9,
+      "amount": 690.0
+    },
+    {
+      "sku": "LBL-POLY-A6",
+      "description": "Polyester labels A6, roll of 500",
+      "quantity": 4,
+      "unit": "rolls",
+      "unitPrice": 42.0,
+      "amount": 168.0
+    }
+  ]
+}

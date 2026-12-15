@@ -1,0 +1,26 @@
+{
+    "protocolVersion": 2,
+    "case": "template-not-strict-json",
+    "name": "A template that is JSON5 rather than strict JSON is refused at the request boundary",
+    "source": "tests/renderer/cases/template-not-strict-json.json",
+    "runs": [
+        {
+            "id": "template-not-strict-json/0",
+            "name": "json5 template",
+            "format": "pdf",
+            "engineOnly": {
+                "reason": "the template is a JSON text, not an object; a client refuses it before sending",
+                "expect": {
+                    "exit": 3,
+                    "code": "EREQUEST_TEMPLATE_JSON",
+                    "category": "invalid_template"
+                }
+            },
+            "engineExpect": {
+                "exit": 3,
+                "code": "EREQUEST_TEMPLATE_JSON",
+                "category": "invalid_template"
+            }
+        }
+    ]
+}

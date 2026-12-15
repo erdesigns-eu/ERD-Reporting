@@ -1,0 +1,12 @@
+{
+  "name": "erd-reporting-example-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser demo that embeds the ERD report designer and renders reports, labels and receipts with the TypeScript SDK.",
+  "scripts": {
+    "start": "node server.ts",
+    "test": "node --test server.test.ts",
+    "typecheck": "node ../../sdk/typescript/node_modules/typescript/bin/tsc -p tsconfig.json"
+  }
+}

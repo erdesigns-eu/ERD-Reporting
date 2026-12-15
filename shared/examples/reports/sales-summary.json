@@ -1,0 +1,485 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "sales-summary",
+    "name": "Sales summary",
+    "description": "A landscape A4 management summary: key figures, a bar chart of revenue by month and a donut of revenue by channel in the report header, and a top-products detail band."
+  },
+  "target": { "kind": "paper" },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 10
+    },
+    {
+      "id": "house-total",
+      "size": 10
+    },
+    {
+      "id": "house-text",
+      "size": 10
+    },
+    {
+      "id": "house-highlight",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-footer",
+      "size": 10,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "top-three",
+      "condition": "row.rank < 4",
+      "formatting": {
+        "color": "#1f3a5f"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "summary",
+      "width": 842,
+      "height": 595,
+      "margins": {
+        "top": 28,
+        "right": 40,
+        "bottom": 35,
+        "left": 40
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "page-head",
+          "kind": "pageHeader",
+          "height": 68,
+          "elements": [
+            {
+              "id": "title",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Sales summary — ', period.label)",
+              "frame": {
+                "x": 40,
+                "y": 28,
+                "width": 480,
+                "height": 26
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "generated",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Generated ', format.dateTime(report.generatedAt))",
+              "frame": {
+                "x": 560,
+                "y": 34,
+                "width": 242,
+                "height": 14
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "title-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 60,
+                "width": 762,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "report-head",
+          "kind": "reportHeader",
+          "height": 400,
+          "elements": [
+            {
+              "id": "kpi-revenue-label",
+              "kind": "text",
+              "text": "Revenue",
+              "frame": {
+                "x": 40,
+                "y": 8,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "kpi-revenue",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(months.revenue), period.currency)",
+              "frame": {
+                "x": 40,
+                "y": 24,
+                "width": 200,
+                "height": 28
+              },
+              "styleName": "house-highlight"
+            },
+            {
+              "id": "kpi-orders-label",
+              "kind": "text",
+              "text": "Orders",
+              "frame": {
+                "x": 260,
+                "y": 8,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "kpi-orders",
+              "kind": "text",
+              "text": "",
+              "expression": "sum(months.orders)",
+              "frame": {
+                "x": 260,
+                "y": 24,
+                "width": 200,
+                "height": 28
+              },
+              "styleName": "house-highlight"
+            },
+            {
+              "id": "kpi-aov-label",
+              "kind": "text",
+              "text": "Average order value",
+              "frame": {
+                "x": 480,
+                "y": 8,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "kpi-aov",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(months.revenue) / sum(months.orders), period.currency)",
+              "frame": {
+                "x": 480,
+                "y": 24,
+                "width": 200,
+                "height": 28
+              },
+              "styleName": "house-highlight"
+            },
+            {
+              "id": "kpi-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 63,
+                "width": 762,
+                "height": 1
+              }
+            },
+            {
+              "id": "revenue-by-month",
+              "kind": "chart",
+              "chartKind": "bar",
+              "series": [
+                {
+                  "id": "revenue",
+                  "name": "Revenue",
+                  "category": "row.month",
+                  "value": "row.revenue"
+                }
+              ],
+              "frame": {
+                "x": 40,
+                "y": 78,
+                "width": 470,
+                "height": 245
+              },
+              "dataSource": "months"
+            },
+            {
+              "id": "revenue-by-channel",
+              "kind": "chart",
+              "chartKind": "donut",
+              "series": [
+                {
+                  "id": "channel",
+                  "name": "Channel",
+                  "category": "row.channel",
+                  "value": "row.revenue"
+                }
+              ],
+              "frame": {
+                "x": 532,
+                "y": 78,
+                "width": 270,
+                "height": 245
+              },
+              "dataSource": "channels"
+            },
+            {
+              "id": "top-products-title",
+              "kind": "text",
+              "text": "Top products",
+              "frame": {
+                "x": 40,
+                "y": 342,
+                "width": 300,
+                "height": 18
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "col-rank",
+              "kind": "text",
+              "text": "#",
+              "frame": {
+                "x": 40,
+                "y": 368,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-product",
+              "kind": "text",
+              "text": "Product",
+              "frame": {
+                "x": 96,
+                "y": 368,
+                "width": 320,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-units",
+              "kind": "text",
+              "text": "Units",
+              "frame": {
+                "x": 430,
+                "y": 368,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-revenue",
+              "kind": "text",
+              "text": "Revenue",
+              "frame": {
+                "x": 534,
+                "y": 368,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-share",
+              "kind": "text",
+              "text": "Share",
+              "frame": {
+                "x": 676,
+                "y": 368,
+                "width": 110,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 386,
+                "width": 762,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "product",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "products",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "product-rank",
+              "kind": "text",
+              "text": "",
+              "expression": "row.rank",
+              "frame": {
+                "x": 40,
+                "y": 2,
+                "width": 40,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "top-three"
+                }
+              ]
+            },
+            {
+              "id": "product-name",
+              "kind": "text",
+              "text": "",
+              "expression": "row.name",
+              "frame": {
+                "x": 96,
+                "y": 2,
+                "width": 320,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "top-three"
+                }
+              ]
+            },
+            {
+              "id": "product-units",
+              "kind": "text",
+              "text": "",
+              "expression": "row.units",
+              "frame": {
+                "x": 430,
+                "y": 2,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "product-revenue",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.revenue, period.currency)",
+              "frame": {
+                "x": 534,
+                "y": 2,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "product-share",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.number(row.revenue / sum(products.revenue) * 100, 1), '%')",
+              "frame": {
+                "x": 676,
+                "y": 2,
+                "width": 110,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            }
+          ]
+        },
+        {
+          "id": "report-foot",
+          "kind": "reportFooter",
+          "height": 28,
+          "elements": [
+            {
+              "id": "total-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 2,
+                "width": 762,
+                "height": 1
+              }
+            },
+            {
+              "id": "total-label",
+              "kind": "text",
+              "text": "Product revenue total",
+              "frame": {
+                "x": 96,
+                "y": 8,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "total-revenue",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(products.revenue), period.currency)",
+              "frame": {
+                "x": 534,
+                "y": 8,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-total"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 46,
+          "elements": [
+            {
+              "id": "footer-page",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 40,
+                "y": 8,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

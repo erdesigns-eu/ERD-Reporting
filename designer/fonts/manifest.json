@@ -1,0 +1,3906 @@
+[
+  {
+    "family": "Abril Fatface",
+    "directory": "fonts/AbrilFatface",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/AbrilFatface/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/abrilfatface/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "AbrilFatface-Regular.ttf",
+        "face": "Regular",
+        "bytes": 56308,
+        "sha256": "c426e1328c73a1d1c1c36809ead3353b487ae71d3b387ac8daca2d4b6d9124c0",
+        "source": "https://fonts.gstatic.com/s/abrilfatface/v25/zOL64pLDlL1D99S8g8PtiKchm-A.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Alegreya",
+    "directory": "fonts/Alegreya",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Alegreya/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Alegreya-Regular.ttf",
+        "face": "Regular",
+        "bytes": 161856,
+        "sha256": "2f355df26680f857b950e338995b2945df5d5345dd4334fd61c60600d666fbb6",
+        "source": "https://fonts.gstatic.com/s/alegreya/v41/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNG9hUI_A.ttf"
+      },
+      {
+        "file": "Alegreya-Bold.ttf",
+        "face": "Bold",
+        "bytes": 164508,
+        "sha256": "613bb372fa6f66a19ed652ea8eea88768ff4321d5eb03cf8b28a217ba8942fbf",
+        "source": "https://fonts.gstatic.com/s/alegreya/v41/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNGERII_A.ttf"
+      },
+      {
+        "file": "Alegreya-Italic.ttf",
+        "face": "Italic",
+        "bytes": 160996,
+        "sha256": "6ab296ea2b6ea95302e1c3ffd9ed203483ce1e9a3b2ef23646e7780459f5cbd7",
+        "source": "https://fonts.gstatic.com/s/alegreya/v41/4UaSrEBBsBhlBjvfkSLk3abBFkvpkARTPlbgv6qm.ttf"
+      },
+      {
+        "file": "Alegreya-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 163568,
+        "sha256": "f53cdbe4db23177569d2002a7c77489982b4137b6e3442ed468b8d49d20bf55b",
+        "source": "https://fonts.gstatic.com/s/alegreya/v41/4UaSrEBBsBhlBjvfkSLk3abBFkvpkARTPlYHuKqm.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Alfa Slab One",
+    "directory": "fonts/AlfaSlabOne",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/AlfaSlabOne/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/alfaslabone/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "AlfaSlabOne-Regular.ttf",
+        "face": "Regular",
+        "bytes": 91272,
+        "sha256": "0e834ddadca6dc95b5502c01f8911b7a77f50a350ac7400a6e2d9a3bfb1cd02f",
+        "source": "https://fonts.gstatic.com/s/alfaslabone/v21/6NUQ8FmMKwSEKjnm5-4v-4Jh6dU.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Amatic SC",
+    "directory": "fonts/AmaticSC",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/AmaticSC/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/amaticsc/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "AmaticSC-Regular.ttf",
+        "face": "Regular",
+        "bytes": 141044,
+        "sha256": "cceb66482d8bfffa04e3769c961e07a1b5d2d1345975a9b91fa77f90a1c6f51d",
+        "source": "https://fonts.gstatic.com/s/amaticsc/v28/TUZyzwprpvBS1izr_vO0DQ.ttf"
+      },
+      {
+        "file": "AmaticSC-Bold.ttf",
+        "face": "Bold",
+        "bytes": 144608,
+        "sha256": "3dbdd1cb02d77a0918f49914376fff2ec449ee8f4a433e021f00126e03f58eb0",
+        "source": "https://fonts.gstatic.com/s/amaticsc/v28/TUZ3zwprpvBS1izr_vOMscG6eQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Anonymous Pro",
+    "directory": "fonts/AnonymousPro",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/AnonymousPro/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/anonymouspro/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "AnonymousPro-Regular.ttf",
+        "face": "Regular",
+        "bytes": 97488,
+        "sha256": "f72d8d47b8ece412443a54321bcabecf3c0b92ee79e7221b9bf3cae2f195760b",
+        "source": "https://fonts.gstatic.com/s/anonymouspro/v22/rP2Bp2a15UIB7Un-bOeISG3pLlw.ttf"
+      },
+      {
+        "file": "AnonymousPro-Bold.ttf",
+        "face": "Bold",
+        "bytes": 93040,
+        "sha256": "e5c5a0b903f02cf14538d2e737dee7287aa227ac7283ff43fc25636ff3586a24",
+        "source": "https://fonts.gstatic.com/s/anonymouspro/v22/rP2cp2a15UIB7Un-bOeISG3pFuAT0Ck.ttf"
+      },
+      {
+        "file": "AnonymousPro-Italic.ttf",
+        "face": "Italic",
+        "bytes": 83836,
+        "sha256": "47ce5168485373f7e4c64ff07a7ac353c0b1564ae642cbd6b152c7b5b6767aa9",
+        "source": "https://fonts.gstatic.com/s/anonymouspro/v22/rP2fp2a15UIB7Un-bOeISG3pHl428A.ttf"
+      },
+      {
+        "file": "AnonymousPro-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 81288,
+        "sha256": "d3398ae04ed1f6969ca027d7a9fc64e0fe3cd27d13fd152608e6e1b75a999ddc",
+        "source": "https://fonts.gstatic.com/s/anonymouspro/v22/rP2ap2a15UIB7Un-bOeISG3pHl4OTCzc6A.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Anton",
+    "directory": "fonts/Anton",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Anton/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Anton-Regular.ttf",
+        "face": "Regular",
+        "bytes": 130324,
+        "sha256": "fd9301f2837c99df2be07cc7f0be66e9470f5354d8fcf1606027c67fcd637a53",
+        "source": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm0K0.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Architects Daughter",
+    "directory": "fonts/ArchitectsDaughter",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/ArchitectsDaughter/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/architectsdaughter/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "ArchitectsDaughter-Regular.ttf",
+        "face": "Regular",
+        "bytes": 28808,
+        "sha256": "a10ff9358f8324455bbb0e8cd02ce9455b945ea2ee04b8738945f31d919f432b",
+        "source": "https://fonts.gstatic.com/s/architectsdaughter/v20/KtkxAKiDZI_td1Lkx62xHZHDtgO_Y-bvfY4.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Archivo",
+    "directory": "fonts/Archivo",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Archivo/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Archivo-Regular.ttf",
+        "face": "Regular",
+        "bytes": 110708,
+        "sha256": "01170409e32e22123a354fbaa7dcb5ca5300790bb77c05d569ec8fdc394e78c9",
+        "source": "https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTTNDNp8A.ttf"
+      },
+      {
+        "file": "Archivo-Bold.ttf",
+        "face": "Bold",
+        "bytes": 111948,
+        "sha256": "bed60488c2f5c0b24e01d931760b6f3e9a82619dcd081ed9bff643d9f4fd9e3d",
+        "source": "https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTT0zRp8A.ttf"
+      },
+      {
+        "file": "Archivo-Italic.ttf",
+        "face": "Italic",
+        "bytes": 121892,
+        "sha256": "6aee86be48032d3f3e31c19269654eb4fd16d6a863334a691c728db8660603c5",
+        "source": "https://fonts.gstatic.com/s/archivo/v25/k3k8o8UDI-1M0wlSfdzyIEkpwTM29hr-8mTYIRyOSVz60_PG_HCBsxds.ttf"
+      },
+      {
+        "file": "Archivo-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 123344,
+        "sha256": "733da71c5a5969c9fc04239bcedc41c253d616619b201986225672f1fd5441d7",
+        "source": "https://fonts.gstatic.com/s/archivo/v25/k3k8o8UDI-1M0wlSfdzyIEkpwTM29hr-8mTYIRyOSVz60_PG_HBmtBds.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Archivo Black",
+    "directory": "fonts/ArchivoBlack",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/ArchivoBlack/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "ArchivoBlack-Regular.ttf",
+        "face": "Regular",
+        "bytes": 87996,
+        "sha256": "355b89d43e95edd50a58dad2029689c56027ef19cf9f2f03c9d3605e87ee182e",
+        "source": "https://fonts.gstatic.com/s/archivoblack/v23/HTxqL289NzCGg4MzN6KJ7eW6OYs.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Arimo",
+    "directory": "fonts/Arimo",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Arimo/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/arimo/main/LICENSE.txt",
+    "note": "Metric-compatible with Arial",
+    "files": [
+      {
+        "file": "Arimo-Regular.ttf",
+        "face": "Regular",
+        "bytes": 478712,
+        "sha256": "41b22bc8f0b51f932825d37bc55b5eb6ba67dfe599a626e4aff2b43b624f9f8c",
+        "source": "https://raw.githubusercontent.com/googlefonts/arimo/main/fonts/ttf/Arimo-Regular.ttf"
+      },
+      {
+        "file": "Arimo-Bold.ttf",
+        "face": "Bold",
+        "bytes": 485872,
+        "sha256": "d7a8b187cf8444d4cfee102e8eae9e3043682fd5106d5d33ed677fe268a0e2ba",
+        "source": "https://raw.githubusercontent.com/googlefonts/arimo/main/fonts/ttf/Arimo-Bold.ttf"
+      },
+      {
+        "file": "Arimo-Italic.ttf",
+        "face": "Italic",
+        "bytes": 502332,
+        "sha256": "ffdf690e4357a392e4edcc3df0b3adb0302920f75e54f2e6eec355afbe7edcba",
+        "source": "https://raw.githubusercontent.com/googlefonts/arimo/main/fonts/ttf/Arimo-Italic.ttf"
+      },
+      {
+        "file": "Arimo-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 508508,
+        "sha256": "77c967d49d4ef4a63c39fbcd1e27892102e503e35a20983cb058430c4f268b34",
+        "source": "https://raw.githubusercontent.com/googlefonts/arimo/main/fonts/ttf/Arimo-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Arvo",
+    "directory": "fonts/Arvo",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Arvo/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/arvo/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Arvo-Regular.ttf",
+        "face": "Regular",
+        "bytes": 38620,
+        "sha256": "47c25cfa05c6f0e25b8bf235a41747a6006e34a0442285797425da35c2995564",
+        "source": "https://fonts.gstatic.com/s/arvo/v23/tDbD2oWUg0MKmSA.ttf"
+      },
+      {
+        "file": "Arvo-Bold.ttf",
+        "face": "Bold",
+        "bytes": 37504,
+        "sha256": "687a59c5cfcdca79877524d3c2c3ffb6718211ca69a18410124e3a5cd04aaa9f",
+        "source": "https://fonts.gstatic.com/s/arvo/v23/tDbM2oWUg0MKoZw1yLQ.ttf"
+      },
+      {
+        "file": "Arvo-Italic.ttf",
+        "face": "Italic",
+        "bytes": 34996,
+        "sha256": "916d103f771685f12c2a6977d0d8f7185ddef97b7d13748522a3ed2422fe4eb4",
+        "source": "https://fonts.gstatic.com/s/arvo/v23/tDbN2oWUg0MKqSIQ6A.ttf"
+      },
+      {
+        "file": "Arvo-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 36704,
+        "sha256": "90797125d1a3fa82d582e26d48a070a1d4a6b4fc085e4b6178e3239b8c18d21d",
+        "source": "https://fonts.gstatic.com/s/arvo/v23/tDbO2oWUg0MKqSIoVLHK9g.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Asap",
+    "directory": "fonts/Asap",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Asap/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/asap/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Asap-Regular.ttf",
+        "face": "Regular",
+        "bytes": 69844,
+        "sha256": "dab49217373c8ce2b44c04901136dbc6e220d819ade35ccc5528b71451dff8c2",
+        "source": "https://fonts.gstatic.com/s/asap/v34/KFOOCniXp96a4Tc2DaTeuDAoKsE617JFc49knOIYdjTYkqUsLg.ttf"
+      },
+      {
+        "file": "Asap-Bold.ttf",
+        "face": "Bold",
+        "bytes": 70204,
+        "sha256": "2e7d920c1c0249303b3feed9df505f60894d9aab0ac0d32dbc5f80dcfc42dc5e",
+        "source": "https://fonts.gstatic.com/s/asap/v34/KFOOCniXp96a4Tc2DaTeuDAoKsE617JFc49knOIYdjTYdaIsLg.ttf"
+      },
+      {
+        "file": "Asap-Italic.ttf",
+        "face": "Italic",
+        "bytes": 74140,
+        "sha256": "25e01ac5abef3547da08e220f722e28a2ccbf0d67dfd890f966192b1735f9f9b",
+        "source": "https://fonts.gstatic.com/s/asap/v34/KFOMCniXp96ayz4E7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf"
+      },
+      {
+        "file": "Asap-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 74664,
+        "sha256": "1e1b583591232a37c30933e0e7b58843d3b7dc1d18cbde7300c1441f66318849",
+        "source": "https://fonts.gstatic.com/s/asap/v34/KFOMCniXp96ayz4E7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Assistant",
+    "directory": "fonts/Assistant",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Assistant/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/assistant/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Assistant-Regular.ttf",
+        "face": "Regular",
+        "bytes": 47696,
+        "sha256": "7db29a71f35e1b3cd9168e69ecba50d2f9f1fddee3e4e9dd727166234c15d3cb",
+        "source": "https://fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtuZnEGE.ttf"
+      },
+      {
+        "file": "Assistant-Bold.ttf",
+        "face": "Bold",
+        "bytes": 47644,
+        "sha256": "93ecab56b243eea4f4f2a890bc340341042898f484f46b9919c365017942d153",
+        "source": "https://fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtgFgEGE.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Audiowide",
+    "directory": "fonts/Audiowide",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Audiowide/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/audiowide/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Audiowide-Regular.ttf",
+        "face": "Regular",
+        "bytes": 46972,
+        "sha256": "c42a74135f7f527e69a16826220cece45ec376776cfacdfd6cfd750053215146",
+        "source": "https://fonts.gstatic.com/s/audiowide/v22/l7gdbjpo0cum0ckerWCtkQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bangers",
+    "directory": "fonts/Bangers",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Bangers/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bangers/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Bangers-Regular.ttf",
+        "face": "Regular",
+        "bytes": 91216,
+        "sha256": "a5ad3f06658ecd92705c3499cf000ff5b0c0c6f49641f7b3a6531dcee4bdb4c0",
+        "source": "https://fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACL5k.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Barlow",
+    "directory": "fonts/Barlow",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Barlow/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Barlow-Regular.ttf",
+        "face": "Regular",
+        "bytes": 82624,
+        "sha256": "a35caa4687f434d66453c1fe423d7074cfa9fd7ab80c19b0780f3862887d2fc9",
+        "source": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7EPCw.ttf"
+      },
+      {
+        "file": "Barlow-Bold.ttf",
+        "face": "Bold",
+        "bytes": 85776,
+        "sha256": "74103fd6d41bc32c63aa2e6eb3db619ddb80ce9ca1b1420d5548a23b8ee5d154",
+        "source": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4c4A.ttf"
+      },
+      {
+        "file": "Barlow-Italic.ttf",
+        "face": "Italic",
+        "bytes": 87132,
+        "sha256": "480167bc350a4185d25ebe62eeb72a6406cd1e33bf23101fa1bb1521fab508d8",
+        "source": "https://fonts.gstatic.com/s/barlow/v13/7cHrv4kjgoGqM7E_Ccs8.ttf"
+      },
+      {
+        "file": "Barlow-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 88896,
+        "sha256": "7f638c17dbf6a48cf6198f92e77e663433cdfa7666fa50f7a23ae6e9f45d42d8",
+        "source": "https://fonts.gstatic.com/s/barlow/v13/7cHsv4kjgoGqM7E_CfOA5Vop.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Be Vietnam Pro",
+    "directory": "fonts/BeVietnamPro",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/BeVietnamPro/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bevietnampro/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "BeVietnamPro-Regular.ttf",
+        "face": "Regular",
+        "bytes": 120228,
+        "sha256": "4ad53eac036092be79a34b5fa0aa32d0ebb3c7e5df4bc058764f5614fbf148a0",
+        "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf"
+      },
+      {
+        "file": "BeVietnamPro-Bold.ttf",
+        "face": "Bold",
+        "bytes": 126228,
+        "sha256": "aef76cd15b8c9faa1ff21951bb71963a774aa381526c557e5a52f38d430c4650",
+        "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf"
+      },
+      {
+        "file": "BeVietnamPro-Italic.ttf",
+        "face": "Italic",
+        "bytes": 123876,
+        "sha256": "91fe3a3af6fd3009f7431ab71008ec5227beb5c92d0bd1a1a61a3067989130c6",
+        "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVNSTAyLFyeg_IDWvOJmVES_HwyBX8.ttf"
+      },
+      {
+        "file": "BeVietnamPro-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 124224,
+        "sha256": "a1a3f6cd93b9782dd1577e8d27f240328e563fc20be3924b139c61663e99b9e3",
+        "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVKSTAyLFyeg_IDWvOJmVES_HwyPcM3Rbg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bebas Neue",
+    "directory": "fonts/BebasNeue",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/BebasNeue/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "BebasNeue-Regular.ttf",
+        "face": "Regular",
+        "bytes": 56136,
+        "sha256": "939fea723dad24504f40faadc34eeffadfbbee558754f70c3c736e13786b0ab6",
+        "source": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXooxW4.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bitter",
+    "directory": "fonts/Bitter",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Bitter/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bitter/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Bitter-Regular.ttf",
+        "face": "Regular",
+        "bytes": 149332,
+        "sha256": "04b9e632f0791325153b80c882bdb6b1f099fdd5de99406e0485aa9a00e5674a",
+        "source": "https://fonts.gstatic.com/s/bitter/v42/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8fbfCL8.ttf"
+      },
+      {
+        "file": "Bitter-Bold.ttf",
+        "face": "Bold",
+        "bytes": 150600,
+        "sha256": "266d6ec27877c5c2b5840d1ab5edd0fc1eeb686c6d820b320e7b35e0f62b3e65",
+        "source": "https://fonts.gstatic.com/s/bitter/v42/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8RHYCL8.ttf"
+      },
+      {
+        "file": "Bitter-Italic.ttf",
+        "face": "Italic",
+        "bytes": 148308,
+        "sha256": "53e9a4769672971e329e7bad7e4788b3447c8e524a1868a438733199fccf05c2",
+        "source": "https://fonts.gstatic.com/s/bitter/v42/raxjHiqOu8IVPmn7epZnDMyKBvHf5D6c4PzOWA.ttf"
+      },
+      {
+        "file": "Bitter-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 149152,
+        "sha256": "bd194e1f87dd2978cd14eb4b34fa59e488c06d05933652d98fe44e05fe3a1e24",
+        "source": "https://fonts.gstatic.com/s/bitter/v42/raxjHiqOu8IVPmn7epZnDMyKBvHf5D6cB_vOWA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Cabin",
+    "directory": "fonts/Cabin",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Cabin/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cabin/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Cabin-Regular.ttf",
+        "face": "Regular",
+        "bytes": 74556,
+        "sha256": "00ab1bdf700378ee0c0cd80d9c4d8c51eb9a61b8d56933629ca8691af541ec64",
+        "source": "https://fonts.gstatic.com/s/cabin/v35/u-4X0qWljRw-PfU81xCKCpdpbgZJl6XFpfEd7eA9BIxxkV2EL7E.ttf"
+      },
+      {
+        "file": "Cabin-Bold.ttf",
+        "face": "Bold",
+        "bytes": 74336,
+        "sha256": "78fe8d48cdf1adc38f4dcaddcd763a934e78c83cd1ff71ee435d38bc75bb44a9",
+        "source": "https://fonts.gstatic.com/s/cabin/v35/u-4X0qWljRw-PfU81xCKCpdpbgZJl6XFpfEd7eA9BIxxkbqDL7E.ttf"
+      },
+      {
+        "file": "Cabin-Italic.ttf",
+        "face": "Italic",
+        "bytes": 64648,
+        "sha256": "8246e6529faccf0db6f46fad89224bc05cbbd8e9f700c7452dd88c6501863c89",
+        "source": "https://fonts.gstatic.com/s/cabin/v35/u-4V0qWljRw-Pd815fNqc8T_wAFcX-c37MPiNYlWniJ2hJXHx_Klwg.ttf"
+      },
+      {
+        "file": "Cabin-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 64504,
+        "sha256": "1311fe48ac4b552a93443080c4784468ee96b095a123001f510824a98f9a4b82",
+        "source": "https://fonts.gstatic.com/s/cabin/v35/u-4V0qWljRw-Pd815fNqc8T_wAFcX-c37MPiNYlWniJ2hJXHIPWlwg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Cardo",
+    "directory": "fonts/Cardo",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Cardo/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cardo/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Cardo-Regular.ttf",
+        "face": "Regular",
+        "bytes": 386300,
+        "sha256": "2b86847db9b2737b09281cb404487b2d2c0c003d8db41b94abdac07d683d42ca",
+        "source": "https://fonts.gstatic.com/s/cardo/v21/wlp_gwjKBV1pqiv_.ttf"
+      },
+      {
+        "file": "Cardo-Bold.ttf",
+        "face": "Bold",
+        "bytes": 339964,
+        "sha256": "58ea42a4bd3edc123fb1e876c07eacd2a3bfbd829d3473b0c53cec2ba1279bec",
+        "source": "https://fonts.gstatic.com/s/cardo/v21/wlpygwjKBV1pqhND-aQR.ttf"
+      },
+      {
+        "file": "Cardo-Italic.ttf",
+        "face": "Italic",
+        "bytes": 252620,
+        "sha256": "148086e3b40c970e2db79446c8b00cefc95cfd88c73f928caba731b4d4662bb6",
+        "source": "https://fonts.gstatic.com/s/cardo/v21/wlpxgwjKBV1pqhv93IQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Catamaran",
+    "directory": "fonts/Catamaran",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Catamaran/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/catamaran/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Catamaran-Regular.ttf",
+        "face": "Regular",
+        "bytes": 51680,
+        "sha256": "2d52b2c5266f1285fd21ff5f75c653ee037c5cf2d01b18f3b5129c4fa935265e",
+        "source": "https://fonts.gstatic.com/s/catamaran/v28/o-0bIpQoyXQa2RxT7-5B6Ryxs2E_6n1iPHjd1ak.ttf"
+      },
+      {
+        "file": "Catamaran-Bold.ttf",
+        "face": "Bold",
+        "bytes": 51636,
+        "sha256": "072da90134ae8ad9f7858c2f203814de16720df8395cb5415294dd835ebac8de",
+        "source": "https://fonts.gstatic.com/s/catamaran/v28/o-0bIpQoyXQa2RxT7-5B6Ryxs2E_6n1iPJ_a1ak.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Caveat",
+    "directory": "fonts/Caveat",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Caveat/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Caveat-Regular.ttf",
+        "face": "Regular",
+        "bytes": 251024,
+        "sha256": "012f33f9814bf9614973983335c3a375fe267c094e7c09a02a276cd1dcd4180a",
+        "source": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9SII.ttf"
+      },
+      {
+        "file": "Caveat-Bold.ttf",
+        "face": "Bold",
+        "bytes": 251256,
+        "sha256": "f4365d9874c1b64026aca48786cf835a5decf2c740c06de04dbb05ce8c93ff37",
+        "source": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjRV6SII.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Cinzel",
+    "directory": "fonts/Cinzel",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Cinzel/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Cinzel-Regular.ttf",
+        "face": "Regular",
+        "bytes": 45884,
+        "sha256": "a0242f6698ae0d3220a29986a09274f9d1eddb4a24da4e50faf387fd1804eb7b",
+        "source": "https://fonts.gstatic.com/s/cinzel/v26/8vIU7ww63mVu7gtR-kwKxNvkNOjw-tbnTYo.ttf"
+      },
+      {
+        "file": "Cinzel-Bold.ttf",
+        "face": "Bold",
+        "bytes": 46124,
+        "sha256": "2c6b1ff0d368efb73636700b69dbef707fa5602a06d085a4e91e5125082651f0",
+        "source": "https://fonts.gstatic.com/s/cinzel/v26/8vIU7ww63mVu7gtR-kwKxNvkNOjw-jHgTYo.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Comfortaa",
+    "directory": "fonts/Comfortaa",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Comfortaa/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/comfortaa/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Comfortaa-Regular.ttf",
+        "face": "Regular",
+        "bytes": 110000,
+        "sha256": "c5633dc8323c788158d456e461bacc78d251f713e33228527765a1f3fa84ec03",
+        "source": "https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMPrQ.ttf"
+      },
+      {
+        "file": "Comfortaa-Bold.ttf",
+        "face": "Bold",
+        "bytes": 110172,
+        "sha256": "990742fd8ec75da91f4eabcce954f36316de713e1ff0140eeefda0db1c44f91f",
+        "source": "https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4Y_LPrQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Cormorant Garamond",
+    "directory": "fonts/CormorantGaramond",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/CormorantGaramond/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "CormorantGaramond-Regular.ttf",
+        "face": "Regular",
+        "bytes": 290236,
+        "sha256": "6d37a86241a25d63f8fe6018b4c083449886b7165c1acb15edd0f574f690ecf7",
+        "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86GnM.ttf"
+      },
+      {
+        "file": "CormorantGaramond-Bold.ttf",
+        "face": "Bold",
+        "bytes": 289992,
+        "sha256": "440daf036a35abd6d2bdfa92b14ab0f150cce690fe6d767ee5cab15a1a10a87f",
+        "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_hg9GnM.ttf"
+      },
+      {
+        "file": "CormorantGaramond-Italic.ttf",
+        "face": "Italic",
+        "bytes": 293036,
+        "sha256": "0b9a8a33cfaa624d30f70f9b6686da769b319b8c37a55af16e29fef690108bbf",
+        "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jDOjw.ttf"
+      },
+      {
+        "file": "CormorantGaramond-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 293116,
+        "sha256": "33b46553a852ffd5ee5d7c6301a135c779e1d97d8938cc67be14e4060edb6431",
+        "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5FTfOjw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Courgette",
+    "directory": "fonts/Courgette",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Courgette/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/courgette/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Courgette-Regular.ttf",
+        "face": "Regular",
+        "bytes": 117596,
+        "sha256": "9950490ccc48d4acbf950a28709e8799bf06996a2e4feafc8ed29e248525acba",
+        "source": "https://fonts.gstatic.com/s/courgette/v19/wEO_EBrAnc9BLjLQAUkFUQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Courier Prime",
+    "directory": "fonts/CourierPrime",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/CourierPrime/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/courierprime/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "CourierPrime-Regular.ttf",
+        "face": "Regular",
+        "bytes": 66444,
+        "sha256": "b03b41606b4469bd908aaa83146ba19d34cbeab1ce11fac0074d0d8fe9eba6cc",
+        "source": "https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELWwY.ttf"
+      },
+      {
+        "file": "CourierPrime-Bold.ttf",
+        "face": "Bold",
+        "bytes": 68080,
+        "sha256": "79d4be90ecb99d03ca5474a4e688e2fb45abcd4a9c348164c3aa9166c67cd53b",
+        "source": "https://fonts.gstatic.com/s/courierprime/v11/u-4k0q2lgwslOqpF_6gQ8kELY7pMf-c.ttf"
+      },
+      {
+        "file": "CourierPrime-Italic.ttf",
+        "face": "Italic",
+        "bytes": 75488,
+        "sha256": "491b12db874ee76b6f96c1fe8259d081379de392a98666ff185b416d41073aaa",
+        "source": "https://fonts.gstatic.com/s/courierprime/v11/u-4n0q2lgwslOqpF_6gQ8kELawRpXw.ttf"
+      },
+      {
+        "file": "CourierPrime-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 76376,
+        "sha256": "df38461921897a3947fc986875f2a876ad13686a0270a16df06840af39c62b9a",
+        "source": "https://fonts.gstatic.com/s/courierprime/v11/u-4i0q2lgwslOqpF_6gQ8kELawRR4-Lfrg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Cousine",
+    "directory": "fonts/Cousine",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Cousine/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/cousine/main/LICENSE.txt",
+    "note": "Metric-compatible with Courier New",
+    "files": [
+      {
+        "file": "Cousine-Regular.ttf",
+        "face": "Regular",
+        "bytes": 296856,
+        "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+        "source": "https://raw.githubusercontent.com/googlefonts/cousine/main/fonts/ttf/Cousine-Regular.ttf"
+      },
+      {
+        "file": "Cousine-Bold.ttf",
+        "face": "Bold",
+        "bytes": 298048,
+        "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+        "source": "https://raw.githubusercontent.com/googlefonts/cousine/main/fonts/ttf/Cousine-Bold.ttf"
+      },
+      {
+        "file": "Cousine-Italic.ttf",
+        "face": "Italic",
+        "bytes": 306880,
+        "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+        "source": "https://raw.githubusercontent.com/googlefonts/cousine/main/fonts/ttf/Cousine-Italic.ttf"
+      },
+      {
+        "file": "Cousine-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 308292,
+        "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+        "source": "https://raw.githubusercontent.com/googlefonts/cousine/main/fonts/ttf/Cousine-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Crimson Text",
+    "directory": "fonts/CrimsonText",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/CrimsonText/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/crimsontext/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "CrimsonText-Regular.ttf",
+        "face": "Regular",
+        "bytes": 98516,
+        "sha256": "72c4209c94de3e6ac6f4f2256ae604174102bbed26ec2a14948024cb86f5c10f",
+        "source": "https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJvaA.ttf"
+      },
+      {
+        "file": "CrimsonText-Bold.ttf",
+        "face": "Bold",
+        "bytes": 102364,
+        "sha256": "0613f2f47f8c76e8b7a99be0545b388c1ee87265952afa41b9a06ae64ecd7799",
+        "source": "https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJX1C12Cw.ttf"
+      },
+      {
+        "file": "CrimsonText-Italic.ttf",
+        "face": "Italic",
+        "bytes": 100956,
+        "sha256": "83466d53467784622cc164f306e505695537aff9f5835310abbbf48b6b5c3c99",
+        "source": "https://fonts.gstatic.com/s/crimsontext/v19/wlpogwHKFkZgtmSR3NB0oRJfaghW.ttf"
+      },
+      {
+        "file": "CrimsonText-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 104768,
+        "sha256": "0124cf8b8f770ba6e29bb16419aa1f0778e5e7dd858f81e18976ac8300da481d",
+        "source": "https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajDqDtNV.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Dancing Script",
+    "directory": "fonts/DancingScript",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/DancingScript/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "DancingScript-Regular.ttf",
+        "face": "Regular",
+        "bytes": 76340,
+        "sha256": "cbf45d12702db573b174863d83fc137f29ac270240f289aa41942b36032d5201",
+        "source": "https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSoHTQ.ttf"
+      },
+      {
+        "file": "DancingScript-Bold.ttf",
+        "face": "Bold",
+        "bytes": 76596,
+        "sha256": "d2b3a6ce8d91be38a76aa1a1696a9e184140ac5fb5c3aa6a1b8f03dabd9560ee",
+        "source": "https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B1i0HTQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "DM Mono",
+    "directory": "fonts/DMMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/DMMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmmono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "DMMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 44784,
+        "sha256": "c97fcd822f825e9e731867b650a39ee678b609bead29385e320171b573ec0910",
+        "source": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYhh0.ttf"
+      },
+      {
+        "file": "DMMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 46356,
+        "sha256": "7f48eb9db9f01d234ba522e045a7b2ed590d97319510facf2eb047ab948b6431",
+        "source": "https://fonts.gstatic.com/s/dmmono/v16/aFTW7PB1QTsUX8KYth-QAQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "DM Sans",
+    "directory": "fonts/DMSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/DMSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "DMSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 48280,
+        "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9",
+        "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf"
+      },
+      {
+        "file": "DMSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 48200,
+        "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211",
+        "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf"
+      },
+      {
+        "file": "DMSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 51144,
+        "sha256": "cb30796ef338a70498e301f2c333f00d4fc23bacfa267be09673fdac43356a96",
+        "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2rp2ywxg089UriCZaSExd86J3t9jz86Mvy4qCRAL19DksVat-JDW3z.ttf"
+      },
+      {
+        "file": "DMSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 51128,
+        "sha256": "928953e78cf66c433f9de6911079719dfb124154addbe4575f45912cfaac3b34",
+        "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2rp2ywxg089UriCZaSExd86J3t9jz86Mvy4qCRAL19DksVat9uCm3z.ttf"
+      }
+    ]
+  },
+  {
+    "family": "DM Serif Display",
+    "directory": "fonts/DMSerifDisplay",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/DMSerifDisplay/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "DMSerifDisplay-Regular.ttf",
+        "face": "Regular",
+        "bytes": 70348,
+        "sha256": "c03775f8cc3db88cfea259b231abe13f94e6a3d3cb01c09477a2e42a1f5919e1",
+        "source": "https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFnOHM81r4j6k0gjAW3mujVU2B2K_c.ttf"
+      },
+      {
+        "file": "DMSerifDisplay-Italic.ttf",
+        "face": "Italic",
+        "bytes": 68312,
+        "sha256": "0ab2fcacedaafc0a7536453d4a763f131ba83a636706d3ec2d685cf04478a920",
+        "source": "https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFhOHM81r4j6k0gjAW3mujVU2B2G_Vx1w.ttf"
+      }
+    ]
+  },
+  {
+    "family": "DM Serif Text",
+    "directory": "fonts/DMSerifText",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/DMSerifText/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmseriftext/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "DMSerifText-Regular.ttf",
+        "face": "Regular",
+        "bytes": 72128,
+        "sha256": "3b61a706af30ea29818e0c4795e26e7935a296001e076aa62e15be738c2b6809",
+        "source": "https://fonts.gstatic.com/s/dmseriftext/v13/rnCu-xZa_krGokauCeNq1wWyafM.ttf"
+      },
+      {
+        "file": "DMSerifText-Italic.ttf",
+        "face": "Italic",
+        "bytes": 68228,
+        "sha256": "64c0f8e88fb59c8ac0bd566630e022b0985c20c580debd91421ef730fe3c0f3e",
+        "source": "https://fonts.gstatic.com/s/dmseriftext/v13/rnCw-xZa_krGokauCeNq1wWyWfGFWA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Domine",
+    "directory": "fonts/Domine",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Domine/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/domine/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Domine-Regular.ttf",
+        "face": "Regular",
+        "bytes": 64468,
+        "sha256": "b3e23e3697134f27de4818c9a39b203dea668b2ef0cc991c9951a9e621e24f8b",
+        "source": "https://fonts.gstatic.com/s/domine/v25/L0xhDFMnlVwD4h3Lt9JWnbX3jG-2X3LAI10.ttf"
+      },
+      {
+        "file": "Domine-Bold.ttf",
+        "face": "Bold",
+        "bytes": 64552,
+        "sha256": "89d270fc639b928e2ab381c3bd0b82630f7bd4aed699ad009cfc6458495be44b",
+        "source": "https://fonts.gstatic.com/s/domine/v25/L0xhDFMnlVwD4h3Lt9JWnbX3jG-2X5XHI10.ttf"
+      }
+    ]
+  },
+  {
+    "family": "EB Garamond",
+    "directory": "fonts/EBGaramond",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/EBGaramond/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "EBGaramond-Regular.ttf",
+        "face": "Regular",
+        "bytes": 389868,
+        "sha256": "934aa932b4bc1a75d883f7c3d4d5bbc8278e5e7fcc96d5440bbffd61050cf958",
+        "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RUAw.ttf"
+      },
+      {
+        "file": "EBGaramond-Bold.ttf",
+        "face": "Bold",
+        "bytes": 392040,
+        "sha256": "40b4eb8a3c92f651728bc285ac3acacec1005ef5436cf33a337ab5ffe86daf29",
+        "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-DPNUAw.ttf"
+      },
+      {
+        "file": "EBGaramond-Italic.ttf",
+        "face": "Italic",
+        "bytes": 339240,
+        "sha256": "9d2ca86044b885d085059c7e3bed21d6e31456a81a47761e7ade8cd390ebe71d",
+        "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7e8QI96.ttf"
+      },
+      {
+        "file": "EBGaramond-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 341916,
+        "sha256": "0091630894dabe073cfaecc65c10425d9e74dbf242943ea11f1c3cb533695dff",
+        "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7dbR496.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Encode Sans",
+    "directory": "fonts/EncodeSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/EncodeSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/encodesans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "EncodeSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 80172,
+        "sha256": "4f5f4b26042413f1a5d6966f182b8f38d32023abbe83c7e0c44ca6dad01c1927",
+        "source": "https://fonts.gstatic.com/s/encodesans/v23/LDIcapOFNxEwR-Bd1O9uYNmnUQomAgE25imKSbHhROjLsZBWTSrQGGHjZtU.ttf"
+      },
+      {
+        "file": "EncodeSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 80636,
+        "sha256": "c85299d1939f66ee8dd3d428f6231e96675571048c6a405d494ec98dcba8d60c",
+        "source": "https://fonts.gstatic.com/s/encodesans/v23/LDIcapOFNxEwR-Bd1O9uYNmnUQomAgE25imKSbHhROjLsZBWTSrQGIbkZtU.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Exo 2",
+    "directory": "fonts/Exo2",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Exo2/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/exo2/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Exo2-Regular.ttf",
+        "face": "Regular",
+        "bytes": 143780,
+        "sha256": "da4afb13d2fdc3c5a92ca1f68ea2c76d1fa465bbad986780eea396539dcad2d9",
+        "source": "https://fonts.gstatic.com/s/exo2/v26/7cH1v4okm5zmbvwkAx_sfcEuiD8jvvKcPg.ttf"
+      },
+      {
+        "file": "Exo2-Bold.ttf",
+        "face": "Bold",
+        "bytes": 143896,
+        "sha256": "d29a80ec96f88b2ea92ad574b7ddf53044e77e7ee3498668a930a55add9efcb0",
+        "source": "https://fonts.gstatic.com/s/exo2/v26/7cH1v4okm5zmbvwkAx_sfcEuiD8jWfWcPg.ttf"
+      },
+      {
+        "file": "Exo2-Italic.ttf",
+        "face": "Italic",
+        "bytes": 143740,
+        "sha256": "25d077a80bb1a792f2f44f0caece6be1d322c13c028fa0d36d79d1fccb58563f",
+        "source": "https://fonts.gstatic.com/s/exo2/v26/7cH3v4okm5zmbtYtMeA0FKq0Jjg2drF0fdC6.ttf"
+      },
+      {
+        "file": "Exo2-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 143880,
+        "sha256": "76a13f08d14a5b53dab85a2330e59380f33772ea17335f89ed56370baa9db2f2",
+        "source": "https://fonts.gstatic.com/s/exo2/v26/7cH3v4okm5zmbtYtMeA0FKq0Jjg2drGTetC6.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Figtree",
+    "directory": "fonts/Figtree",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Figtree/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Figtree-Regular.ttf",
+        "face": "Regular",
+        "bytes": 35976,
+        "sha256": "81f3fc9d8d4e307e5ae0dd43a03d22eb90d50b6cc72241552c460a59b6731b31",
+        "source": "https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_d_QF5e.ttf"
+      },
+      {
+        "file": "Figtree-Bold.ttf",
+        "face": "Bold",
+        "bytes": 36164,
+        "sha256": "88aad0bfccf47bc631abd1351a0c815be98edf58c2c8706f72deb24a531639d6",
+        "source": "https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_eYR15e.ttf"
+      },
+      {
+        "file": "Figtree-Italic.ttf",
+        "face": "Italic",
+        "bytes": 36036,
+        "sha256": "b2a0df13c8a787824047f29997ad4dcb7fd229fc75a8cbd5b8c5c2fb686f18f8",
+        "source": "https://fonts.gstatic.com/s/figtree/v9/_Xm9-HUzqDCFdgfMm4GnA4aZFrUvtOK3A7YdyEU.ttf"
+      },
+      {
+        "file": "Figtree-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 36348,
+        "sha256": "7f80d0c2d2f53c44b91793f00f2cceb71328f85ff2607c96e14662d7419faa6b",
+        "source": "https://fonts.gstatic.com/s/figtree/v9/_Xm9-HUzqDCFdgfMm4GnA4aZFrUvtOK3A1EayEU.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Fira Code",
+    "directory": "fonts/FiraCode",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/FiraCode/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/firacode/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "FiraCode-Regular.ttf",
+        "face": "Regular",
+        "bytes": 178748,
+        "sha256": "edc273e94e72c8ee4279c8406f65373d96c518e3fea9cc3f121fed51283e0e70",
+        "source": "https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_D1sFVc.ttf"
+      },
+      {
+        "file": "FiraCode-Bold.ttf",
+        "face": "Bold",
+        "bytes": 179384,
+        "sha256": "67941ae3787edeffd80ab437e8ba99667002d9fae22c2cbb80c1553f2d90ab79",
+        "source": "https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_NprFVc.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Fira Sans",
+    "directory": "fonts/FiraSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/FiraSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/firasans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "FiraSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 304540,
+        "sha256": "848a44b912bc756fe5b1be7a0a82e58b38da321ce29970d69d38dd864790c8c5",
+        "source": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5VfkA.ttf"
+      },
+      {
+        "file": "FiraSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 335196,
+        "sha256": "ecaef073dcc8ae30830774ea1e456392b7ca618e4d4c3b45a9869cc70eeb71b6",
+        "source": "https://fonts.gstatic.com/s/firasans/v18/va9B4kDNxMZdWfMOD5VnLK3uQQ.ttf"
+      },
+      {
+        "file": "FiraSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 317120,
+        "sha256": "416f983c462967ae3d0da60ae9639d13ff85c169ad416241b2fd8dd16e430034",
+        "source": "https://fonts.gstatic.com/s/firasans/v18/va9C4kDNxMZdWfMOD5VvkojO.ttf"
+      },
+      {
+        "file": "FiraSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 350000,
+        "sha256": "1ebd8813ec2ebf73c1a16bb6fc77149d83f866e0b152e263479ced2e454795b0",
+        "source": "https://fonts.gstatic.com/s/firasans/v18/va9f4kDNxMZdWfMOD5VvkrByRBf_.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Frank Ruhl Libre",
+    "directory": "fonts/FrankRuhlLibre",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/FrankRuhlLibre/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/frankruhllibre/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "FrankRuhlLibre-Regular.ttf",
+        "face": "Regular",
+        "bytes": 66932,
+        "sha256": "89478e290c257456eb61d846bea77ab06d944f09c7f84000c4fd8cdedde6845a",
+        "source": "https://fonts.gstatic.com/s/frankruhllibre/v23/j8_96_fAw7jrcalD7oKYNX0QfAnPcbzNEEB7OoicBw7FYVqQ.ttf"
+      },
+      {
+        "file": "FrankRuhlLibre-Bold.ttf",
+        "face": "Bold",
+        "bytes": 67000,
+        "sha256": "148f52c4a2be4676aab8ca8da8ef0fa07a08a94ec684e65206e1afd5f4ee6265",
+        "source": "https://fonts.gstatic.com/s/frankruhllibre/v23/j8_96_fAw7jrcalD7oKYNX0QfAnPcbzNEEB7OoicBw4iZlqQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Fredoka",
+    "directory": "fonts/Fredoka",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Fredoka/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Fredoka-Regular.ttf",
+        "face": "Regular",
+        "bytes": 48856,
+        "sha256": "7fe52d17e4c5c80ec74c9b26cb635d593e72cfc30cc189dab7a0babece57e153",
+        "source": "https://fonts.gstatic.com/s/fredoka/v17/X7nP4b87HvSqjb_WIi2yDCRwoQ_k7367_B-i2yQag0-mac3O8SLMFg.ttf"
+      },
+      {
+        "file": "Fredoka-Bold.ttf",
+        "face": "Bold",
+        "bytes": 48588,
+        "sha256": "a7d1d662d6afe2bc7f9ba11dc6247eb06d9587c2210fee04d9edb83d555670c2",
+        "source": "https://fonts.gstatic.com/s/fredoka/v17/X7nP4b87HvSqjb_WIi2yDCRwoQ_k7367_B-i2yQag0-mac3OFiXMFg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Gelasio",
+    "directory": "fonts/Gelasio",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Gelasio/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/gelasio/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Gelasio-Regular.ttf",
+        "face": "Regular",
+        "bytes": 100964,
+        "sha256": "7884ef501e51508afee5a77b754325d21940cefaceea86cd679bf446295f088a",
+        "source": "https://fonts.gstatic.com/s/gelasio/v14/cIfiMaFfvUQxTTqS3iKJkLGbI41wQL8Ilycs.ttf"
+      },
+      {
+        "file": "Gelasio-Bold.ttf",
+        "face": "Bold",
+        "bytes": 101228,
+        "sha256": "7c4853718408254af7b338bbfa9f04cdac8eaab75d9afde81943a1be543c4e2c",
+        "source": "https://fonts.gstatic.com/s/gelasio/v14/cIfiMaFfvUQxTTqS3iKJkLGbI41wQL_vkCcs.ttf"
+      },
+      {
+        "file": "Gelasio-Italic.ttf",
+        "face": "Italic",
+        "bytes": 102636,
+        "sha256": "de9ed7510fb157ff693703a03152f7960ac770259e15361921aba2a87f230435",
+        "source": "https://fonts.gstatic.com/s/gelasio/v14/cIfsMaFfvUQxTTqS9Cu7b2nySBfeR6rA1M9v8zQ.ttf"
+      },
+      {
+        "file": "Gelasio-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 102728,
+        "sha256": "962c209baa1a7c036b9d00236199bb3026dc64460df3e7bdf202faae65d18fb2",
+        "source": "https://fonts.gstatic.com/s/gelasio/v14/cIfsMaFfvUQxTTqS9Cu7b2nySBfeR6rA1Cho8zQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Great Vibes",
+    "directory": "fonts/GreatVibes",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/GreatVibes/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/greatvibes/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "GreatVibes-Regular.ttf",
+        "face": "Regular",
+        "bytes": 362736,
+        "sha256": "9d76b8c67f5289c310114c935c5c3831fc3c25bc2bb888a28210c1659d701b9e",
+        "source": "https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN-XC.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Heebo",
+    "directory": "fonts/Heebo",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Heebo/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/heebo/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Heebo-Regular.ttf",
+        "face": "Regular",
+        "bytes": 43956,
+        "sha256": "c3e828690d20e344b2a0c9bcd3d64b21d62d65d465c21dd6117dd33fb5fe2532",
+        "source": "https://fonts.gstatic.com/s/heebo/v28/NGSpv5_NC0k9P_v6ZUCbLRAHxK1EiSyccg.ttf"
+      },
+      {
+        "file": "Heebo-Bold.ttf",
+        "face": "Bold",
+        "bytes": 44304,
+        "sha256": "ff9e18d0f96e813c1668406a70bddbe7419ad7b926d772a1bfc06c617d9b688a",
+        "source": "https://fonts.gstatic.com/s/heebo/v28/NGSpv5_NC0k9P_v6ZUCbLRAHxK1Ebiuccg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Hind",
+    "directory": "fonts/Hind",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Hind/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hind/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Hind-Regular.ttf",
+        "face": "Regular",
+        "bytes": 291116,
+        "sha256": "f947664ff88db42e7b7dbcc5cf76f20de7e2fb46d16f50d0ac1ae3b46ac22f10",
+        "source": "https://fonts.gstatic.com/s/hind/v18/5aU69_a8oxmIRG4.ttf"
+      },
+      {
+        "file": "Hind-Bold.ttf",
+        "face": "Bold",
+        "bytes": 278416,
+        "sha256": "c62acc58d15d080171f637a956ff313a8a9d80b72889e788d663b38329288784",
+        "source": "https://fonts.gstatic.com/s/hind/v18/5aU19_a8oxmIfNJdIRs.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Homemade Apple",
+    "directory": "fonts/HomemadeApple",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/HomemadeApple/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/homemadeapple/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "HomemadeApple-Regular.ttf",
+        "face": "Regular",
+        "bytes": 108704,
+        "sha256": "9a97d4447953ab43ac279a8ea94a90749e809221586608b2ddd86b5159b5fa11",
+        "source": "https://fonts.gstatic.com/s/homemadeapple/v24/Qw3EZQFXECDrI2q789EKQZJob3x9.ttf"
+      }
+    ]
+  },
+  {
+    "family": "IBM Plex Mono",
+    "directory": "fonts/IBMPlexMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/IBMPlexMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "IBMPlexMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 128812,
+        "sha256": "a7fdc993f9f0387caedba4e42521136fa97e4c0837ae6239bf0413ccf8af00c2",
+        "source": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n5ig.ttf"
+      },
+      {
+        "file": "IBMPlexMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 131040,
+        "sha256": "5b2232ff598dd39860f606526399f64be06f0c286a638bad8a83e98c44c41ff6",
+        "source": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3pQP8lc.ttf"
+      },
+      {
+        "file": "IBMPlexMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 136412,
+        "sha256": "b8282cd74fb0321912a5f74aae7c0a50ef94af598fae65e6e8c4ad941d9a1fa9",
+        "source": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6pfjptAgt5VM-kVkqdyU8n1ioq0g.ttf"
+      },
+      {
+        "file": "IBMPlexMono-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 137020,
+        "sha256": "2eb90cf4f718e6e0f1e1e0c54ae35d6f479279cafcc941185109582f8ff23772",
+        "source": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6sfjptAgt5VM-kVkqdyU8n1ioSblJFhw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "IBM Plex Sans",
+    "directory": "fonts/IBMPlexSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/IBMPlexSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "IBMPlexSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 205252,
+        "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16",
+        "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAA.ttf"
+      },
+      {
+        "file": "IBMPlexSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 205220,
+        "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100",
+        "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAA.ttf"
+      },
+      {
+        "file": "IBMPlexSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 220108,
+        "sha256": "20cce584e83aebf7f7188abf9e3b47c20d84d7cfdd3450b2f97063c187a85aae",
+        "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g9.ttf"
+      },
+      {
+        "file": "IBMPlexSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 220136,
+        "sha256": "300315cc82352dc2fad308be7b94afc099515692c6a460a3551ee424d212a9ee",
+        "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg9.ttf"
+      }
+    ]
+  },
+  {
+    "family": "IBM Plex Serif",
+    "directory": "fonts/IBMPlexSerif",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/IBMPlexSerif/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexserif/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "IBMPlexSerif-Regular.ttf",
+        "face": "Regular",
+        "bytes": 153708,
+        "sha256": "f465fe7b08b7668e2255d26bb85fdd56cfdd5fc86e1f8fd73f48254e3c287a49",
+        "source": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkThUY.ttf"
+      },
+      {
+        "file": "IBMPlexSerif-Bold.ttf",
+        "face": "Bold",
+        "bytes": 154304,
+        "sha256": "dd85783f5591eec5a12f3ead6c2a4885099b53f43f2533bc1d71d8450cd01b41",
+        "source": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi2k_hIz.ttf"
+      },
+      {
+        "file": "IBMPlexSerif-Italic.ttf",
+        "face": "Italic",
+        "bytes": 163540,
+        "sha256": "16a72d312126a292dbf5e762cfb58ad0e00714f12af6f3e1a3ab5a0c37a4e93f",
+        "source": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizBREVNn1dOx-zrZ2X3pZvkTiUa2zI.ttf"
+      },
+      {
+        "file": "IBMPlexSerif-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 163356,
+        "sha256": "1f8fde1841817f44e5fda7f62d6ef543d2a3d3acb64f8222181cf38b3ed4a4ce",
+        "source": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizGREVNn1dOx-zrZ2X3pZvkTiUa4442q14.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Inconsolata",
+    "directory": "fonts/Inconsolata",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Inconsolata/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/inconsolata/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Inconsolata-Regular.ttf",
+        "face": "Regular",
+        "bytes": 93856,
+        "sha256": "a3101dfafb0f3b82ad95023cd08ed6e5b998f7b374633b940177af5f69e75432",
+        "source": "https://fonts.gstatic.com/s/inconsolata/v37/QldgNThLqRwH-OJ1UHjlKENVzkWGVkL3GZQmAwLYxYWI2qfdm7Lpp4U8aRo.ttf"
+      },
+      {
+        "file": "Inconsolata-Bold.ttf",
+        "face": "Bold",
+        "bytes": 94252,
+        "sha256": "df9e1e36922056fc67ad3a768c294c405df0263234454affb26823e9a6ac2f30",
+        "source": "https://fonts.gstatic.com/s/inconsolata/v37/QldgNThLqRwH-OJ1UHjlKENVzkWGVkL3GZQmAwLYxYWI2qfdm7Lpp2I7aRo.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Indie Flower",
+    "directory": "fonts/IndieFlower",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/IndieFlower/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/indieflower/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "IndieFlower-Regular.ttf",
+        "face": "Regular",
+        "bytes": 46456,
+        "sha256": "a33e8d2bcba4341d07bf2dc165a3af90984c99e38b7dd7dfcbd9bf1a13597f83",
+        "source": "https://fonts.gstatic.com/s/indieflower/v24/m8JVjfNVeKWVnh3QMuKkFcZlbg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Inter",
+    "directory": "fonts/Inter",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Inter/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Inter-Regular.ttf",
+        "face": "Regular",
+        "bytes": 324820,
+        "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+        "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf"
+      },
+      {
+        "file": "Inter-Bold.ttf",
+        "face": "Bold",
+        "bytes": 326468,
+        "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+        "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf"
+      },
+      {
+        "file": "Inter-Italic.ttf",
+        "face": "Italic",
+        "bytes": 328252,
+        "sha256": "ef8f755d933b9310804cc9152f1f18cb2ac460d6b05054ec913d889c9f11f79e",
+        "source": "https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dthjQ.ttf"
+      },
+      {
+        "file": "Inter-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 330132,
+        "sha256": "c1811d32ac0f6eed1bbf57529f2ecdfc6c717d48a969dd864942436315a1b198",
+        "source": "https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcPtxhjQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "JetBrains Mono",
+    "directory": "fonts/JetBrainsMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/JetBrainsMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "JetBrainsMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 112172,
+        "sha256": "44ce4a84f20d60f24539bd0cef11f79c29e38609e0f8adf18551c9794a5d9dc3",
+        "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPQ.ttf"
+      },
+      {
+        "file": "JetBrainsMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 112092,
+        "sha256": "a1d92abc6b02a87faed23d98067ab1027e8e95242fd7c9978a072ea383b89d1a",
+        "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8L6tjPQ.ttf"
+      },
+      {
+        "file": "JetBrainsMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 114960,
+        "sha256": "f3ad0f703a734b38b49b3ee2d8121ef2718fba185198c3482e81a618272cb4af",
+        "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDba2o-flEEny0FZhsfKu5WU4xD-IQ-PuZJJXxfpAO-LflOQ.ttf"
+      },
+      {
+        "file": "JetBrainsMono-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 114956,
+        "sha256": "cc17f1489da4f8a376839e183f61c8e5256d0a974aaa99a196c847455b6116d0",
+        "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDba2o-flEEny0FZhsfKu5WU4xD-IQ-PuZJJXxfpAO9seVOQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Josefin Sans",
+    "directory": "fonts/JosefinSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/JosefinSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/josefinsans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "JosefinSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 57844,
+        "sha256": "51db65928e13442537cf58237592cb49aad1ac5e24345e11283d7ed5723e6793",
+        "source": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_DjQXME.ttf"
+      },
+      {
+        "file": "JosefinSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 57720,
+        "sha256": "03c22cfb3121845c2e3201ce354780011431564c496653d36a63f78005998355",
+        "source": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_N_XXME.ttf"
+      },
+      {
+        "file": "JosefinSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 62100,
+        "sha256": "a9f68738c67579aab7aec946c11d43e74a2b93ab0868ef8beda76066a1a02951",
+        "source": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3JZQNVED7rKGKxtqIqX5EUCGZ2dIn0FyA96fCTtIJhKg.ttf"
+      },
+      {
+        "file": "JosefinSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 62012,
+        "sha256": "eaf5619429634f6baa7750ddb2ab4ed9b2d2183cc41b01d28886916f8e345dc2",
+        "source": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3JZQNVED7rKGKxtqIqX5EUCGZ2dIn0FyA96fCTU4VhKg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Jost",
+    "directory": "fonts/Jost",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Jost/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Jost-Regular.ttf",
+        "face": "Regular",
+        "bytes": 58796,
+        "sha256": "c3143e923ed1ca7bdf27f96c351fbafaebcbd3cf3f4c2d30d03e6c7f98e73d7a",
+        "source": "https://fonts.gstatic.com/s/jost/v20/92zPtBhPNqw79Ij1E865zBUv7myjJQVG.ttf"
+      },
+      {
+        "file": "Jost-Bold.ttf",
+        "face": "Bold",
+        "bytes": 58880,
+        "sha256": "3e49280c154002dcbab4344a77ad291d5587d4157b24b5a02341f68cccd24615",
+        "source": "https://fonts.gstatic.com/s/jost/v20/92zPtBhPNqw79Ij1E865zBUv7mxEIgVG.ttf"
+      },
+      {
+        "file": "Jost-Italic.ttf",
+        "face": "Italic",
+        "bytes": 62580,
+        "sha256": "4cb5c06a67253d09103837dadb65444da32e9e81f9ef8fe0edfc3fd6790fc00e",
+        "source": "https://fonts.gstatic.com/s/jost/v20/92zJtBhPNqw73oHH7BbQp4-B6XlrZu0FNI0.ttf"
+      },
+      {
+        "file": "Jost-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 62556,
+        "sha256": "40cc035ccf7c2458392105b2df7a48017d6b0673dcab123f9ed6595104951ef9",
+        "source": "https://fonts.gstatic.com/s/jost/v20/92zJtBhPNqw73oHH7BbQp4-B6XlrZgoCNI0.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Kanit",
+    "directory": "fonts/Kanit",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Kanit/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/kanit/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Kanit-Regular.ttf",
+        "face": "Regular",
+        "bytes": 168768,
+        "sha256": "0b101fdc1a77fb29137731819bf164b3e9b4da19b22a7b2295f0e233c53c486d",
+        "source": "https://fonts.gstatic.com/s/kanit/v17/nKKZ-Go6G5tXcoaS.ttf"
+      },
+      {
+        "file": "Kanit-Bold.ttf",
+        "face": "Bold",
+        "bytes": 171900,
+        "sha256": "72213d8d3b09dc14036b2efdcdbe12d2cdf0ed6f0389dff55f0c762ddae9104f",
+        "source": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4uPiWg.ttf"
+      },
+      {
+        "file": "Kanit-Italic.ttf",
+        "face": "Italic",
+        "bytes": 170900,
+        "sha256": "3fe0ae6ba8135a5be6887e3828bb2c53406b067b3ef4490948210583b10c21d6",
+        "source": "https://fonts.gstatic.com/s/kanit/v17/nKKX-Go6G5tXcraQGwU.ttf"
+      },
+      {
+        "file": "Kanit-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 179332,
+        "sha256": "4b08f403fd98bf9b233b9ad70e24a6fb83816628de11d648cea0257ca2c1c469",
+        "source": "https://fonts.gstatic.com/s/kanit/v17/nKKS-Go6G5tXcraQI7mlVaQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Karla",
+    "directory": "fonts/Karla",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Karla/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/karla/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Karla-Regular.ttf",
+        "face": "Regular",
+        "bytes": 41512,
+        "sha256": "312f8ebaede0db3bb202ee6b116cbe0d467e109b69b93b1e8ff869fc76a210d1",
+        "source": "https://fonts.gstatic.com/s/karla/v33/qkBIXvYC6trAT55ZBi1ueQVIjQTD-JqqFA.ttf"
+      },
+      {
+        "file": "Karla-Bold.ttf",
+        "face": "Bold",
+        "bytes": 41572,
+        "sha256": "0513554cac9d5c8c9fa1f789dae0e3db1a3c7278fc532143ccf932502f2ddb46",
+        "source": "https://fonts.gstatic.com/s/karla/v33/qkBIXvYC6trAT55ZBi1ueQVIjQTDH52qFA.ttf"
+      },
+      {
+        "file": "Karla-Italic.ttf",
+        "face": "Italic",
+        "bytes": 42360,
+        "sha256": "ee54ff2d92cfc71311f1d94683ccd5e0ca13d88a553300adf7dd945bcc5be506",
+        "source": "https://fonts.gstatic.com/s/karla/v33/qkBKXvYC6trAT7RQNNK2EG7SIwPWMNlCV0lP.ttf"
+      },
+      {
+        "file": "Karla-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 42384,
+        "sha256": "a0746cfd978bcdc1212695e06f21a81de2508dfe2e753808e56fb87c4b0f21c0",
+        "source": "https://fonts.gstatic.com/s/karla/v33/qkBKXvYC6trAT7RQNNK2EG7SIwPWMNmlUElP.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Kaushan Script",
+    "directory": "fonts/KaushanScript",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/KaushanScript/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/kaushanscript/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "KaushanScript-Regular.ttf",
+        "face": "Regular",
+        "bytes": 179848,
+        "sha256": "423a2aa7c70d3e00312dfe35d3f6ba44ab6bf062ad4480437fc65dcc5d596c6e",
+        "source": "https://fonts.gstatic.com/s/kaushanscript/v19/vm8vdRfvXFLG3OLnsO15WYS5DF7_.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lato",
+    "directory": "fonts/Lato",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Lato/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/OFL.txt",
+    "note": "",
+    "files": [
+      {
+        "file": "Lato-Regular.ttf",
+        "face": "Regular",
+        "bytes": 656568,
+        "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+        "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Regular.ttf"
+      },
+      {
+        "file": "Lato-Bold.ttf",
+        "face": "Bold",
+        "bytes": 656544,
+        "sha256": "8a0aace75d33794eece4b28187bfc1df0bbd2888b5d8a56e01788c8d65d16be1",
+        "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Bold.ttf"
+      },
+      {
+        "file": "Lato-Italic.ttf",
+        "face": "Italic",
+        "bytes": 722900,
+        "sha256": "e399c44efe1387100531d26c7e4800c5d12251b890d6654a3098c7c679cb1786",
+        "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Italic.ttf"
+      },
+      {
+        "file": "Lato-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 698364,
+        "sha256": "62c1b7f0d2e74b45960154c3520efc337b553db0961bfdc950d5618334596cc8",
+        "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lexend",
+    "directory": "fonts/Lexend",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Lexend/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lexend/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Lexend-Regular.ttf",
+        "face": "Regular",
+        "bytes": 70700,
+        "sha256": "89d2152dafc3b2033dc61ca9c85695ab86dbe17f534732ae092c060023d7e4a3",
+        "source": "https://fonts.gstatic.com/s/lexend/v26/wlptgwvFAVdoq2_F94zlCfv0bz1WCzsW_LA.ttf"
+      },
+      {
+        "file": "Lexend-Bold.ttf",
+        "face": "Bold",
+        "bytes": 70952,
+        "sha256": "7eca286b060cae36de89344033a6deaaeb40ad809fbfc160bf872858300274c2",
+        "source": "https://fonts.gstatic.com/s/lexend/v26/wlptgwvFAVdoq2_F94zlCfv0bz1WC9wR_LA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Libre Baskerville",
+    "directory": "fonts/LibreBaskerville",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/LibreBaskerville/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebaskerville/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "LibreBaskerville-Regular.ttf",
+        "face": "Regular",
+        "bytes": 106728,
+        "sha256": "f5bc4341f15de5e877d8d95b6b14b33e9a3da1f8fef4ed0700ed407f096cffb6",
+        "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4SCQ.ttf"
+      },
+      {
+        "file": "LibreBaskerville-Bold.ttf",
+        "face": "Bold",
+        "bytes": 106752,
+        "sha256": "8b008ffdae31b314657cb8e28d822da09893035d06bad9b1ab53ea762549cbd1",
+        "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17ujFgkSCQ.ttf"
+      },
+      {
+        "file": "LibreBaskerville-Italic.ttf",
+        "face": "Italic",
+        "bytes": 109748,
+        "sha256": "b2149da8101de6ecbc0d5ea9616a0a0a45fbd01701f012a0ae9b0d0ed733c070",
+        "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKWZrc3Hgbbcjq75U4uslyuy4kn0qNccR04_RUJeby2OU36SgNK.ttf"
+      },
+      {
+        "file": "LibreBaskerville-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 110032,
+        "sha256": "98ccff0ec50430e03ac0ec19c4e46bb15a90092bae861290f4464b39740228e8",
+        "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKWZrc3Hgbbcjq75U4uslyuy4kn0qNccR04_RUJeby2OU0dTQNK.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Libre Franklin",
+    "directory": "fonts/LibreFranklin",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/LibreFranklin/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/librefranklin/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "LibreFranklin-Regular.ttf",
+        "face": "Regular",
+        "bytes": 106428,
+        "sha256": "b03fb188d88811436d8b7d7b2b4964921a2c4416f0c042c7ecdb443dcd6e999d",
+        "source": "https://fonts.gstatic.com/s/librefranklin/v20/jizOREVItHgc8qDIbSTKq4XkRg8T88bjFuXOnduhLsWUBw.ttf"
+      },
+      {
+        "file": "LibreFranklin-Bold.ttf",
+        "face": "Bold",
+        "bytes": 106528,
+        "sha256": "0e8948888ff7e981ed6d702510413ef6813875087c4dd51933b7d9e27a1671f4",
+        "source": "https://fonts.gstatic.com/s/librefranklin/v20/jizOREVItHgc8qDIbSTKq4XkRg8T88bjFuXOnduhycKUBw.ttf"
+      },
+      {
+        "file": "LibreFranklin-Italic.ttf",
+        "face": "Italic",
+        "bytes": 115748,
+        "sha256": "ad513351716939fd301a85da930f3b091e4ed06912f9775eaddab0c274cc97cc",
+        "source": "https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oZ8RNDM.ttf"
+      },
+      {
+        "file": "LibreFranklin-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 116256,
+        "sha256": "ccfcceca719432c8aacd7fe9da09ab0c8f896eca46464c80574f5a3d9c6aa84b",
+        "source": "https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05oabQ9DM.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lilita One",
+    "directory": "fonts/LilitaOne",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/LilitaOne/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "LilitaOne-Regular.ttf",
+        "face": "Regular",
+        "bytes": 26332,
+        "sha256": "26ad0d77404141ff7af714353cdf23c980841829dd270fc26e6c2dfcf654bd6d",
+        "source": "https://fonts.gstatic.com/s/lilitaone/v17/i7dPIFZ9Zz-WBtRtedDbUEY.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Literata",
+    "directory": "fonts/Literata",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Literata/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/literata/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Literata-Regular.ttf",
+        "face": "Regular",
+        "bytes": 170668,
+        "sha256": "1d6eafdc620333fcc3d573c115fc62ea78d0965d1f72a8f549fc9660fef556b3",
+        "source": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_F_Y.ttf"
+      },
+      {
+        "file": "Literata-Bold.ttf",
+        "face": "Bold",
+        "bytes": 173948,
+        "sha256": "752bd45b08e48848cd2bd30c969f1ad52742c6a519665cedabf3cf29164823ac",
+        "source": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4F_Y.ttf"
+      },
+      {
+        "file": "Literata-Italic.ttf",
+        "face": "Italic",
+        "bytes": 166072,
+        "sha256": "bad55524c5f792c2796e2e62f2edd100506cd108b2456c34dea7afa4f297ab88",
+        "source": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1Zd0nfUwAbeGVKoRYzNiCp1OUedn8_7XWSQ.ttf"
+      },
+      {
+        "file": "Literata-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 169356,
+        "sha256": "72233aa2728bbb5937781bf69b0afeaa1e8d38d73ae0a10080cbc921675f7551",
+        "source": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1Zd0nfUwAbeGVKoRYzNiCp1OUedn8GLLWSQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lobster",
+    "directory": "fonts/Lobster",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Lobster/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lobster/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Lobster-Regular.ttf",
+        "face": "Regular",
+        "bytes": 392208,
+        "sha256": "dfdc22543e8a5188aa6d774aa2e9a1f3c9cb363dc814ba1e919ac9e379daec03",
+        "source": "https://fonts.gstatic.com/s/lobster/v32/neILzCirqoswsqX9_oU.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lora",
+    "directory": "fonts/Lora",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Lora/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Lora-Regular.ttf",
+        "face": "Regular",
+        "bytes": 132188,
+        "sha256": "1d37d1e34c77be80f0119754ad78df9aad30d5b1c78132a4cbdac0fe567f5d4f",
+        "source": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuyJG.ttf"
+      },
+      {
+        "file": "Lora-Bold.ttf",
+        "face": "Bold",
+        "bytes": 132124,
+        "sha256": "ac3145cd8846b6ab3522ac0579a4f5378271f6a93896cb800d27f301fa9f7758",
+        "source": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787z5vCJG.ttf"
+      },
+      {
+        "file": "Lora-Italic.ttf",
+        "face": "Italic",
+        "bytes": 137328,
+        "sha256": "26243fda8cd938cc2734f46d20d7464822d89378c7f375e187e39f9ed3f20907",
+        "source": "https://fonts.gstatic.com/s/lora/v37/0QI8MX1D_JOuMw_hLdO6T2wV9KnW-MoFkqg.ttf"
+      },
+      {
+        "file": "Lora-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 138352,
+        "sha256": "467b540c3c722fc6b1eb483cbf18db45bcb54ab3cdafe07ceb90a55dfb03f779",
+        "source": "https://fonts.gstatic.com/s/lora/v37/0QI8MX1D_JOuMw_hLdO6T2wV9KnW-C0Ckqg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Luckiest Guy",
+    "directory": "fonts/LuckiestGuy",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/LuckiestGuy/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/luckiestguy/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "LuckiestGuy-Regular.ttf",
+        "face": "Regular",
+        "bytes": 57792,
+        "sha256": "bde64ad70289579762149264eeaad6f2bf19b542eca5d62ca9fb0d9cb04a47b2",
+        "source": "https://fonts.gstatic.com/s/luckiestguy/v25/_gP_1RrxsjcxVyin9l9n_j2RSg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Manrope",
+    "directory": "fonts/Manrope",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Manrope/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Manrope-Regular.ttf",
+        "face": "Regular",
+        "bytes": 94972,
+        "sha256": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a",
+        "source": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf"
+      },
+      {
+        "file": "Manrope-Bold.ttf",
+        "face": "Bold",
+        "bytes": 94928,
+        "sha256": "b9584e099e0e7f1e1e914c3037aabb9010c50346a3ce8df5eeeeecc0563044d8",
+        "source": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Merriweather",
+    "directory": "fonts/Merriweather",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Merriweather/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/merriweather/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Merriweather-Regular.ttf",
+        "face": "Regular",
+        "bytes": 585976,
+        "sha256": "e029d3b71e5bae3877c73f4f2b15af28db16593d49b0aed2a328d37ff7075846",
+        "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4D0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiScCmDxhtNOKl8yDr3icqEw.ttf"
+      },
+      {
+        "file": "Merriweather-Bold.ttf",
+        "face": "Bold",
+        "bytes": 586052,
+        "sha256": "90b7db4460fcd1a5ca49575c2668a793f3cd6447664d312a068d690e1c01e6bc",
+        "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4D0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiScCmDxhtNOKl8yDrOSAqEw.ttf"
+      },
+      {
+        "file": "Merriweather-Italic.ttf",
+        "face": "Italic",
+        "bytes": 595652,
+        "sha256": "afff81272b7653417bb6f8bef57add055b1f9fda36f27eba5f32b40752bd08da",
+        "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4B0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvPee1XYk_XSf-FmTCUF3w.ttf"
+      },
+      {
+        "file": "Merriweather-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 599500,
+        "sha256": "e9864a6790bf712a04e20f3662b206a1535186ed3e877fd859dd5fb9682335df",
+        "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4B0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvPee1XYk_XSf-FmQlV13w.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Montserrat",
+    "directory": "fonts/Montserrat",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Montserrat/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/OFL.txt",
+    "note": "",
+    "files": [
+      {
+        "file": "Montserrat-Regular.ttf",
+        "face": "Regular",
+        "bytes": 445928,
+        "sha256": "3e8abe50c44c82e2242e97d1ec8c0d385c4890cdc50447bcdb8605c81a38cfb2",
+        "source": "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Regular.ttf"
+      },
+      {
+        "file": "Montserrat-Bold.ttf",
+        "face": "Bold",
+        "bytes": 454864,
+        "sha256": "bc6e854971cea46b463be6f9eef4d9cd52f51cfc1fc0dd90c9d3e6483dc0ec61",
+        "source": "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Bold.ttf"
+      },
+      {
+        "file": "Montserrat-Italic.ttf",
+        "face": "Italic",
+        "bytes": 449764,
+        "sha256": "b8fa0ea7f433669d94d27e66ea81cc627deb71861ed9d20f53d7afa1f33ba86a",
+        "source": "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Italic.ttf"
+      },
+      {
+        "file": "Montserrat-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 460160,
+        "sha256": "b4c121b337aaa977d711b6f397c5b9672d720af622555f1e3f9d3b87f2983665",
+        "source": "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mulish",
+    "directory": "fonts/Mulish",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Mulish/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mulish/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Mulish-Regular.ttf",
+        "face": "Regular",
+        "bytes": 103364,
+        "sha256": "46ee5f47fed537401cd92c16b666fccd05140bab39a0390a9b90ee1040c31af9",
+        "source": "https://fonts.gstatic.com/s/mulish/v18/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNRwaA.ttf"
+      },
+      {
+        "file": "Mulish-Bold.ttf",
+        "face": "Bold",
+        "bytes": 103404,
+        "sha256": "528a02bfa16072dedf3014b2c6eb5df7de54f984e313131c412f804da959ddff",
+        "source": "https://fonts.gstatic.com/s/mulish/v18/1Ptyg83HX_SGhgqO0yLcmjzUAuWexXRWwaA.ttf"
+      },
+      {
+        "file": "Mulish-Italic.ttf",
+        "face": "Italic",
+        "bytes": 106504,
+        "sha256": "1594d840862cd8a7027f4e084e9c8240815432db930c915579ce4d6809a02bbb",
+        "source": "https://fonts.gstatic.com/s/mulish/v18/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSKeOvHg.ttf"
+      },
+      {
+        "file": "Mulish-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 106720,
+        "sha256": "5f81e82f4eb6d2a9ba049ad9b79eaf2ab048a9dd070ab7d1898b6e1961f2e2b0",
+        "source": "https://fonts.gstatic.com/s/mulish/v18/1Ptwg83HX_SGhgqk2hAjQlW_mEuZ0FsSzuSvHg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Newsreader",
+    "directory": "fonts/Newsreader",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Newsreader/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/newsreader/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Newsreader-Regular.ttf",
+        "face": "Regular",
+        "bytes": 109472,
+        "sha256": "b8f5e0a8bdd6a12c722ca5635d9da87e77ccbb2d0172112e34e00c4e55f2cd5a",
+        "source": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438weI_ADA.ttf"
+      },
+      {
+        "file": "Newsreader-Bold.ttf",
+        "face": "Bold",
+        "bytes": 111520,
+        "sha256": "81d90be46eec4aefac9cf507352f96c4890dbbcb0f7a390091545c1df06f16c6",
+        "source": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438wn4jADA.ttf"
+      },
+      {
+        "file": "Newsreader-Italic.ttf",
+        "face": "Italic",
+        "bytes": 119892,
+        "sha256": "a7a0a9114e29fbf6e83a339ed930d5d8ae69fe4217c34fdd95386d995929d6e8",
+        "source": "https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwoT-ZA.ttf"
+      },
+      {
+        "file": "Newsreader-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 122080,
+        "sha256": "a95a3d0708bc5f0b0b8c3e997b1295786cc74d44d41ea77483be8c8f0dac59bb",
+        "source": "https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMzPSOZA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Sans",
+    "directory": "fonts/NotoSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/NotoSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/LICENSE",
+    "note": "Broad Latin, Greek and Cyrillic coverage",
+    "files": [
+      {
+        "file": "NotoSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 569208,
+        "sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+        "source": "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoSans/NotoSans-Regular.ttf"
+      },
+      {
+        "file": "NotoSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 575740,
+        "sha256": "c976e4b1b99edc88775377fcc21692ca4bfa46b6d6ca6522bfda505b28ff9d6a",
+        "source": "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoSans/NotoSans-Bold.ttf"
+      },
+      {
+        "file": "NotoSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 552776,
+        "sha256": "36cff144df01309dab648bea71baff9bb074026914afe63aeacc8bc90b67a28b",
+        "source": "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoSans/NotoSans-Italic.ttf"
+      },
+      {
+        "file": "NotoSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 555292,
+        "sha256": "6edf4227ef0fa846aca70e86a307804ca4401741830f5b3af0f2554abe2b8466",
+        "source": "https://raw.githubusercontent.com/googlefonts/noto-fonts/main/hinted/ttf/NotoSans/NotoSans-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Sans Mono",
+    "directory": "fonts/NotoSansMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/NotoSansMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansmono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "NotoSansMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 388868,
+        "sha256": "bc58118562112a4c876e2771199b0f35aae07000e5fe1f4ac6d03496900981f4",
+        "source": "https://fonts.gstatic.com/s/notosansmono/v37/BngrUXNETWXI6LwhGYvaxZikqZqK6fBq6kPvUce2oAZcdthSBUsYck4-_FNJ49o.ttf"
+      },
+      {
+        "file": "NotoSansMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 388576,
+        "sha256": "120dec836c18233686683990401f3c0cd42003d505a8dd8db978eba4e6a69c5f",
+        "source": "https://fonts.gstatic.com/s/notosansmono/v37/BngrUXNETWXI6LwhGYvaxZikqZqK6fBq6kPvUce2oAZcdthSBUsYck4-_LRO49o.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Serif",
+    "directory": "fonts/NotoSerif",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/NotoSerif/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "NotoSerif-Regular.ttf",
+        "face": "Regular",
+        "bytes": 444064,
+        "sha256": "5473d2e43bdd018ee124a4addba8091fd0a29894b121cbb741023af6549662b6",
+        "source": "https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZqFCjwA.ttf"
+      },
+      {
+        "file": "NotoSerif-Bold.ttf",
+        "face": "Bold",
+        "bytes": 445548,
+        "sha256": "0fb67e6eecf823169409867bdda4fe1b91d6ff1adee5288f233cba0d42dc4734",
+        "source": "https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZT1ejwA.ttf"
+      },
+      {
+        "file": "NotoSerif-Italic.ttf",
+        "face": "Italic",
+        "bytes": 476400,
+        "sha256": "f06cb5f088620048826b520a145b0410065bfef099113c4e8898b3fab48d506d",
+        "source": "https://fonts.gstatic.com/s/notoserif/v33/ga6saw1J5X9T9RW6j9bNfFIMZhhWnFTyNZIQD1-_FXP0RgnaOg9MYBNLg8cP.ttf"
+      },
+      {
+        "file": "NotoSerif-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 476596,
+        "sha256": "e8f4212d591d4075bfb39422937bb71b2d893a59f87606503b789f7e3d23bd7f",
+        "source": "https://fonts.gstatic.com/s/notoserif/v33/ga6saw1J5X9T9RW6j9bNfFIMZhhWnFTyNZIQD1-_FXP0RgnaOg9MYBOshMcP.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Nunito",
+    "directory": "fonts/Nunito",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Nunito/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Nunito-Regular.ttf",
+        "face": "Regular",
+        "bytes": 125528,
+        "sha256": "9ecbdba35fa74f10a1a916c31649b802a12deb9e66c7b1fe4650afcfd4d16971",
+        "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDLshRTM.ttf"
+      },
+      {
+        "file": "Nunito-Bold.ttf",
+        "face": "Bold",
+        "bytes": 125464,
+        "sha256": "1a025dfce6e6e03bbe31ba82277ec5ed96df8b8dd58b3df6267269490b90b1dc",
+        "source": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDFwmRTM.ttf"
+      },
+      {
+        "file": "Nunito-Italic.ttf",
+        "face": "Italic",
+        "bytes": 128400,
+        "sha256": "49a2a2cbe1e0b58a4313217cc74fc122c8a4e5ba1539e67f2a87e0832d881281",
+        "source": "https://fonts.gstatic.com/s/nunito/v32/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNirXA3ig.ttf"
+      },
+      {
+        "file": "Nunito-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 128268,
+        "sha256": "4d6c0d42a74b753d33fba2c33f117264ca8c0e3f40df7a4313419ad5e6c95eae",
+        "source": "https://fonts.gstatic.com/s/nunito/v32/XRXK3I6Li01BKofIMPyPbj8d7IEAGXNiSnc3ig.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Nunito Sans",
+    "directory": "fonts/NunitoSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/NunitoSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunitosans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "NunitoSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 106700,
+        "sha256": "a699fa825cd47524461c459a54fe3cd51eb13e1e76ba238fe6ea86932979a808",
+        "source": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G1ilntA.ttf"
+      },
+      {
+        "file": "NunitoSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 106792,
+        "sha256": "ec2336c2beb651fb7f9fb968ef4e5b69e91af624c240331a239d3aefd6e41ef0",
+        "source": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GMS5ntA.ttf"
+      },
+      {
+        "file": "NunitoSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 109516,
+        "sha256": "cd867360d8a056d92bf3de1777d613d74a1dfcaa15eaced6cf43b0819340f15d",
+        "source": "https://fonts.gstatic.com/s/nunitosans/v19/pe1kMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwXeVy3GboJ0kTHmqP91Ug.ttf"
+      },
+      {
+        "file": "NunitoSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 109512,
+        "sha256": "5b36f3aec9d18c5a01806561e9cd3d29707e5b429ec447a2e1bc95f3f6691d32",
+        "source": "https://fonts.gstatic.com/s/nunitosans/v19/pe1kMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwXeVy3GboJ0kTHmpo8FUg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Old Standard TT",
+    "directory": "fonts/OldStandardTT",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/OldStandardTT/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/oldstandardtt/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "OldStandardTT-Regular.ttf",
+        "face": "Regular",
+        "bytes": 242700,
+        "sha256": "cf759c9617e8d9a74ccc3fcdc8670a25d1e016e6e4cf55c378e79f70bf45520b",
+        "source": "https://fonts.gstatic.com/s/oldstandardtt/v22/MwQubh3o1vLImiwAVvYawgcf2eVurQ.ttf"
+      },
+      {
+        "file": "OldStandardTT-Bold.ttf",
+        "face": "Bold",
+        "bytes": 260156,
+        "sha256": "fcd2340207253ef61a6a02694b9a43cd54159867518edfd4788b0916f1fc92a3",
+        "source": "https://fonts.gstatic.com/s/oldstandardtt/v22/MwQrbh3o1vLImiwAVvYawgcf2eVWEX-dTA.ttf"
+      },
+      {
+        "file": "OldStandardTT-Italic.ttf",
+        "face": "Italic",
+        "bytes": 267016,
+        "sha256": "722168792ee2dda09d07ab6443bdd4743469b86e3d233e5bf8e96e3951afb98c",
+        "source": "https://fonts.gstatic.com/s/oldstandardtt/v22/MwQsbh3o1vLImiwAVvYawgcf2eVer1q9.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Open Sans",
+    "directory": "fonts/OpenSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/OpenSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/opensans/main/OFL.txt",
+    "note": "",
+    "files": [
+      {
+        "file": "OpenSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 147528,
+        "sha256": "c53aceea2dcf5b4098099c0c4d0a061d17e178a049317b42a422b1a9f7f8eb59",
+        "source": "https://raw.githubusercontent.com/googlefonts/opensans/main/fonts/ttf/OpenSans-Regular.ttf"
+      },
+      {
+        "file": "OpenSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 147264,
+        "sha256": "27da758f4dcac9a65abe914c13b463b42982b9909bc65713424099f4810bd1e6",
+        "source": "https://raw.githubusercontent.com/googlefonts/opensans/main/fonts/ttf/OpenSans-Bold.ttf"
+      },
+      {
+        "file": "OpenSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 153256,
+        "sha256": "93bc1bb6abf4e6b7c75d7131714061d5b57cc478abcabe4cb3519bb38fb917aa",
+        "source": "https://raw.githubusercontent.com/googlefonts/opensans/main/fonts/ttf/OpenSans-Italic.ttf"
+      },
+      {
+        "file": "OpenSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 153308,
+        "sha256": "d672a770037104b6af45e1336b3d3c1729c8aea940f81e010f5a8a7319c29a21",
+        "source": "https://raw.githubusercontent.com/googlefonts/opensans/main/fonts/ttf/OpenSans-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Orbitron",
+    "directory": "fonts/Orbitron",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Orbitron/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/orbitron/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Orbitron-Regular.ttf",
+        "face": "Regular",
+        "bytes": 17752,
+        "sha256": "59c2bc6487139f1b8c5754e0cc98ea431ab4c1c1ee142d9d2433ecabe444b59a",
+        "source": "https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf"
+      },
+      {
+        "file": "Orbitron-Bold.ttf",
+        "face": "Bold",
+        "bytes": 17708,
+        "sha256": "a24fe8031eefd8451d40e31882868d768ce6bed7c3659293281b3c5c7732a952",
+        "source": "https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Oswald",
+    "directory": "fonts/Oswald",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Oswald/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Oswald-Regular.ttf",
+        "face": "Regular",
+        "bytes": 86068,
+        "sha256": "bd6ff5a83bcdc92d7aac6dbb16e4dd2b0b0320bec6402bb81f5dd9735b500e46",
+        "source": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvgUE.ttf"
+      },
+      {
+        "file": "Oswald-Bold.ttf",
+        "face": "Bold",
+        "bytes": 86416,
+        "sha256": "a6ee8b91ec269a6f48631ba4ba1a3ab7e5039e5482dda8dc9672ee4620d7bd68",
+        "source": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs1xZogUE.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Outfit",
+    "directory": "fonts/Outfit",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Outfit/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Outfit-Regular.ttf",
+        "face": "Regular",
+        "bytes": 47844,
+        "sha256": "6a8c9be856a6b9e09c66615634904616152c9de5e44db343a3ced240479c586a",
+        "source": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1C4E.ttf"
+      },
+      {
+        "file": "Outfit-Bold.ttf",
+        "face": "Bold",
+        "bytes": 48340,
+        "sha256": "49dcdf653a004a2575b3de649f5e4c549d774fecddf317812330edd0ad70685a",
+        "source": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyC4E.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Overpass",
+    "directory": "fonts/Overpass",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Overpass/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/overpass/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Overpass-Regular.ttf",
+        "face": "Regular",
+        "bytes": 164136,
+        "sha256": "bf262ab6f1e241f1942963655b32f5dadbf309e4be8930607f5cbf20ce8a7863",
+        "source": "https://fonts.gstatic.com/s/overpass/v19/qFda35WCmI96Ajtm83upeyoaX6QPnlo6_PPrOQ.ttf"
+      },
+      {
+        "file": "Overpass-Bold.ttf",
+        "face": "Bold",
+        "bytes": 164488,
+        "sha256": "601f5c9bfabd52718bd1c6da7364514978e5bdea78be6ffbc53f4968e9cddeb4",
+        "source": "https://fonts.gstatic.com/s/overpass/v19/qFda35WCmI96Ajtm83upeyoaX6QPnlo6G_TrOQ.ttf"
+      },
+      {
+        "file": "Overpass-Italic.ttf",
+        "face": "Italic",
+        "bytes": 147820,
+        "sha256": "cbe799c793db7e27355f8935be153875423e5e566d52453149c5a8dcc3dbb7ed",
+        "source": "https://fonts.gstatic.com/s/overpass/v19/qFdU35WCmI96Ajtm81GgSdXCNs-VMF0vNLADepqP.ttf"
+      },
+      {
+        "file": "Overpass-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 148108,
+        "sha256": "5dace117f5f67f4f745b42ae68f13c9ff0fefeaf1063bb2f75f1433cdc5dbf88",
+        "source": "https://fonts.gstatic.com/s/overpass/v19/qFdU35WCmI96Ajtm81GgSdXCNs-VMF0vNLDkfZqP.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Pacifico",
+    "directory": "fonts/Pacifico",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Pacifico/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pacifico/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Pacifico-Regular.ttf",
+        "face": "Regular",
+        "bytes": 251232,
+        "sha256": "0adbdce4f5422e632945cc29001dc19f0bbda1336626ca7ea9c921d49bcc0bf4",
+        "source": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ96A.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Patrick Hand",
+    "directory": "fonts/PatrickHand",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PatrickHand/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PatrickHand-Regular.ttf",
+        "face": "Regular",
+        "bytes": 152636,
+        "sha256": "8a384204c8ab3e9ed82954d46d8110a66fb5d7acf8f6b64c6f3980c1d0c01993",
+        "source": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYeMWQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Permanent Marker",
+    "directory": "fonts/PermanentMarker",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/PermanentMarker/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/permanentmarker/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PermanentMarker-Regular.ttf",
+        "face": "Regular",
+        "bytes": 73276,
+        "sha256": "a73712ce4f3b32d3c7a1a657d56c6aaf50c719b7fa7fe0541905fe77f5a9906c",
+        "source": "https://fonts.gstatic.com/s/permanentmarker/v16/Fh4uPib9Iyv2ucM6pGQMWimMp004Hao.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Playfair Display",
+    "directory": "fonts/PlayfairDisplay",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PlayfairDisplay/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PlayfairDisplay-Regular.ttf",
+        "face": "Regular",
+        "bytes": 123240,
+        "sha256": "1609a54fa3ad1abc8d0037132f73700333241ea0b65672079998e352f151dea7",
+        "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf"
+      },
+      {
+        "file": "PlayfairDisplay-Bold.ttf",
+        "face": "Bold",
+        "bytes": 123536,
+        "sha256": "adefc53e7b3d483f1fa5e85edd82b7689ca79db25a1f6786bd7949cdcfeec601",
+        "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf"
+      },
+      {
+        "file": "PlayfairDisplay-Italic.ttf",
+        "face": "Italic",
+        "bytes": 110816,
+        "sha256": "6021680663c58b344d8404c289c755aadc662a02189ffe4f5ca79378f9e97840",
+        "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtY.ttf"
+      },
+      {
+        "file": "PlayfairDisplay-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 111128,
+        "sha256": "954e20ee10ae685d0a5a6e6ee380165ea9c8eb329c0e22a58739496714f66991",
+        "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_k-UbtY.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "directory": "fonts/PlusJakartaSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PlusJakartaSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PlusJakartaSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 63336,
+        "sha256": "076831b98043f50f829b6c91db3be4a844641f1c95bccff5c886ed87c661a852",
+        "source": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU7NSg.ttf"
+      },
+      {
+        "file": "PlusJakartaSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 63336,
+        "sha256": "32971ad7976930539a11c79ce91ce84092df7f25c5be716b594601842f10a7ae",
+        "source": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_TknNSg.ttf"
+      },
+      {
+        "file": "PlusJakartaSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 64848,
+        "sha256": "3a658a0234119d94a50063e72fc8c925e2d4cf64a525854171a32643828b21ec",
+        "source": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCR_Q.ttf"
+      },
+      {
+        "file": "PlusJakartaSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 64936,
+        "sha256": "f41904cec90702caf59ab4c069fbb165eef131500a1e8c6fe991559f14d9a490",
+        "source": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ3CDh_Q.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Poppins",
+    "directory": "fonts/Poppins",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Poppins/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Poppins-Regular.ttf",
+        "face": "Regular",
+        "bytes": 154628,
+        "sha256": "cdedb1729acac414ed01744a11da7badb86adf13108e7bd3fa161b9323f7fe54",
+        "source": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf"
+      },
+      {
+        "file": "Poppins-Bold.ttf",
+        "face": "Bold",
+        "bytes": 150292,
+        "sha256": "1984efdda0fbe207d7ac20feac2ba7c2768c92a90094b02a206c9d58cc30ff2e",
+        "source": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7V1s.ttf"
+      },
+      {
+        "file": "Poppins-Italic.ttf",
+        "face": "Italic",
+        "bytes": 178112,
+        "sha256": "d455310e3d1e4393723dbe5836cb27c351751123b89a74c7034ec60c861d5556",
+        "source": "https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLedw.ttf"
+      },
+      {
+        "file": "Poppins-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 172720,
+        "sha256": "733b74494c0b5856045e34eea8b899f02458ca8e0b7ebd2a887a86b64d99b0d0",
+        "source": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15lEA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Press Start 2P",
+    "directory": "fonts/PressStart2P",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PressStart2P/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PressStart2P-Regular.ttf",
+        "face": "Regular",
+        "bytes": 115280,
+        "sha256": "7b939b816f8ce185dd8c2c59e85fb05d3dcd5cde0c0b0de4a1651cb5af9c2c2b",
+        "source": "https://fonts.gstatic.com/s/pressstart2p/v16/e3t4euO8T-267oIAQAu6jDQyK0nS.ttf"
+      }
+    ]
+  },
+  {
+    "family": "PT Sans",
+    "directory": "fonts/PTSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PTSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptsans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PTSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 265676,
+        "sha256": "fd416bbea21b05983676b0336d56efd9c782e5ff715ce1d1d542cee20cfbca11",
+        "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79P0U.ttf"
+      },
+      {
+        "file": "PTSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 275408,
+        "sha256": "cfe988a60051e5004fcf0ce0edcd32658482d9ddf332c6a25c86603027189876",
+        "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh4Ok.ttf"
+      },
+      {
+        "file": "PTSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 257988,
+        "sha256": "e74cb297fba7325d8622fc1b933a8b7bf170479e16a28b65782bb4fdbec5d019",
+        "source": "https://fonts.gstatic.com/s/ptsans/v18/jizYRExUiTo99u79D0eEwA.ttf"
+      },
+      {
+        "file": "PTSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 197292,
+        "sha256": "9391e121f829ab79e586ee8a171ba721a2f1f7473bab0f49a90003b25cadb83a",
+        "source": "https://fonts.gstatic.com/s/ptsans/v18/jizdRExUiTo99u79D0e8fOytKA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "PT Serif",
+    "directory": "fonts/PTSerif",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PTSerif/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PTSerif-Regular.ttf",
+        "face": "Regular",
+        "bytes": 202596,
+        "sha256": "6902e32186c45fd344901f936d563fe61dfd8d29133e3d97f7163c86b08ede9c",
+        "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvDFR.ttf"
+      },
+      {
+        "file": "PTSerif-Bold.ttf",
+        "face": "Bold",
+        "bytes": 183172,
+        "sha256": "86fe68d3c03f693cfeb3bfa2410273d3f688c712581d738201bf69fb832545fc",
+        "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt65qV.ttf"
+      },
+      {
+        "file": "PTSerif-Italic.ttf",
+        "face": "Italic",
+        "bytes": 219344,
+        "sha256": "009698a23dcc4267ecabc3e0e72f30b61174fe78db20ac6172ef98d15c5f0927",
+        "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRTQgYoZZY2vCFuvAFTzro.ttf"
+      },
+      {
+        "file": "PTSerif-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 180832,
+        "sha256": "5f929308b70cbd9dd92576f7695825130d15779d0d57f325881defd4e5100eaa",
+        "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRQQgYoZZY2vCFuvAFT9gaQVy4.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Public Sans",
+    "directory": "fonts/PublicSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/PublicSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "PublicSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 56172,
+        "sha256": "d8a092f98db3ae7c7f01e73f8f23aaaec97f16c325765042ae5a052f4d8de546",
+        "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwGs572Xtc6ZYQws9YVwllKVG8qX1oyOymuFpm5ww.ttf"
+      },
+      {
+        "file": "PublicSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 56364,
+        "sha256": "0daaf804b064cf37990f38ff9ba89fc8029e879f8e64260e7bfa6ef739569c3a",
+        "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwGs572Xtc6ZYQws9YVwllKVG8qX1oyOymu8Z65ww.ttf"
+      },
+      {
+        "file": "PublicSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 58304,
+        "sha256": "c9b095a65660d565ef90e989d339c47a198bc924029ec34f1d91decc0c428de7",
+        "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwAs572Xtc6ZYQws9YVwnNDZpDyNjGolS673tpRgAct.ttf"
+      },
+      {
+        "file": "PublicSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 58708,
+        "sha256": "4a36e98709c40455dfa8601fad04f3563ff0c7c145dcdd4994c99216c5c7f661",
+        "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwAs572Xtc6ZYQws9YVwnNDZpDyNjGolS673tq2hwct.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Questrial",
+    "directory": "fonts/Questrial",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Questrial/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/questrial/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Questrial-Regular.ttf",
+        "face": "Regular",
+        "bytes": 148120,
+        "sha256": "079b4c19873476fecc96fe97235dfabd375ec8471e110838e24d321c1f7b663d",
+        "source": "https://fonts.gstatic.com/s/questrial/v19/QdVUSTchPBm7nuUeVf7EuQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Quicksand",
+    "directory": "fonts/Quicksand",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Quicksand/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/quicksand/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Quicksand-Regular.ttf",
+        "face": "Regular",
+        "bytes": 73224,
+        "sha256": "0977c1d9781e03adfc1b120b3b60b6c4db776b5261e801ec881549cd17894351",
+        "source": "https://fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o18E.ttf"
+      },
+      {
+        "file": "Quicksand-Bold.ttf",
+        "face": "Bold",
+        "bytes": 72916,
+        "sha256": "8fb2148170b16156ad78d9d787a5d98a2c00752f91fc0fe88c9367c0809ecba3",
+        "source": "https://fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkBgv18E.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Raleway",
+    "directory": "fonts/Raleway",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Raleway/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/raleway/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Raleway-Regular.ttf",
+        "face": "Regular",
+        "bytes": 138808,
+        "sha256": "943300b002516feaf028c27aceaa2f473f2e1c0229ed913652a406d43277d9ba",
+        "source": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaooCP.ttf"
+      },
+      {
+        "file": "Raleway-Bold.ttf",
+        "face": "Bold",
+        "bytes": 138748,
+        "sha256": "6cd34aa42be80b5ae85cc8c816f241d46a6d77a3a3277a6a20962b134b567cea",
+        "source": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVs9pYCP.ttf"
+      },
+      {
+        "file": "Raleway-Italic.ttf",
+        "face": "Italic",
+        "bytes": 136572,
+        "sha256": "947194506dcf722728b84075659c60350c6a730d1ef8bbfe03acb4980e0b165a",
+        "source": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4WjMPrQ.ttf"
+      },
+      {
+        "file": "Raleway-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 136680,
+        "sha256": "4f8f9bad6e888d63aea502d11b85db15ac6b751bacb1198fb4ca5b722b1fbc68",
+        "source": "https://fonts.gstatic.com/s/raleway/v37/1Pt_g8zYS_SKggPNyCgSQamb1W0lwk4S4Y_LPrQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Red Hat Display",
+    "directory": "fonts/RedHatDisplay",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/RedHatDisplay/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/redhatdisplay/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RedHatDisplay-Regular.ttf",
+        "face": "Regular",
+        "bytes": 47276,
+        "sha256": "b24a2cc56cc574be191f8c8e552bd15c6f1fb525aa0665081e1bfdbe8ce261ae",
+        "source": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIf7wUr0m80wwYf0QCXZzYzUoTK8RZQvRd-D1NYbmyWckg.ttf"
+      },
+      {
+        "file": "RedHatDisplay-Bold.ttf",
+        "face": "Bold",
+        "bytes": 47284,
+        "sha256": "2e72a97fee4a513b43a22f8e381a772940cd57d0d019c118d31ec8b85a6ac7ee",
+        "source": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIf7wUr0m80wwYf0QCXZzYzUoTK8RZQvRd-D1NYbouRckg.ttf"
+      },
+      {
+        "file": "RedHatDisplay-Italic.ttf",
+        "face": "Italic",
+        "bytes": 48532,
+        "sha256": "1ed112d1ba929a87cb4deb62d41309527b78f3d5b7a9148a1d79cf121209388f",
+        "source": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIh7wUr0m80wwYf0QCXZzYzUoTg-CSvZX4Vlf1fe6TVmgsz_Q.ttf"
+      },
+      {
+        "file": "RedHatDisplay-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 48572,
+        "sha256": "6bfbd4103baa4ccd4bdbf952c146731b558f62286fd6ad52302c7c02189f90c5",
+        "source": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIh7wUr0m80wwYf0QCXZzYzUoTg-CSvZX4Vlf1fe6TVfQwz_Q.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Red Hat Text",
+    "directory": "fonts/RedHatText",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/RedHatText/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/redhattext/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RedHatText-Regular.ttf",
+        "face": "Regular",
+        "bytes": 48216,
+        "sha256": "dc3604a07966e266e221d3c5635a6cb5d6c9a15744a8b64c56ad1a0c1ffe5855",
+        "source": "https://fonts.gstatic.com/s/redhattext/v19/RrQCbohi_ic6B3yVSzGBrMx6ZI_cy1A6Ok2ML7hwVrY.ttf"
+      },
+      {
+        "file": "RedHatText-Bold.ttf",
+        "face": "Bold",
+        "bytes": 48192,
+        "sha256": "82f6b73840225870c708000a196c348ac8dd96dba5a2c5f4a69234c81017f31b",
+        "source": "https://fonts.gstatic.com/s/redhattext/v19/RrQCbohi_ic6B3yVSzGBrMx6ZI_cy1A6Ok2ML193VrY.ttf"
+      },
+      {
+        "file": "RedHatText-Italic.ttf",
+        "face": "Italic",
+        "bytes": 49020,
+        "sha256": "f05605cb6e2da70e7628ea1718940345cc733aea429b210d725595a839d03614",
+        "source": "https://fonts.gstatic.com/s/redhattext/v19/RrQEbohi_ic6B3yVSzGBrMxQbb0jEzlRoOOLOnAzvvXQdQ.ttf"
+      },
+      {
+        "file": "RedHatText-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 49088,
+        "sha256": "c1e8cfdf85d1bacf2ca32a949ad31b291272cde909ca3cc28b41d33537801e5d",
+        "source": "https://fonts.gstatic.com/s/redhattext/v19/RrQEbohi_ic6B3yVSzGBrMxQbb0jEzlRoOOLOnAzWfLQdQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Righteous",
+    "directory": "fonts/Righteous",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Righteous/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/righteous/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Righteous-Regular.ttf",
+        "face": "Regular",
+        "bytes": 40364,
+        "sha256": "82e2ac84900128219615a1e3a986a1821409e727e2bdb67714b2dcfe4447b946",
+        "source": "https://fonts.gstatic.com/s/righteous/v18/1cXxaUPXBpj2rGoU7C9mjw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Roboto",
+    "directory": "fonts/Roboto",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/Roboto/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/roboto/main/LICENSE",
+    "note": "",
+    "files": [
+      {
+        "file": "Roboto-Regular.ttf",
+        "face": "Regular",
+        "bytes": 515100,
+        "sha256": "56a45233d29f11b4dfb86d248e921939d115778f87325e7ae8cc108383d6664d",
+        "source": "https://raw.githubusercontent.com/googlefonts/roboto/main/src/hinted/Roboto-Regular.ttf"
+      },
+      {
+        "file": "Roboto-Bold.ttf",
+        "face": "Bold",
+        "bytes": 514260,
+        "sha256": "61f89f8db49261c2f6106e8dccc35df7b2f7ed909020db40a3fc905e95f99334",
+        "source": "https://raw.githubusercontent.com/googlefonts/roboto/main/src/hinted/Roboto-Bold.ttf"
+      },
+      {
+        "file": "Roboto-Italic.ttf",
+        "face": "Italic",
+        "bytes": 533388,
+        "sha256": "fa0b17bb4aaac4a1b2ee149dd4ca3b55e97d3077aa6ba9bb02541b316e7c46ce",
+        "source": "https://raw.githubusercontent.com/googlefonts/roboto/main/src/hinted/Roboto-Italic.ttf"
+      },
+      {
+        "file": "Roboto-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 532860,
+        "sha256": "40083ed54338397cf49d2c49f59eddcd963a30fdb301813d4bd3abbb37a13d12",
+        "source": "https://raw.githubusercontent.com/googlefonts/roboto/main/src/hinted/Roboto-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Roboto Mono",
+    "directory": "fonts/RobotoMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/RobotoMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotomono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RobotoMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 78948,
+        "sha256": "329949c551e04130eeb43580e149a2d548090e71359d05d925329ae123fac5c9",
+        "source": "https://fonts.gstatic.com/s/robotomono/v31/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vqPQw.ttf"
+      },
+      {
+        "file": "RobotoMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 79124,
+        "sha256": "5231999c0ede4f61cc74b39415c35edcaf48d4d29d2e85ed1547ddbc8e531ab6",
+        "source": "https://fonts.gstatic.com/s/robotomono/v31/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_Of2PQw.ttf"
+      },
+      {
+        "file": "RobotoMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 85656,
+        "sha256": "87fc6201da3a3aea956017c59a0638f16aca1d53f96b0690b307aa46d2db03cc",
+        "source": "https://fonts.gstatic.com/s/robotomono/v31/L0xoDF4xlVMF-BfR8bXMIjhOsXG-q2oeuFoqFrlnAOW9.ttf"
+      },
+      {
+        "file": "RobotoMono-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 85916,
+        "sha256": "71d90c47fcfc02766911e433d9946c0a7b50655b982b557af2ae06731704a188",
+        "source": "https://fonts.gstatic.com/s/robotomono/v31/L0xoDF4xlVMF-BfR8bXMIjhOsXG-q2oeuFoqFrmAB-W9.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Roboto Serif",
+    "directory": "fonts/RobotoSerif",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/RobotoSerif/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotoserif/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RobotoSerif-Regular.ttf",
+        "face": "Regular",
+        "bytes": 215672,
+        "sha256": "fd178393f87a057f93617c45115fd35f79a6dcf2166b6a77ffbea50638d64c0d",
+        "source": "https://fonts.gstatic.com/s/robotoserif/v17/R71RjywflP6FLr3gZx7K8UyuXDs9zVwDmXCb8lxYgmuii32UGoVldX6UgfjL4-3sMM_kB_qXSEXTJQCFLH5-_bcEliotp6c.ttf"
+      },
+      {
+        "file": "RobotoSerif-Bold.ttf",
+        "face": "Bold",
+        "bytes": 216120,
+        "sha256": "21947b117ea60810f23988bf94d301eb1a422c1c58756c3bfd5d23fa8da1cc93",
+        "source": "https://fonts.gstatic.com/s/robotoserif/v17/R71RjywflP6FLr3gZx7K8UyuXDs9zVwDmXCb8lxYgmuii32UGoVldX6UgfjL4-3sMM_kB_qXSEXTJQCFLH5-_bcEls0qp6c.ttf"
+      },
+      {
+        "file": "RobotoSerif-Italic.ttf",
+        "face": "Italic",
+        "bytes": 220976,
+        "sha256": "7cb0d093002593a93d91c4fd9712f30c8e26d2b60dcc47f51dcd7585bbfc2c90",
+        "source": "https://fonts.gstatic.com/s/robotoserif/v17/R71XjywflP6FLr3gZx7K8UyEVQnyR1E7VN-f51xYuGCQepOvB0KLc2v0wKKB0Q4MSZxyqf2CgAchbDJ69BcVZxkDg-JuT-R8BQ.ttf"
+      },
+      {
+        "file": "RobotoSerif-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 221704,
+        "sha256": "88583dd12c0fcb045b2c18899d4ebf1aaf44d8d7917d70b098584dcb8864680f",
+        "source": "https://fonts.gstatic.com/s/robotoserif/v17/R71XjywflP6FLr3gZx7K8UyEVQnyR1E7VN-f51xYuGCQepOvB0KLc2v0wKKB0Q4MSZxyqf2CgAchbDJ69BcVZxkDg-JuqON8BQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Roboto Slab",
+    "directory": "fonts/RobotoSlab",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/RobotoSlab/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RobotoSlab-Regular.ttf",
+        "face": "Regular",
+        "bytes": 101564,
+        "sha256": "1c33d32c3a4288959f47c6909e8ddface1a7b199d0025e0191392d4d88eb8224",
+        "source": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISWaA.ttf"
+      },
+      {
+        "file": "RobotoSlab-Bold.ttf",
+        "face": "Bold",
+        "bytes": 102236,
+        "sha256": "f8dbdb3617fd43fdce94e990aa4f259e9e62a4f4462f60c21d76151e7c372c1b",
+        "source": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4OWaA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rock Salt",
+    "directory": "fonts/RockSalt",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/RockSalt/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/rocksalt/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RockSalt-Regular.ttf",
+        "face": "Regular",
+        "bytes": 118864,
+        "sha256": "c8256cee0caa59fc0b9542e2232ea932bed42f694dba317693702eb4be3faa5a",
+        "source": "https://fonts.gstatic.com/s/rocksalt/v24/MwQ0bhv11fWD6QsAVOZbsA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rubik",
+    "directory": "fonts/Rubik",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Rubik/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Rubik-Regular.ttf",
+        "face": "Regular",
+        "bytes": 174992,
+        "sha256": "cc6a4222027f8e57ff86a50c5ba88f12326d7223bde9bf6531538633ebad3343",
+        "source": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4i1UA.ttf"
+      },
+      {
+        "file": "Rubik-Bold.ttf",
+        "face": "Bold",
+        "bytes": 175628,
+        "sha256": "2d6393d64232ea3e0eeff79165d80df61c0859213abdd638b0ec1e81d21098dc",
+        "source": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-4I-1UA.ttf"
+      },
+      {
+        "file": "Rubik-Italic.ttf",
+        "face": "Italic",
+        "bytes": 173148,
+        "sha256": "16fc8b9b98fdf8c100a2266321c23da5b686aac084645053ad169f0a5b9fadee",
+        "source": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8tdE0Uw.ttf"
+      },
+      {
+        "file": "Rubik-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 173968,
+        "sha256": "5df975955c4daa64e3872facb84017eca844b82dccaf295ec5462ac66640ba7e",
+        "source": "https://fonts.gstatic.com/s/rubik/v31/iJWbBXyIfDnIV7nEt3KSJbVDV49rz8u6FEUw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Russo One",
+    "directory": "fonts/RussoOne",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/RussoOne/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/russoone/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "RussoOne-Regular.ttf",
+        "face": "Regular",
+        "bytes": 36816,
+        "sha256": "7a022de179a466ad9711d5f2848123c5cba6eedf22e51a8dc04ed6e5d64b205d",
+        "source": "https://fonts.gstatic.com/s/russoone/v18/Z9XUDmZRWg6M1LvRYsH-yA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sacramento",
+    "directory": "fonts/Sacramento",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Sacramento/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/sacramento/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Sacramento-Regular.ttf",
+        "face": "Regular",
+        "bytes": 64108,
+        "sha256": "15597dce1d707e88a188f804fb927e526b2ad959d03e9df9c812492ceed0a4ab",
+        "source": "https://fonts.gstatic.com/s/sacramento/v17/buEzpo6gcdjy0EiZMBUG0Co.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Satisfy",
+    "directory": "fonts/Satisfy",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/Satisfy/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/satisfy/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Satisfy-Regular.ttf",
+        "face": "Regular",
+        "bytes": 46652,
+        "sha256": "d394db8f27c568545da4dc2cbb798c04d9c70cea9beb434039dcf3651a4cde7b",
+        "source": "https://fonts.gstatic.com/s/satisfy/v22/rP2Hp2yn6lkG50LoOZQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shadows Into Light",
+    "directory": "fonts/ShadowsIntoLight",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/ShadowsIntoLight/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/shadowsintolight/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "ShadowsIntoLight-Regular.ttf",
+        "face": "Regular",
+        "bytes": 39508,
+        "sha256": "9e22fccbcbd08bb567db3c25e97eb894aa96fb090ab61ebe78fb23a65a4fc7f6",
+        "source": "https://fonts.gstatic.com/s/shadowsintolight/v22/UqyNK9UOIntux_czAvDQx_ZcHqZXBNQDcg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sora",
+    "directory": "fonts/Sora",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Sora/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/sora/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Sora-Regular.ttf",
+        "face": "Regular",
+        "bytes": 46040,
+        "sha256": "1b547e90e4c49aa12e9a35ca8acc91732e188aa9fdbe08d2299ea4d4cae72145",
+        "source": "https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSdSnn-K.ttf"
+      },
+      {
+        "file": "Sora-Bold.ttf",
+        "face": "Bold",
+        "bytes": 46152,
+        "sha256": "a50f5d254fc0fb83125fceffb72a95d036b8ce964a77fb8cc42ecb9ce16b0427",
+        "source": "https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSe1mX-K.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Source Code Pro",
+    "directory": "fonts/SourceCodePro",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/SourceCodePro/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcecodepro/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "SourceCodePro-Regular.ttf",
+        "face": "Regular",
+        "bytes": 121080,
+        "sha256": "66a11c481af5bdcdb91a72282bdb0b9bb5992208a72d89e1dd393e5e8255c7a2",
+        "source": "https://fonts.gstatic.com/s/sourcecodepro/v31/HI_diYsKILxRpg3hIP6sJ7fM7PqPMcMnZFqUwX28DMyQhM4.ttf"
+      },
+      {
+        "file": "SourceCodePro-Bold.ttf",
+        "face": "Bold",
+        "bytes": 120940,
+        "sha256": "9caf5a028723b6bf7a23a8eff5da13aadbc44b7c18be4320a89fbd30b3f2df25",
+        "source": "https://fonts.gstatic.com/s/sourcecodepro/v31/HI_diYsKILxRpg3hIP6sJ7fM7PqPMcMnZFqUwX28DCuXhM4.ttf"
+      },
+      {
+        "file": "SourceCodePro-Italic.ttf",
+        "face": "Italic",
+        "bytes": 101800,
+        "sha256": "ccb7013cde3e3391663e4bb385dfd7019ff2f27486639e7604d905fea79664f6",
+        "source": "https://fonts.gstatic.com/s/sourcecodepro/v31/HI_jiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTbI1rSQ.ttf"
+      },
+      {
+        "file": "SourceCodePro-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 101756,
+        "sha256": "d408b0017035dde7d849723c1c510ddfdf5f0c54a069cc02d35fc4853dd1635f",
+        "source": "https://fonts.gstatic.com/s/sourcecodepro/v31/HI_jiYsKILxRpg3hIP6sJ7fM7PqlOPHYvDP_W9O7GQTTi4prSQ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Source Sans 3",
+    "directory": "fonts/SourceSans3",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/SourceSans3/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/release/LICENSE.md",
+    "note": "",
+    "files": [
+      {
+        "file": "SourceSans3-Regular.ttf",
+        "face": "Regular",
+        "bytes": 431196,
+        "sha256": "4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f",
+        "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-Regular.ttf"
+      },
+      {
+        "file": "SourceSans3-Bold.ttf",
+        "face": "Bold",
+        "bytes": 428176,
+        "sha256": "9214b9d95e4231c609802815c2646c98174e2102d0d37f88978a7f8e71006e6a",
+        "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-Bold.ttf"
+      },
+      {
+        "file": "SourceSans3-It.ttf",
+        "face": "Italic",
+        "bytes": 315812,
+        "sha256": "192afd78f0f54a3c69eaf02d43f4d9a821e9d6110e41d3d25d61a7385cd580e4",
+        "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-It.ttf"
+      },
+      {
+        "file": "SourceSans3-BoldIt.ttf",
+        "face": "BoldItalic",
+        "bytes": 318700,
+        "sha256": "7978291fc1bf314db887e0366853b33c5cf2e964c7b95cfb9ce403a6ec46a842",
+        "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/release/TTF/SourceSans3-BoldIt.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Source Serif 4",
+    "directory": "fonts/SourceSerif4",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/SourceSerif4/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "SourceSerif4-Regular.ttf",
+        "face": "Regular",
+        "bytes": 194464,
+        "sha256": "8ca4d603b02214e2723f2bdf6c83632551942c9b06702e2bdbcf07f0d8714809",
+        "source": "https://fonts.gstatic.com/s/sourceserif4/v14/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf"
+      },
+      {
+        "file": "SourceSerif4-Bold.ttf",
+        "face": "Bold",
+        "bytes": 194760,
+        "sha256": "00441a2f2ffdad0957667668cb537faa23b3f16377713cbbe3a2c32ad2095f5a",
+        "source": "https://fonts.gstatic.com/s/sourceserif4/v14/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjivBtrhw.ttf"
+      },
+      {
+        "file": "SourceSerif4-Italic.ttf",
+        "face": "Italic",
+        "bytes": 183552,
+        "sha256": "5000784a4f4136c7ac78631d5d7d3b56cdbd17541adf6ff304280027464044ef",
+        "source": "https://fonts.gstatic.com/s/sourceserif4/v14/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98pRl9dCw.ttf"
+      },
+      {
+        "file": "SourceSerif4-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 183648,
+        "sha256": "e280e0602cb18d75f04382c759adc7d141ef5d279628c95e61dae75249fd795e",
+        "source": "https://fonts.gstatic.com/s/sourceserif4/v14/vEF02_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US2D2QYxoUKIkn98poVhdCw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Space Mono",
+    "directory": "fonts/SpaceMono",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/SpaceMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "SpaceMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 81124,
+        "sha256": "829aad32ab9525358de2a7ebc718d05a6b335e67421aad5e1e09cd1fa796af4e",
+        "source": "https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRUEY.ttf"
+      },
+      {
+        "file": "SpaceMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 79904,
+        "sha256": "5be2b984cdb8befc8ad1871d10f1aa8337f7d2bae3c6bf0ce720d0745ac1a8ec",
+        "source": "https://fonts.gstatic.com/s/spacemono/v17/i7dMIFZifjKcF5UAWdDRaPpZYFI.ttf"
+      },
+      {
+        "file": "SpaceMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 100780,
+        "sha256": "71fc772fd07392d445baf8b3c374f71896909c6152b91d4f1d750ee4212d5c4a",
+        "source": "https://fonts.gstatic.com/s/spacemono/v17/i7dNIFZifjKcF5UAWdDRYER8QA.ttf"
+      },
+      {
+        "file": "SpaceMono-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 92936,
+        "sha256": "7aa775015c59df6dc6e4d9bdb69917055c21889d3ac1c18bdabf96851b2043cb",
+        "source": "https://fonts.gstatic.com/s/spacemono/v17/i7dSIFZifjKcF5UAWdDRYERE_FeaGw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Special Elite",
+    "directory": "fonts/SpecialElite",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/SpecialElite/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/specialelite/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "SpecialElite-Regular.ttf",
+        "face": "Regular",
+        "bytes": 150524,
+        "sha256": "9f59e3a0e1c0008f2ef97b1c94e5d96c43748bbc92993570d1133454a484254c",
+        "source": "https://fonts.gstatic.com/s/specialelite/v20/XLYgIZbkc4JPUL5CVArUVL0nhnc.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Spectral",
+    "directory": "fonts/Spectral",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Spectral/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spectral/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Spectral-Regular.ttf",
+        "face": "Regular",
+        "bytes": 164228,
+        "sha256": "a25b5c20bf44dacb3e1ed67a461b390ef5057cabc4b300d65fa9fa33e8bd590c",
+        "source": "https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA-M-.ttf"
+      },
+      {
+        "file": "Spectral-Bold.ttf",
+        "face": "Bold",
+        "bytes": 171476,
+        "sha256": "d14a1cd0f6bda798a6ca32a2c771a78bc1a9a2419be82d844c82516bf38171d1",
+        "source": "https://fonts.gstatic.com/s/spectral/v15/rnCs-xNNww_2s0amA9uCt13G.ttf"
+      },
+      {
+        "file": "Spectral-Italic.ttf",
+        "face": "Italic",
+        "bytes": 173820,
+        "sha256": "2a0198c9448be38a8f90b4af9631d7697e8e64c1e4ea768a3eef81cd4b96b449",
+        "source": "https://fonts.gstatic.com/s/spectral/v15/rnCt-xNNww_2s0amA9M8kn0.ttf"
+      },
+      {
+        "file": "Spectral-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 181632,
+        "sha256": "86ea9814197fc76fd57d82d0e3f1681b3c93038c1c74695fadb6df39d6ef617b",
+        "source": "https://fonts.gstatic.com/s/spectral/v15/rnCu-xNNww_2s0amA9M8qsHDafM.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Teko",
+    "directory": "fonts/Teko",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Teko/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/teko/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Teko-Regular.ttf",
+        "face": "Regular",
+        "bytes": 153772,
+        "sha256": "111cb8a4203f62dd7b672299dce955597b8f8cd15f66f8de1bc240950be06e7d",
+        "source": "https://fonts.gstatic.com/s/teko/v23/LYjYdG7kmE0gV69VVPPdFl06VN8XG7Sy.ttf"
+      },
+      {
+        "file": "Teko-Bold.ttf",
+        "face": "Bold",
+        "bytes": 153944,
+        "sha256": "b5adcbd9aa2acef7da4b764015927b3360af786498766dd639452ad322241212",
+        "source": "https://fonts.gstatic.com/s/teko/v23/LYjYdG7kmE0gV69VVPPdFl06VN_wHLSy.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Tinos",
+    "directory": "fonts/Tinos",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Tinos/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/googlefonts/Tinos/main/LICENSE.txt",
+    "note": "Metric-compatible with Times New Roman",
+    "files": [
+      {
+        "file": "Tinos-Regular.ttf",
+        "face": "Regular",
+        "bytes": 521588,
+        "sha256": "60a0e8ef0c04dd5dd69ffe91025fa2ae5836cbd35600a82ba031977557e2cb61",
+        "source": "https://raw.githubusercontent.com/googlefonts/Tinos/main/fonts/ttf/Tinos-Regular.ttf"
+      },
+      {
+        "file": "Tinos-Bold.ttf",
+        "face": "Bold",
+        "bytes": 597880,
+        "sha256": "393269dbab8899f938db19783eca5eac92eb431f7ae0ab45b8349ca895f1a06b",
+        "source": "https://raw.githubusercontent.com/googlefonts/Tinos/main/fonts/ttf/Tinos-Bold.ttf"
+      },
+      {
+        "file": "Tinos-Italic.ttf",
+        "face": "Italic",
+        "bytes": 565016,
+        "sha256": "5942266ed398b155d7dc23e36833e7ec6be988f2439bdbeb8ef1bede808eaa91",
+        "source": "https://raw.githubusercontent.com/googlefonts/Tinos/main/fonts/ttf/Tinos-Italic.ttf"
+      },
+      {
+        "file": "Tinos-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 578976,
+        "sha256": "a5de79f0fe863ea0954757acb3d47b3ccd0a930ce3dd5b97230cd3866790a06e",
+        "source": "https://raw.githubusercontent.com/googlefonts/Tinos/main/fonts/ttf/Tinos-BoldItalic.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Titillium Web",
+    "directory": "fonts/TitilliumWeb",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/TitilliumWeb/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "TitilliumWeb-Regular.ttf",
+        "face": "Regular",
+        "bytes": 53980,
+        "sha256": "c5722c5d8e6d69a520af1f0de180017a14209bd36cab538f2a340d30540c63dd",
+        "source": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPecZTIAOhVxoMyOr9n_E7fRMQ.ttf"
+      },
+      {
+        "file": "TitilliumWeb-Bold.ttf",
+        "face": "Bold",
+        "bytes": 51416,
+        "sha256": "ae8eef687d0c98be76221bc2e9d19196e87e3fe86c3108f1995d405458c69848",
+        "source": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffHjDKIw.ttf"
+      },
+      {
+        "file": "TitilliumWeb-Italic.ttf",
+        "face": "Italic",
+        "bytes": 61372,
+        "sha256": "183aa85e10f268d18f466ff06dc21d4b7bfffb17790ccd8498564a00b2d82da7",
+        "source": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPAcZTIAOhVxoMyOr9n_E7fdMbmCA.ttf"
+      },
+      {
+        "file": "TitilliumWeb-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 59240,
+        "sha256": "b84bd51e2d936df2e2730790bab0d27b62c93bbfb686c24e8b1d2c3fc553305a",
+        "source": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPFcZTIAOhVxoMyOr9n_E7fdMbetIlzZg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ubuntu",
+    "directory": "fonts/Ubuntu",
+    "licence": "UFL-1.0",
+    "licence_file": "fonts/Ubuntu/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/UFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Ubuntu-Regular.ttf",
+        "face": "Regular",
+        "bytes": 280328,
+        "sha256": "bfd3c550f0552ddfc6070f6c4955a19dd560527647accd41506b9622d7f1358f",
+        "source": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgo6eA.ttf"
+      },
+      {
+        "file": "Ubuntu-Bold.ttf",
+        "face": "Bold",
+        "bytes": 250284,
+        "sha256": "40e7af68ff35546d3985ed7c384681bfa4154fba998760e25c1b8c4eb06729df",
+        "source": "https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvTtw.ttf"
+      },
+      {
+        "file": "Ubuntu-Italic.ttf",
+        "face": "Italic",
+        "bytes": 306860,
+        "sha256": "eebe8c02b43a93a77cc6fdcbf0483adca8b44a7fc0901bb40b4d4de6851b30aa",
+        "source": "https://fonts.gstatic.com/s/ubuntu/v21/4iCu6KVjbNBYlgoKeg7z.ttf"
+      },
+      {
+        "file": "Ubuntu-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 274464,
+        "sha256": "09ced3fc43e31760c23488cd342c4b022662cbb285650dd0f8c0192f3d8fef38",
+        "source": "https://fonts.gstatic.com/s/ubuntu/v21/4iCp6KVjbNBYlgoKejZPsmyI.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ubuntu Mono",
+    "directory": "fonts/UbuntuMono",
+    "licence": "UFL-1.0",
+    "licence_file": "fonts/UbuntuMono/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntumono/UFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "UbuntuMono-Regular.ttf",
+        "face": "Regular",
+        "bytes": 184648,
+        "sha256": "9babd69591719e9b625ca68cac61457126c349f262d2d57a2b6eab293ab9e306",
+        "source": "https://fonts.gstatic.com/s/ubuntumono/v19/KFOjCneDtsqEr0keqCMhbBc9.ttf"
+      },
+      {
+        "file": "UbuntuMono-Bold.ttf",
+        "face": "Bold",
+        "bytes": 169624,
+        "sha256": "9ff1250a33fc1d206af14740b136dfcad12160a1fa5d716f9e7b28335084a897",
+        "source": "https://fonts.gstatic.com/s/ubuntumono/v19/KFO-CneDtsqEr0keqCMhbC-BL-Hy.ttf"
+      },
+      {
+        "file": "UbuntuMono-Italic.ttf",
+        "face": "Italic",
+        "bytes": 189136,
+        "sha256": "51be960d57b324845492630951be4324a11d5b868fdb980f4f51c51d8519cb8d",
+        "source": "https://fonts.gstatic.com/s/ubuntumono/v19/KFOhCneDtsqEr0keqCMhbCc_CsE.ttf"
+      },
+      {
+        "file": "UbuntuMono-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 193704,
+        "sha256": "0da2bf1e6b65cb5399b7058f0790a564bd7640c7939d9202da07d854286bed24",
+        "source": "https://fonts.gstatic.com/s/ubuntumono/v19/KFO8CneDtsqEr0keqCMhbCc_Mn33tYg.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Urbanist",
+    "directory": "fonts/Urbanist",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Urbanist/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/urbanist/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Urbanist-Regular.ttf",
+        "face": "Regular",
+        "bytes": 41060,
+        "sha256": "599ec73b0a0388ba35a861b6f40bb77f9874b77c13f6499b15ad734f5715505c",
+        "source": "https://fonts.gstatic.com/s/urbanist/v18/L0xjDF02iFML4hGCyOCpRdycFsGxSrqDyx4fFg.ttf"
+      },
+      {
+        "file": "Urbanist-Bold.ttf",
+        "face": "Bold",
+        "bytes": 40984,
+        "sha256": "e166b470f65b6c2a7bc8ac8718273ac63882e215caa76e1de7dc25c8875d243d",
+        "source": "https://fonts.gstatic.com/s/urbanist/v18/L0xjDF02iFML4hGCyOCpRdycFsGxSrqDLBkfFg.ttf"
+      },
+      {
+        "file": "Urbanist-Italic.ttf",
+        "face": "Italic",
+        "bytes": 42020,
+        "sha256": "eeb30fcdf40a06dc41d31cfd34847798c609a6a3f78e600118139d7a98e78e2c",
+        "source": "https://fonts.gstatic.com/s/urbanist/v18/L0xtDF02iFML4hGCyMqgdyNEf6or5L2WA133VZmv.ttf"
+      },
+      {
+        "file": "Urbanist-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 41940,
+        "sha256": "231edd5fac998aae60782eeafeb3702ae1620b6b847cb1a1501c09a1a4ed18ac",
+        "source": "https://fonts.gstatic.com/s/urbanist/v18/L0xtDF02iFML4hGCyMqgdyNEf6or5L2WA10QUpmv.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Varela Round",
+    "directory": "fonts/VarelaRound",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/VarelaRound/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/varelaround/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "VarelaRound-Regular.ttf",
+        "face": "Regular",
+        "bytes": 129520,
+        "sha256": "c019bb59836fcb0293f8372468c2b574b9bfb35994d3d9f0eda33dcc390ff22e",
+        "source": "https://fonts.gstatic.com/s/varelaround/v21/w8gdH283Tvk__Lua32TysjIvoA.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Vollkorn",
+    "directory": "fonts/Vollkorn",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/Vollkorn/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/vollkorn/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Vollkorn-Regular.ttf",
+        "face": "Regular",
+        "bytes": 228856,
+        "sha256": "656470470dcf13b9c9a4b5d29603c73784329bfe104e7b2294c128909e161795",
+        "source": "https://fonts.gstatic.com/s/vollkorn/v30/0ybgGDoxxrvAnPhYGzMlQLzuMasz6Df2MHGuGQ.ttf"
+      },
+      {
+        "file": "Vollkorn-Bold.ttf",
+        "face": "Bold",
+        "bytes": 231072,
+        "sha256": "06c14edf1ac300c0908d42b728b2422bd3fd54724bc55252f65ef035c67fc33d",
+        "source": "https://fonts.gstatic.com/s/vollkorn/v30/0ybgGDoxxrvAnPhYGzMlQLzuMasz6Df213auGQ.ttf"
+      },
+      {
+        "file": "Vollkorn-Italic.ttf",
+        "face": "Italic",
+        "bytes": 225984,
+        "sha256": "dd8f4ad369c707565d1b5fc16ed66c6016aa52c5e3148dcb3f1c99857833061f",
+        "source": "https://fonts.gstatic.com/s/vollkorn/v30/0ybuGDoxxrvAnPhYGxksckM2WMCpRjDj-DJGWmmZ.ttf"
+      },
+      {
+        "file": "Vollkorn-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 227548,
+        "sha256": "f05add1c8604bf85098a37ec74dedf254bb29ca637941439d1b7d22f76496f0c",
+        "source": "https://fonts.gstatic.com/s/vollkorn/v30/0ybuGDoxxrvAnPhYGxksckM2WMCpRjDj-DKhXWmZ.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Work Sans",
+    "directory": "fonts/WorkSans",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/WorkSans/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "WorkSans-Regular.ttf",
+        "face": "Regular",
+        "bytes": 114144,
+        "sha256": "a131e7022b34ef1950a9d6bdda16f5d4509cc1fe1af5991a4552febd2a4027e5",
+        "source": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXNig.ttf"
+      },
+      {
+        "file": "WorkSans-Bold.ttf",
+        "face": "Bold",
+        "bytes": 115632,
+        "sha256": "e8398b22225a1f971df9bb12fa8fb9dd4c76e80aa4d67d45bde60ebbc6c5ad81",
+        "source": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K67QNig.ttf"
+      },
+      {
+        "file": "WorkSans-Italic.ttf",
+        "face": "Italic",
+        "bytes": 109088,
+        "sha256": "d38632ddd219dea11541e99bcbcf9b0569ca6aa3fcdb942fbddbaf79cc3a6a99",
+        "source": "https://fonts.gstatic.com/s/worksans/v24/QGY9z_wNahGAdqQ43Rh_ebrnlwyYfEPxPoGU3msJow.ttf"
+      },
+      {
+        "file": "WorkSans-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 110364,
+        "sha256": "2907c2e697650caf6cd7dde599e3a7471d3e8713ce5c694f838a0296f464d6d6",
+        "source": "https://fonts.gstatic.com/s/worksans/v24/QGY9z_wNahGAdqQ43Rh_ebrnlwyYfEPxPoGUOWwJow.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Yellowtail",
+    "directory": "fonts/Yellowtail",
+    "licence": "Apache-2.0",
+    "licence_file": "fonts/Yellowtail/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/apache/yellowtail/LICENSE.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "Yellowtail-Regular.ttf",
+        "face": "Regular",
+        "bytes": 60864,
+        "sha256": "01418091041e0e73525b18416e3f9db9d63be7f9c0443c16465743bf3a9db48b",
+        "source": "https://fonts.gstatic.com/s/yellowtail/v25/OZpGg_pnoDtINPfRIlLotlw.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Zilla Slab",
+    "directory": "fonts/ZillaSlab",
+    "licence": "OFL-1.1",
+    "licence_file": "fonts/ZillaSlab/LICENSE.txt",
+    "licence_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/OFL.txt",
+    "note": "Static instances served by Google Fonts (fonts.googleapis.com) for the requested weight and slant",
+    "files": [
+      {
+        "file": "ZillaSlab-Regular.ttf",
+        "face": "Regular",
+        "bytes": 150856,
+        "sha256": "42b900cc08813c9afbb961639ba4191507a9f97dbfcd046a783ab59808c8e35d",
+        "source": "https://fonts.gstatic.com/s/zillaslab/v12/dFa6ZfeM_74wlPZtksIFWj0.ttf"
+      },
+      {
+        "file": "ZillaSlab-Bold.ttf",
+        "face": "Bold",
+        "bytes": 154428,
+        "sha256": "a10a099e1d9886c2166338d75033b9718780ebf836e137c6ade4b394c468a79f",
+        "source": "https://fonts.gstatic.com/s/zillaslab/v12/dFa5ZfeM_74wlPZtksIFYoEf2HQ.ttf"
+      },
+      {
+        "file": "ZillaSlab-Italic.ttf",
+        "face": "Italic",
+        "bytes": 154076,
+        "sha256": "33eea99424318cb66d76481f74e664034573d950e0f99edfc0942071d315f892",
+        "source": "https://fonts.gstatic.com/s/zillaslab/v12/dFa4ZfeM_74wlPZtksIFaj86-A.ttf"
+      },
+      {
+        "file": "ZillaSlab-BoldItalic.ttf",
+        "face": "BoldItalic",
+        "bytes": 158604,
+        "sha256": "b3cdaa08df8aebbb34bb27a8c33fcdb9aa99e5aa7597ea8faa32c44dbb04697f",
+        "source": "https://fonts.gstatic.com/s/zillaslab/v12/dFanZfeM_74wlPZtksIFaj8CRHGpXg.ttf"
+      }
+    ]
+  }
+]

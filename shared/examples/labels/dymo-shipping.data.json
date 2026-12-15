@@ -1,0 +1,14 @@
+{
+  "parcel": {
+    "carrier": "PostNL",
+    "tracking": "3SABCD1234567",
+    "service": "Pakket - Standaard",
+    "recipient_1": "J. de Vries",
+    "recipient_2": "Kerkstraat 12A",
+    "recipient_3": "1017 GH Amsterdam",
+    "recipient_4": "Nederland",
+    "sender_1": "ERDesigns BV",
+    "sender_2": "Postbus 220",
+    "sender_3": "9700 AE Groningen"
+  }
+}

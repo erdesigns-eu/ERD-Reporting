@@ -1,0 +1,174 @@
+{
+  "company": {
+    "name": "Elektro Groothandel Zuid",
+    "email": "orders@egz.example",
+    "phone": "+31 40 555 0192"
+  },
+  "priceList": {
+    "validFrom": "2026-10-01",
+    "currency": "EUR",
+    "edition": "2026-Q4"
+  },
+  "articles": [
+    {
+      "category": "Gateways and controllers",
+      "sku": "ESP32-S3-GW",
+      "description": "ESP32-S3 gateway board",
+      "unit": "pcs",
+      "price": 74.5,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Gateways and controllers",
+      "sku": "ESP32-S3-GW-POE",
+      "description": "ESP32-S3 gateway board, PoE",
+      "unit": "pcs",
+      "price": 96.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Gateways and controllers",
+      "sku": "STM32-IO16",
+      "description": "STM32 16-channel I/O controller",
+      "unit": "pcs",
+      "price": 118.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Gateways and controllers",
+      "sku": "RPI-CM4-CARRIER",
+      "description": "Compute module carrier, industrial",
+      "unit": "pcs",
+      "price": 149.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Communication",
+      "sku": "RS485-ISO",
+      "description": "RS-485 isolator",
+      "unit": "pcs",
+      "price": 29.75,
+      "minimumQuantity": 5
+    },
+    {
+      "category": "Communication",
+      "sku": "CANFD-TRX",
+      "description": "CAN-FD transceiver module",
+      "unit": "pcs",
+      "price": 28.5,
+      "minimumQuantity": 5
+    },
+    {
+      "category": "Communication",
+      "sku": "LORA-868",
+      "description": "LoRa 868 MHz radio module",
+      "unit": "pcs",
+      "price": 21.9,
+      "minimumQuantity": 10
+    },
+    {
+      "category": "Communication",
+      "sku": "ETH-SW5",
+      "description": "5-port unmanaged Ethernet switch",
+      "unit": "pcs",
+      "price": 64.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Power",
+      "sku": "PSU-24-60",
+      "description": "Industrial PSU 24 V 60 W",
+      "unit": "pcs",
+      "price": 38.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Power",
+      "sku": "PSU-24-120",
+      "description": "Industrial PSU 24 V 120 W",
+      "unit": "pcs",
+      "price": 59.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Power",
+      "sku": "UPS-24-3A",
+      "description": "DC UPS 24 V 3 A with battery",
+      "unit": "pcs",
+      "price": 187.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Enclosures and mounting",
+      "sku": "DIN-ENC-6M",
+      "description": "DIN-rail enclosure, 6 modules",
+      "unit": "pcs",
+      "price": 34.25,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Enclosures and mounting",
+      "sku": "DIN-ENC-9M",
+      "description": "DIN-rail enclosure, 9 modules",
+      "unit": "pcs",
+      "price": 41.5,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Enclosures and mounting",
+      "sku": "DIN-RAIL-1M",
+      "description": "DIN rail, 1 m",
+      "unit": "pcs",
+      "price": 4.8,
+      "minimumQuantity": 10
+    },
+    {
+      "category": "Enclosures and mounting",
+      "sku": "CAB-IP66-300",
+      "description": "IP66 wall cabinet 300 × 400",
+      "unit": "pcs",
+      "price": 128.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Cables and accessories",
+      "sku": "CBL-M12-2M",
+      "description": "M12 sensor cable, 2 m",
+      "unit": "pcs",
+      "price": 6.9,
+      "minimumQuantity": 10
+    },
+    {
+      "category": "Cables and accessories",
+      "sku": "CBL-M12-5M",
+      "description": "M12 sensor cable, 5 m",
+      "unit": "pcs",
+      "price": 9.4,
+      "minimumQuantity": 10
+    },
+    {
+      "category": "Cables and accessories",
+      "sku": "CBL-CAT6-3M",
+      "description": "Cat 6 patch cable, 3 m",
+      "unit": "pcs",
+      "price": 3.2,
+      "minimumQuantity": 20
+    },
+    {
+      "category": "Cables and accessories",
+      "sku": "LBL-POLY-A6",
+      "description": "Polyester labels A6, roll of 500",
+      "unit": "rolls",
+      "price": 42.0,
+      "minimumQuantity": 1
+    },
+    {
+      "category": "Cables and accessories",
+      "sku": "TERM-2P-50",
+      "description": "Terminal block 2-pole, pack of 50",
+      "unit": "packs",
+      "price": 17.5,
+      "minimumQuantity": 2
+    }
+  ]
+}

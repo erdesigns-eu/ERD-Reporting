@@ -1,0 +1,255 @@
+{
+  "employee": {
+    "name": "S. Bakker",
+    "number": "E-0231",
+    "department": "Field engineering",
+    "costCentre": "CC 4100",
+    "manager": "M. Janssen"
+  },
+  "period": {
+    "from": "2026-08-31",
+    "to": "2026-09-20"
+  },
+  "entries": [
+    {
+      "week": 36,
+      "date": "2026-08-31",
+      "project": "Nordwind gateway rollout",
+      "activity": "Commissioning",
+      "hours": 8.0,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-01",
+      "project": "Internal",
+      "activity": "Team meeting",
+      "hours": 6.5,
+      "billable": false
+    },
+    {
+      "week": 36,
+      "date": "2026-09-01",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 1.5,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-02",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 4.0,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-02",
+      "project": "Meridian dashboards",
+      "activity": "Customer review call",
+      "hours": 4.0,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-03",
+      "project": "Meridian dashboards",
+      "activity": "Customer review call",
+      "hours": 7.5,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-03",
+      "project": "Internal",
+      "activity": "Training",
+      "hours": 0.5,
+      "billable": false
+    },
+    {
+      "week": 36,
+      "date": "2026-09-04",
+      "project": "Internal",
+      "activity": "Training",
+      "hours": 3.0,
+      "billable": false
+    },
+    {
+      "week": 36,
+      "date": "2026-09-04",
+      "project": "Fjord Sensor AS",
+      "activity": "Firmware support",
+      "hours": 3.0,
+      "billable": true
+    },
+    {
+      "week": 36,
+      "date": "2026-09-04",
+      "project": "Nordwind gateway rollout",
+      "activity": "Commissioning",
+      "hours": 2.0,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-07",
+      "project": "Fjord Sensor AS",
+      "activity": "Firmware support",
+      "hours": 8.0,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-08",
+      "project": "Nordwind gateway rollout",
+      "activity": "Commissioning",
+      "hours": 6.5,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-08",
+      "project": "Internal",
+      "activity": "Team meeting",
+      "hours": 1.5,
+      "billable": false
+    },
+    {
+      "week": 37,
+      "date": "2026-09-09",
+      "project": "Internal",
+      "activity": "Team meeting",
+      "hours": 4.0,
+      "billable": false
+    },
+    {
+      "week": 37,
+      "date": "2026-09-09",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 4.0,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-10",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 7.5,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-10",
+      "project": "Meridian dashboards",
+      "activity": "Customer review call",
+      "hours": 0.5,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-11",
+      "project": "Meridian dashboards",
+      "activity": "Customer review call",
+      "hours": 3.0,
+      "billable": true
+    },
+    {
+      "week": 37,
+      "date": "2026-09-11",
+      "project": "Internal",
+      "activity": "Training",
+      "hours": 3.0,
+      "billable": false
+    },
+    {
+      "week": 37,
+      "date": "2026-09-11",
+      "project": "Fjord Sensor AS",
+      "activity": "Firmware support",
+      "hours": 2.0,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-14",
+      "project": "Internal",
+      "activity": "Training",
+      "hours": 8.0,
+      "billable": false
+    },
+    {
+      "week": 38,
+      "date": "2026-09-15",
+      "project": "Fjord Sensor AS",
+      "activity": "Firmware support",
+      "hours": 6.5,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-15",
+      "project": "Nordwind gateway rollout",
+      "activity": "Commissioning",
+      "hours": 1.5,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-16",
+      "project": "Nordwind gateway rollout",
+      "activity": "Commissioning",
+      "hours": 4.0,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-16",
+      "project": "Internal",
+      "activity": "Team meeting",
+      "hours": 4.0,
+      "billable": false
+    },
+    {
+      "week": 38,
+      "date": "2026-09-17",
+      "project": "Internal",
+      "activity": "Team meeting",
+      "hours": 7.5,
+      "billable": false
+    },
+    {
+      "week": 38,
+      "date": "2026-09-17",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 0.5,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-18",
+      "project": "Meridian dashboards",
+      "activity": "Report template design",
+      "hours": 3.0,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-18",
+      "project": "Meridian dashboards",
+      "activity": "Customer review call",
+      "hours": 3.0,
+      "billable": true
+    },
+    {
+      "week": 38,
+      "date": "2026-09-18",
+      "project": "Internal",
+      "activity": "Training",
+      "hours": 2.0,
+      "billable": false
+    }
+  ]
+}

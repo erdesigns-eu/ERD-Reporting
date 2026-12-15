@@ -1,0 +1,498 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "invoice",
+    "name": "Invoice",
+    "description": "A banded A4 invoice: letterhead, addressee and column headers repeat from the page header, line items paginate in the detail band, and the totals block flows in the report footer after the last line."
+  },
+  "target": { "kind": "paper" },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 10,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 10
+    },
+    {
+      "id": "house-total",
+      "size": 12,
+      "bold": true
+    },
+    {
+      "id": "house-text",
+      "size": 10
+    },
+    {
+      "id": "house-footer",
+      "size": 10,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "text-9-bold",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "text-11-bold",
+      "size": 11,
+      "bold": true
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "overdue",
+      "condition": "invoice.daysOverdue > 0",
+      "formatting": {
+        "color": "#b42318"
+      }
+    },
+    {
+      "id": "negative-amount",
+      "condition": "row.amount < 0",
+      "formatting": {
+        "color": "#b42318"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 198,
+          "elements": [
+            {
+              "id": "logo-mark",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 48,
+                "height": 48
+              }
+            },
+            {
+              "id": "doc-title",
+              "kind": "richText",
+              "frame": {
+                "x": 380,
+                "y": 28,
+                "width": 167,
+                "height": 34
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'INVOICE'",
+                  "bold": true,
+                  "size": 24
+                }
+              ]
+            },
+            {
+              "id": "invoice-number",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('No. ', invoice.number)",
+              "frame": {
+                "x": 380,
+                "y": 62,
+                "width": 167,
+                "height": 16
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "invoice-date",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(invoice.issuedOn)",
+              "frame": {
+                "x": 380,
+                "y": 80,
+                "width": 167,
+                "height": 16
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "bill-to-label",
+              "kind": "text",
+              "text": "Bill to",
+              "frame": {
+                "x": 48,
+                "y": 84,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "bill-to-name",
+              "kind": "text",
+              "text": "",
+              "expression": "customer.name",
+              "frame": {
+                "x": 48,
+                "y": 102,
+                "width": 260,
+                "height": 16
+              },
+              "styleName": "text-11-bold"
+            },
+            {
+              "id": "bill-to-street",
+              "kind": "text",
+              "text": "",
+              "expression": "customer.addressLine1",
+              "frame": {
+                "x": 48,
+                "y": 120,
+                "width": 260,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "bill-to-city",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(customer.postcode, ' ', customer.city)",
+              "frame": {
+                "x": 48,
+                "y": 136,
+                "width": 260,
+                "height": 14
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 160,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "col-description",
+              "kind": "text",
+              "text": "Description",
+              "frame": {
+                "x": 48,
+                "y": 170,
+                "width": 250,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-quantity",
+              "kind": "text",
+              "text": "Qty",
+              "frame": {
+                "x": 306,
+                "y": 170,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-unit",
+              "kind": "text",
+              "text": "Unit",
+              "frame": {
+                "x": 372,
+                "y": 170,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "col-amount",
+              "kind": "text",
+              "text": "Amount",
+              "frame": {
+                "x": 464,
+                "y": 170,
+                "width": 83,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 188,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "design-note",
+              "kind": "note",
+              "text": "Design note: the letterhead is the customer’s branding. Keep the totals block on the right margin, and never print this note.",
+              "frame": {
+                "x": 120,
+                "y": 28,
+                "width": 230,
+                "height": 48
+              }
+            }
+          ]
+        },
+        {
+          "id": "line",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "lines",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "line-description",
+              "kind": "text",
+              "text": "",
+              "expression": "row.description",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 250,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-quantity",
+              "kind": "text",
+              "text": "",
+              "expression": "row.quantity",
+              "frame": {
+                "x": 306,
+                "y": 2,
+                "width": 50,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-unit-price",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.unitPrice, invoice.currency)",
+              "frame": {
+                "x": 372,
+                "y": 2,
+                "width": 80,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-amount",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.amount, invoice.currency)",
+              "frame": {
+                "x": 464,
+                "y": 2,
+                "width": 83,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "negative-amount"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 124,
+          "elements": [
+            {
+              "id": "rule-totals",
+              "kind": "line",
+              "frame": {
+                "x": 320,
+                "y": 8,
+                "width": 227,
+                "height": 1
+              }
+            },
+            {
+              "id": "subtotal-label",
+              "kind": "text",
+              "text": "Subtotal",
+              "frame": {
+                "x": 320,
+                "y": 18,
+                "width": 120,
+                "height": 16
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "subtotal-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(lines.amount), invoice.currency)",
+              "frame": {
+                "x": 447,
+                "y": 18,
+                "width": 100,
+                "height": 16
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "vat-label",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('VAT ', invoice.vatRate * 100, '%')",
+              "frame": {
+                "x": 320,
+                "y": 38,
+                "width": 120,
+                "height": 16
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "vat-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(lines.amount) * invoice.vatRate, invoice.currency)",
+              "frame": {
+                "x": 447,
+                "y": 38,
+                "width": 100,
+                "height": 16
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "total-label",
+              "kind": "text",
+              "text": "Total due",
+              "frame": {
+                "x": 320,
+                "y": 62,
+                "width": 120,
+                "height": 22
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "total-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(sum(lines.amount) * (1 + invoice.vatRate), invoice.currency)",
+              "frame": {
+                "x": 447,
+                "y": 62,
+                "width": 100,
+                "height": 22
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "pay-by",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Payable by ', format.date(invoice.dueOn))",
+              "frame": {
+                "x": 48,
+                "y": 62,
+                "width": 260,
+                "height": 16
+              },
+              "formattingRules": [
+                {
+                  "rule": "overdue"
+                }
+              ],
+              "size": 9,
+              "italic": true
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 120,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

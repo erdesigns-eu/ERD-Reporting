@@ -1,0 +1,17 @@
+{
+  "consignee": {
+    "name": "Noord Logistiek BV",
+    "street": "Havenweg 18",
+    "postcode": "9723 TP",
+    "city": "Groningen",
+    "country": "NETHERLANDS"
+  },
+  "shipment": {
+    "tracking": "NL401220419883",
+    "weight": "1.8 kg",
+    "pieces": "1 OF 1",
+    "shipDate": "21 SEP 2026",
+    "route": "9723 GRN-03",
+    "reference": "PO-88421"
+  }
+}

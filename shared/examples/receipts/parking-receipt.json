@@ -1,0 +1,176 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "parking-receipt",
+    "name": "Parking receipt (58 mm)",
+    "description": "A 58 mm parking receipt: the plate and the times as large text, the fee, and a Code 128 of the ticket number the printer generates itself, then a full cut."
+  },
+  "target": {
+    "kind": "receipt",
+    "receiptLanguage": "escpos",
+    "paperWidth": "58mm",
+    "density": 8,
+    "cut": "full",
+    "feedBeforeCut": 0
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "pages": [
+    {
+      "id": "receipt",
+      "width": 136.06299212598424,
+      "height": 220,
+      "elements": [],
+      "bands": [
+        {
+          "id": "head",
+          "kind": "reportHeader",
+          "height": 64,
+          "elements": [
+            {
+              "id": "garage",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 12,
+              "frame": {
+                "x": 0,
+                "y": 4,
+                "width": 136.06299212598424,
+                "height": 18
+              },
+              "expression": "garage.name",
+              "bold": true,
+              "align": "center"
+            },
+            {
+              "id": "ticket-title",
+              "kind": "text",
+              "text": "PARKING RECEIPT",
+              "font": "Arimo",
+              "size": 10,
+              "frame": {
+                "x": 0,
+                "y": 24,
+                "width": 136.06299212598424,
+                "height": 14
+              },
+              "align": "center"
+            },
+            {
+              "id": "head-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 44,
+                "width": 136.06299212598424,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "details",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "details",
+          "elements": [
+            {
+              "id": "detail-label",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 10,
+              "frame": {
+                "x": 0,
+                "y": 2,
+                "width": 56,
+                "height": 14
+              },
+              "expression": "row.label"
+            },
+            {
+              "id": "detail-value",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 10,
+              "frame": {
+                "x": 60,
+                "y": 2,
+                "width": 76,
+                "height": 14
+              },
+              "expression": "row.value",
+              "align": "end"
+            }
+          ]
+        },
+        {
+          "id": "foot",
+          "kind": "reportFooter",
+          "height": 84,
+          "elements": [
+            {
+              "id": "foot-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 4,
+                "width": 136.06299212598424,
+                "height": 1
+              }
+            },
+            {
+              "id": "fee-label",
+              "kind": "text",
+              "text": "FEE",
+              "font": "Arimo",
+              "size": 12,
+              "frame": {
+                "x": 0,
+                "y": 10,
+                "width": 50,
+                "height": 18
+              },
+              "bold": true
+            },
+            {
+              "id": "fee-value",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 12,
+              "frame": {
+                "x": 54,
+                "y": 10,
+                "width": 82,
+                "height": 18
+              },
+              "expression": "format.currency(ticket.fee, ticket.currency)",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "ticket-barcode",
+              "kind": "barcode",
+              "barcodeKind": "code128",
+              "showText": true,
+              "text": "",
+              "expression": "ticket.number",
+              "frame": {
+                "x": 0,
+                "y": 36,
+                "width": 136.06299212598424,
+                "height": 44
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

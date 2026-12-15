@@ -1,0 +1,35 @@
+{
+  "shop": {
+    "name": "Koffiehuis De Brug",
+    "street": "Brugstraat 12",
+    "city": "Groningen"
+  },
+  "receipt": {
+    "number": "R-2026-004127",
+    "issuedAt": "2026-10-24 14:32",
+    "currency": "EUR",
+    "vatRate": 0.09
+  },
+  "lines": [
+    {
+      "quantity": 2,
+      "description": "Flat white",
+      "amount": 6.4
+    },
+    {
+      "quantity": 1,
+      "description": "Appelgebak",
+      "amount": 3.6
+    },
+    {
+      "quantity": 3,
+      "description": "Espresso",
+      "amount": 7.5
+    },
+    {
+      "quantity": 1,
+      "description": "Bag of beans 250 g",
+      "amount": 8.95
+    }
+  ]
+}

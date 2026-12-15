@@ -1,0 +1,101 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "product",
+    "name": "Product label",
+    "description": "A 50 x 30 mm TSPL label at 8 dots/mm: the article name and price as text, and an EAN-13 the printer draws from its own command set - TSPL carries EAN-13 where ZPL would send it as dots."
+  },
+  "target": {
+    "kind": "label",
+    "language": "tspl",
+    "density": 8,
+    "darkness": 9,
+    "media": {
+      "width": 50,
+      "height": 30,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 141.732,
+      "height": 85.039,
+      "elements": [
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "article.name",
+          "size": 10,
+          "bold": true,
+          "frame": {
+            "x": 5.6693,
+            "y": 4.252,
+            "width": 130.3937,
+            "height": 10.2756
+          }
+        },
+        {
+          "id": "variant",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "article.variant",
+          "size": 7,
+          "frame": {
+            "x": 5.6693,
+            "y": 15.5906,
+            "width": 85.0394,
+            "height": 7.0866
+          }
+        },
+        {
+          "id": "price",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "format.currency(article.price, 'EUR')",
+          "size": 13,
+          "bold": true,
+          "frame": {
+            "x": 90.7087,
+            "y": 14.1732,
+            "width": 45.3543,
+            "height": 13.1102
+          }
+        },
+        {
+          "id": "ean",
+          "kind": "barcode",
+          "barcodeKind": "ean13",
+          "showText": false,
+          "text": "",
+          "expression": "article.ean",
+          "frame": {
+            "x": 19.8425,
+            "y": 34.0157,
+            "width": 102.0472,
+            "height": 39.685
+          }
+        },
+        {
+          "id": "ean-text",
+          "kind": "text",
+          "text": "",
+          "expression": "article.ean",
+          "font": "Cousine",
+          "size": 8,
+          "frame": {
+            "x": 19.8425,
+            "y": 75.1181,
+            "width": 102.0472,
+            "height": 8.1496
+          }
+        }
+      ]
+    }
+  ]
+}

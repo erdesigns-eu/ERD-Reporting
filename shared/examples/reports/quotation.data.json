@@ -1,0 +1,68 @@
+{
+  "company": {
+    "name": "ERDesigns Studio BV",
+    "addressLine1": "Kanaalstraat 27",
+    "postcode": "7411 GR",
+    "city": "Deventer",
+    "email": "sales@erdesigns.example",
+    "phone": "+31 570 123 456",
+    "vatNumber": "NL001234567B01",
+    "iban": "NL02 RABO 0123 4567 89"
+  },
+  "quote": {
+    "number": "Q-2026-0187",
+    "issuedOn": "2026-09-12",
+    "validUntil": "2026-10-12",
+    "customerReference": "RFQ 44-B",
+    "currency": "EUR",
+    "discountRate": 0.05,
+    "vatRate": 0.21,
+    "deliveryTerms": "3 weeks after order, DAP Rotterdam",
+    "paymentTerms": "30 days net"
+  },
+  "customer": {
+    "name": "Nordwind Logistiek BV",
+    "attention": "Attn. Mrs. J. de Vries",
+    "addressLine1": "Havenweg 14",
+    "postcode": "3011 XD",
+    "city": "Rotterdam"
+  },
+  "lines": [
+    {
+      "description": "ERD Report Cloud - Business plan, 12 months",
+      "quantity": 1,
+      "unitPrice": 1188.0,
+      "amount": 1188.0
+    },
+    {
+      "description": "Report template design (per template)",
+      "quantity": 6,
+      "unitPrice": 380.0,
+      "amount": 2280.0
+    },
+    {
+      "description": "Integration workshop (per day)",
+      "quantity": 2,
+      "unitPrice": 950.0,
+      "amount": 1900.0
+    },
+    {
+      "description": "Corporate style guide translation",
+      "quantity": 1,
+      "unitPrice": 640.0,
+      "amount": 640.0
+    },
+    {
+      "description": "Sample data set preparation",
+      "quantity": 3,
+      "unitPrice": 120.0,
+      "amount": 360.0
+    },
+    {
+      "description": "Priority support, 12 months",
+      "quantity": 1,
+      "unitPrice": 480.0,
+      "amount": 480.0
+    }
+  ]
+}

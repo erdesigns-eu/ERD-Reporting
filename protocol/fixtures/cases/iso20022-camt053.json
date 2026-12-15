@@ -1,0 +1,129 @@
+{
+    "protocolVersion": 2,
+    "case": "iso20022-camt053",
+    "name": "A paper template rendered as an ISO 20022 camt.053.001.08 statement",
+    "source": "tests/renderer/cases/iso20022-camt053.json",
+    "runs": [
+        {
+            "id": "iso20022-camt053/0",
+            "name": "iso20022",
+            "format": "iso20022",
+            "request": {
+                "format": "iso20022",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "iso-camt053",
+                        "name": "iso-camt053"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "exportOptions": {
+                        "iso20022": {
+                            "message": "camt053",
+                            "mapping": {
+                                "messageId": "'S-1'",
+                                "creationDateTime": "acc.at",
+                                "reportId": "'ST-1'",
+                                "iban": "acc.iban",
+                                "currency": "'EUR'",
+                                "balances": {
+                                    "source": "acc.balances",
+                                    "type": "row.type",
+                                    "amount": "row.amount",
+                                    "date": "acc.day"
+                                },
+                                "entries": {
+                                    "source": "acc.entries",
+                                    "amount": "row.amount",
+                                    "credit": "row.amount > 0",
+                                    "bookingDate": "acc.day",
+                                    "domain": "'PMNT'",
+                                    "family": "'RCDT'",
+                                    "subFamily": "'ESCT'",
+                                    "charges": {
+                                        "source": "row.fees",
+                                        "amount": "row.fee",
+                                        "type": "'TXN'"
+                                    },
+                                    "transactions": {
+                                        "source": "row.lines",
+                                        "amount": "row.part",
+                                        "counterpartyName": "row.who",
+                                        "remittance": "row.text"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "pages": [
+                        {
+                            "id": "p",
+                            "width": 300,
+                            "height": 100,
+                            "elements": []
+                        }
+                    ]
+                },
+                "data": {
+                    "acc": {
+                        "at": "2026-12-05T18:00:00",
+                        "iban": "DE89370400440532013000",
+                        "day": "2026-12-05",
+                        "balances": [
+                            {
+                                "type": "OPBD",
+                                "amount": "100.00"
+                            },
+                            {
+                                "type": "CLBD",
+                                "amount": "150.00"
+                            },
+                            {
+                                "type": "ITBD",
+                                "amount": "120.00"
+                            }
+                        ],
+                        "entries": [
+                            {
+                                "amount": 50,
+                                "fees": [
+                                    {
+                                        "fee": "0.50"
+                                    }
+                                ],
+                                "lines": [
+                                    {
+                                        "part": "20.00",
+                                        "who": "A",
+                                        "text": "one"
+                                    },
+                                    {
+                                        "part": "30.00",
+                                        "who": "B",
+                                        "text": "two"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            "wire": {
+                "bytes": 1210,
+                "sha256": "72d2553f34b30b0b2c67a4fe51a83b706adb3a4eb684fc3b313fca9f9f52da85",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":794,\"data\":342},\"format\":\"iso20022\"}"
+            },
+            "engineExpect": {
+                "exit": 0,
+                "text_contains": [
+                    "<SubFmlyCd>ESCT</SubFmlyCd>",
+                    "<Cd>ITBD</Cd>",
+                    "<TtlChrgsAndTaxAmt Ccy=\"EUR\">0.50</TtlChrgsAndTaxAmt>"
+                ]
+            }
+        }
+    ]
+}

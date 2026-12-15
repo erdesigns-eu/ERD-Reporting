@@ -1,0 +1,109 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "dymo-multipurpose",
+    "name": "Multipurpose (11354)",
+    "description": "A DYMO 11354 roll, 57 x 32 mm: a title, a two-line detail block and a reference in a monospace face, with a QR of the reference and a shelf location beside it."
+  },
+  "target": {
+    "kind": "label",
+    "language": "dymo",
+    "media": {
+      "sku": "11354"
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 156.24,
+      "height": 81.36,
+      "elements": [
+        {
+          "id": "title",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 5.6693,
+            "y": 5.6693,
+            "width": 82.2047,
+            "height": 17.0079
+          },
+          "expression": "item.title",
+          "bold": true
+        },
+        {
+          "id": "detail-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "item.detail_1",
+          "size": 6,
+          "frame": {
+            "x": 5.6693,
+            "y": 25.5118,
+            "width": 82.2047,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "detail-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "item.detail_2",
+          "size": 6,
+          "frame": {
+            "x": 5.6693,
+            "y": 38.2677,
+            "width": 82.2047,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "ref",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 7,
+          "frame": {
+            "x": 5.6693,
+            "y": 56.6929,
+            "width": 82.2047,
+            "height": 17.0079
+          },
+          "expression": "item.reference"
+        },
+        {
+          "id": "qr",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "text": "",
+          "expression": "item.reference",
+          "frame": {
+            "x": 93.8268,
+            "y": 5.6693,
+            "width": 56.6929,
+            "height": 56.6929
+          }
+        },
+        {
+          "id": "shelf",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 6,
+          "frame": {
+            "x": 93.8268,
+            "y": 63.7795,
+            "width": 56.6929,
+            "height": 11.3386
+          },
+          "expression": "item.shelf"
+        }
+      ]
+    }
+  ]
+}

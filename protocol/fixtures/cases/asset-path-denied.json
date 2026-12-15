@@ -1,0 +1,26 @@
+{
+    "protocolVersion": 2,
+    "case": "asset-path-denied",
+    "name": "A filesystem path is never an asset, whatever the file is",
+    "source": "tests/renderer/cases/asset-path-denied.json",
+    "runs": [
+        {
+            "id": "asset-path-denied/0",
+            "name": "an absolute path is refused even with resources published",
+            "format": "png",
+            "engineOnly": {
+                "reason": "the run needs a host asset root, and a client names none",
+                "expect": {
+                    "exit": 5,
+                    "code": "EASSET_RESOLVE",
+                    "category": "asset_unavailable"
+                }
+            },
+            "engineExpect": {
+                "exit": 5,
+                "code": "EASSET_RESOLVE",
+                "category": "asset_unavailable"
+            }
+        }
+    ]
+}

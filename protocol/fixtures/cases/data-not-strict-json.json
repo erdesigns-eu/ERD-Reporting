@@ -1,0 +1,24 @@
+{
+    "protocolVersion": 2,
+    "case": "data-not-strict-json",
+    "name": "Data that is not strict JSON is refused at the request boundary",
+    "source": "tests/renderer/cases/data-not-strict-json.json",
+    "runs": [
+        {
+            "id": "data-not-strict-json/0",
+            "name": "trailing comma in data",
+            "format": "pdf",
+            "engineOnly": {
+                "reason": "the data is a JSON text, not an object; a client refuses it before sending",
+                "expect": {
+                    "exit": 4,
+                    "code": "EREQUEST_DATA_JSON"
+                }
+            },
+            "engineExpect": {
+                "exit": 4,
+                "code": "EREQUEST_DATA_JSON"
+            }
+        }
+    ]
+}

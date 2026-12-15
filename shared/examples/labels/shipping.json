@@ -1,0 +1,360 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "shipping",
+    "name": "Shipping label",
+    "description": "A 4 x 6 inch ZPL label at 8 dots/mm: sender and addressee in text the printer draws from a downloaded face, a Code 128 tracking barcode the firmware generates itself, and a rule between them."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "darkness": 18,
+    "media": {
+      "width": 101.6,
+      "height": 152.4,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 288.0,
+      "height": 432.0,
+      "elements": [
+        {
+          "id": "sender",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "ERDesigns BV",
+          "size": 11,
+          "frame": {
+            "x": 8.5039,
+            "y": 8.5039,
+            "width": 177.1654,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "sender-address",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "Postbus 1042, 8901 BA Leeuwarden",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 21.2598,
+            "width": 177.1654,
+            "height": 8.5039
+          }
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 8.5039,
+            "y": 34.0157,
+            "width": 271.063,
+            "height": 0.7087
+          },
+          "direction": "horizontal",
+          "thickness": 0.7087
+        },
+        {
+          "id": "to-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SHIP TO",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 42.5197,
+            "width": 70.8661,
+            "height": 8.5039
+          }
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "consignee.name",
+          "size": 16,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 53.8583,
+            "width": 271.063,
+            "height": 17.0079
+          }
+        },
+        {
+          "id": "street",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "consignee.street",
+          "size": 12,
+          "frame": {
+            "x": 8.5039,
+            "y": 73.7008,
+            "width": 271.063,
+            "height": 12.7559
+          }
+        },
+        {
+          "id": "city",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "concat(consignee.postcode, ' ', consignee.city)",
+          "size": 12,
+          "frame": {
+            "x": 8.5039,
+            "y": 87.874,
+            "width": 271.063,
+            "height": 12.7559
+          }
+        },
+        {
+          "id": "country",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "consignee.country",
+          "size": 12,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 102.0472,
+            "width": 271.063,
+            "height": 12.7559
+          }
+        },
+        {
+          "id": "service",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "STANDARD",
+          "size": 10,
+          "frame": {
+            "x": 8.5039,
+            "y": 134.6457,
+            "width": 141.7323,
+            "height": 10.2756
+          }
+        },
+        {
+          "id": "service-rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.7087,
+          "frame": {
+            "x": 8.5039,
+            "y": 150.0,
+            "width": 271.063,
+            "height": 0.7087
+          }
+        },
+        {
+          "id": "weight-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "WEIGHT",
+          "size": 7,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 158.0,
+            "width": 90.354,
+            "height": 8.5
+          }
+        },
+        {
+          "id": "weight",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "shipment.weight",
+          "size": 13,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 168.0,
+            "width": 90.354,
+            "height": 14.0
+          }
+        },
+        {
+          "id": "pieces-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "PIECES",
+          "size": 7,
+          "bold": true,
+          "frame": {
+            "x": 98.8579,
+            "y": 158.0,
+            "width": 90.354,
+            "height": 8.5
+          }
+        },
+        {
+          "id": "pieces",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "shipment.pieces",
+          "size": 13,
+          "bold": true,
+          "frame": {
+            "x": 98.8579,
+            "y": 168.0,
+            "width": 90.354,
+            "height": 14.0
+          }
+        },
+        {
+          "id": "date-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SHIP DATE",
+          "size": 7,
+          "bold": true,
+          "frame": {
+            "x": 189.21189999999999,
+            "y": 158.0,
+            "width": 90.354,
+            "height": 8.5
+          }
+        },
+        {
+          "id": "date",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "shipment.shipDate",
+          "size": 13,
+          "bold": true,
+          "frame": {
+            "x": 189.21189999999999,
+            "y": 168.0,
+            "width": 90.354,
+            "height": 14.0
+          }
+        },
+        {
+          "id": "route-rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.7087,
+          "frame": {
+            "x": 8.5039,
+            "y": 190.0,
+            "width": 271.063,
+            "height": 0.7087
+          }
+        },
+        {
+          "id": "route-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "ROUTE",
+          "size": 7,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 198.0,
+            "width": 90.354,
+            "height": 8.5
+          }
+        },
+        {
+          "id": "route",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "shipment.route",
+          "size": 32,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 208.0,
+            "width": 271.063,
+            "height": 34.0
+          }
+        },
+        {
+          "id": "ref-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "REFERENCE",
+          "size": 7,
+          "bold": true,
+          "frame": {
+            "x": 8.5039,
+            "y": 250.0,
+            "width": 90.354,
+            "height": 8.5
+          }
+        },
+        {
+          "id": "ref",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "expression": "shipment.reference",
+          "size": 12,
+          "frame": {
+            "x": 8.5039,
+            "y": 260.0,
+            "width": 271.063,
+            "height": 13.0
+          }
+        },
+        {
+          "id": "barcode-rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.7087,
+          "frame": {
+            "x": 8.5039,
+            "y": 306.0,
+            "width": 271.063,
+            "height": 0.7087
+          }
+        },
+        {
+          "id": "tracking",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "shipment.tracking",
+          "frame": {
+            "x": 8.5039,
+            "y": 318.8976,
+            "width": 271.063,
+            "height": 85.0394
+          }
+        },
+        {
+          "id": "tracking-text",
+          "kind": "text",
+          "text": "",
+          "expression": "shipment.tracking",
+          "font": "Cousine",
+          "size": 11,
+          "frame": {
+            "x": 8.5039,
+            "y": 408.189,
+            "width": 271.063,
+            "height": 11.3386
+          }
+        }
+      ]
+    }
+  ]
+}

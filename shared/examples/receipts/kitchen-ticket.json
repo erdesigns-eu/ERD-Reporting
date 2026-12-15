@@ -1,0 +1,147 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "kitchen-ticket",
+    "name": "Kitchen ticket (80 mm)",
+    "description": "An 80 mm kitchen ticket: the table in large type, one line per dish with its quantity, and a QR of the order number the printer draws as dots, ending in a full cut."
+  },
+  "target": {
+    "kind": "receipt",
+    "receiptLanguage": "escpos",
+    "paperWidth": "80mm",
+    "density": 8,
+    "cut": "full",
+    "feedBeforeCut": 0
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "pages": [
+    {
+      "id": "receipt",
+      "width": 204.0944881889764,
+      "height": 300,
+      "elements": [],
+      "bands": [
+        {
+          "id": "order",
+          "kind": "reportHeader",
+          "height": 78,
+          "elements": [
+            {
+              "id": "table",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 20,
+              "frame": {
+                "x": 0,
+                "y": 4,
+                "width": 204.0944881889764,
+                "height": 28
+              },
+              "expression": "concat('TABLE ', order.table)",
+              "bold": true,
+              "align": "center"
+            },
+            {
+              "id": "order-number",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 10,
+              "frame": {
+                "x": 0,
+                "y": 36,
+                "width": 204.0944881889764,
+                "height": 14
+              },
+              "expression": "concat('Order ', order.number)",
+              "align": "center"
+            },
+            {
+              "id": "order-meta",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 10,
+              "frame": {
+                "x": 0,
+                "y": 52,
+                "width": 204.0944881889764,
+                "height": 14
+              },
+              "expression": "concat(order.placedAt, '  ', order.server)",
+              "align": "center"
+            },
+            {
+              "id": "order-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 72,
+                "width": 204.0944881889764,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "dish",
+          "kind": "detail",
+          "height": 22,
+          "dataSource": "items",
+          "elements": [
+            {
+              "id": "dish-line",
+              "kind": "text",
+              "text": "",
+              "font": "Arimo",
+              "size": 12,
+              "frame": {
+                "x": 0,
+                "y": 2,
+                "width": 204.0944881889764,
+                "height": 18
+              },
+              "expression": "concat(format.number(row.quantity), ' x ', row.name)",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": "qr",
+          "kind": "reportFooter",
+          "height": 84,
+          "elements": [
+            {
+              "id": "qr-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 4,
+                "width": 204.0944881889764,
+                "height": 1
+              }
+            },
+            {
+              "id": "order-qr",
+              "kind": "barcode",
+              "barcodeKind": "qr",
+              "text": "",
+              "expression": "order.number",
+              "frame": {
+                "x": 74.0472440944882,
+                "y": 12,
+                "width": 56,
+                "height": 56
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

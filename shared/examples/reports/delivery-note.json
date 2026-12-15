@@ -1,0 +1,736 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "delivery-note",
+    "name": "Delivery note",
+    "description": "An A4 delivery note with a Code 128 tracking barcode: recipient and shipment details in the page header, ordered against shipped quantities per line, and package summary with signature lines in the report footer."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "nl-NL",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-title",
+      "size": 17,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-subtitle",
+      "size": 12,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-column-header",
+      "size": 9,
+      "bold": true,
+      "color": "#1f3a5f"
+    },
+    {
+      "id": "house-cell",
+      "size": 10
+    },
+    {
+      "id": "house-total",
+      "size": 9
+    },
+    {
+      "id": "house-text",
+      "size": 8
+    },
+    {
+      "id": "house-footer",
+      "size": 9,
+      "color": "#5f6b7a"
+    },
+    {
+      "id": "text-9",
+      "size": 9
+    },
+    {
+      "id": "text-9-bold",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "text-10-bold",
+      "size": 10,
+      "bold": true
+    },
+    {
+      "id": "cell-9",
+      "size": 9
+    },
+    {
+      "id": "row-even",
+      "background": "#f3f6fa"
+    }
+  ],
+  "formattingRuleSheet": [
+    {
+      "id": "backorder",
+      "condition": "row.ordered - row.shipped > 0",
+      "formatting": {
+        "color": "#b54708"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 228,
+          "elements": [
+            {
+              "id": "head-logo",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 40,
+                "height": 40
+              }
+            },
+            {
+              "id": "head-company",
+              "kind": "text",
+              "text": "",
+              "expression": "company.name",
+              "frame": {
+                "x": 98,
+                "y": 28,
+                "width": 240,
+                "height": 18
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "head-company-address",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.addressLine1, ', ', company.postcode, ' ', company.city)",
+              "frame": {
+                "x": 98,
+                "y": 48,
+                "width": 260,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-company-contact",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.email, '  ·  ', company.phone)",
+              "frame": {
+                "x": 98,
+                "y": 60,
+                "width": 260,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-title",
+              "kind": "text",
+              "text": "DELIVERY NOTE",
+              "frame": {
+                "x": 360,
+                "y": 28,
+                "width": 187,
+                "height": 30
+              },
+              "styleName": "house-title"
+            },
+            {
+              "id": "head-r0-label",
+              "kind": "text",
+              "text": "Delivery note",
+              "frame": {
+                "x": 360,
+                "y": 62,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r0",
+              "kind": "text",
+              "text": "",
+              "expression": "delivery.number",
+              "frame": {
+                "x": 444,
+                "y": 62,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-r1-label",
+              "kind": "text",
+              "text": "Order",
+              "frame": {
+                "x": 360,
+                "y": 76,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r1",
+              "kind": "text",
+              "text": "",
+              "expression": "delivery.orderNumber",
+              "frame": {
+                "x": 444,
+                "y": 76,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-r2-label",
+              "kind": "text",
+              "text": "Shipped on",
+              "frame": {
+                "x": 360,
+                "y": 90,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r2",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(delivery.shippedOn)",
+              "frame": {
+                "x": 444,
+                "y": 90,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-r3-label",
+              "kind": "text",
+              "text": "Carrier",
+              "frame": {
+                "x": 360,
+                "y": 104,
+                "width": 80,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-r3",
+              "kind": "text",
+              "text": "",
+              "expression": "delivery.carrier",
+              "frame": {
+                "x": 444,
+                "y": 104,
+                "width": 103,
+                "height": 12
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-l0",
+              "kind": "text",
+              "text": "Deliver to",
+              "frame": {
+                "x": 48,
+                "y": 92,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-9-bold"
+            },
+            {
+              "id": "head-l1",
+              "kind": "text",
+              "text": "",
+              "expression": "recipient.name",
+              "frame": {
+                "x": 48,
+                "y": 106,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-10-bold"
+            },
+            {
+              "id": "head-l2",
+              "kind": "text",
+              "text": "",
+              "expression": "recipient.addressLine1",
+              "frame": {
+                "x": 48,
+                "y": 120,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-l3",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(recipient.postcode, ' ', recipient.city)",
+              "frame": {
+                "x": 48,
+                "y": 134,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "head-l4",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Contact: ', recipient.contact)",
+              "frame": {
+                "x": 48,
+                "y": 148,
+                "width": 300,
+                "height": 14
+              },
+              "styleName": "text-9"
+            },
+            {
+              "id": "tracking-barcode",
+              "kind": "barcode",
+              "barcodeKind": "code128",
+              "showText": false,
+              "text": "",
+              "expression": "delivery.trackingNumber",
+              "frame": {
+                "x": 360,
+                "y": 124,
+                "width": 187,
+                "height": 44
+              }
+            },
+            {
+              "id": "tracking-text",
+              "kind": "text",
+              "text": "",
+              "expression": "delivery.trackingNumber",
+              "frame": {
+                "x": 360,
+                "y": 170,
+                "width": 187,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "head-rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 196,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "head-col-pos",
+              "kind": "text",
+              "text": "#",
+              "frame": {
+                "x": 48,
+                "y": 204,
+                "width": 30,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-sku",
+              "kind": "text",
+              "text": "Article",
+              "frame": {
+                "x": 84,
+                "y": 204,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-desc",
+              "kind": "text",
+              "text": "Description",
+              "frame": {
+                "x": 180,
+                "y": 204,
+                "width": 190,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-ordered",
+              "kind": "text",
+              "text": "Ordered",
+              "frame": {
+                "x": 378,
+                "y": 204,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-shipped",
+              "kind": "text",
+              "text": "Shipped",
+              "frame": {
+                "x": 444,
+                "y": 204,
+                "width": 45,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-col-back",
+              "kind": "text",
+              "text": "Backorder",
+              "frame": {
+                "x": 495.0,
+                "y": 204,
+                "width": 52.0,
+                "height": 14
+              },
+              "styleName": "house-column-header"
+            },
+            {
+              "id": "head-rule-bottom",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 222,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "line",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "lines",
+          "evenStyleName": "row-even",
+          "elements": [
+            {
+              "id": "line-pos",
+              "kind": "text",
+              "text": "",
+              "expression": "row.position",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 30,
+                "height": 14
+              },
+              "styleName": "cell-9"
+            },
+            {
+              "id": "line-sku",
+              "kind": "text",
+              "text": "",
+              "expression": "row.sku",
+              "frame": {
+                "x": 84,
+                "y": 2,
+                "width": 90,
+                "height": 14
+              },
+              "styleName": "cell-9"
+            },
+            {
+              "id": "line-description",
+              "kind": "text",
+              "text": "",
+              "expression": "row.description",
+              "frame": {
+                "x": 180,
+                "y": 2,
+                "width": 190,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-ordered",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(row.ordered)",
+              "frame": {
+                "x": 378,
+                "y": 2,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-cell"
+            },
+            {
+              "id": "line-shipped",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(row.shipped)",
+              "frame": {
+                "x": 444,
+                "y": 2,
+                "width": 60,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "backorder"
+                }
+              ]
+            },
+            {
+              "id": "line-backorder",
+              "kind": "text",
+              "text": "",
+              "expression": "if(row.ordered - row.shipped > 0, format.number(row.ordered - row.shipped), '–')",
+              "frame": {
+                "x": 508,
+                "y": 2,
+                "width": 39,
+                "height": 14
+              },
+              "styleName": "house-cell",
+              "formattingRules": [
+                {
+                  "rule": "backorder"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "summary",
+          "kind": "reportFooter",
+          "height": 130,
+          "elements": [
+            {
+              "id": "summary-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "packages-label",
+              "kind": "text",
+              "text": "Packages",
+              "frame": {
+                "x": 48,
+                "y": 18,
+                "width": 100,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "packages-value",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.number(delivery.packages), ' × ', delivery.packaging)",
+              "frame": {
+                "x": 150,
+                "y": 18,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "weight-label",
+              "kind": "text",
+              "text": "Gross weight",
+              "frame": {
+                "x": 48,
+                "y": 34,
+                "width": 100,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "weight-value",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.number(delivery.grossWeightKg, 1), ' kg')",
+              "frame": {
+                "x": 150,
+                "y": 34,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "lines-label",
+              "kind": "text",
+              "text": "Lines shipped",
+              "frame": {
+                "x": 48,
+                "y": 50,
+                "width": 100,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "lines-value",
+              "kind": "text",
+              "text": "",
+              "expression": "format.number(count(lines.sku))",
+              "frame": {
+                "x": 150,
+                "y": 50,
+                "width": 200,
+                "height": 14
+              },
+              "styleName": "house-total"
+            },
+            {
+              "id": "sig-sender-label",
+              "kind": "text",
+              "text": "Packed by",
+              "frame": {
+                "x": 48,
+                "y": 96,
+                "width": 200,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "sig-sender",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 112,
+                "width": 200,
+                "height": 1
+              }
+            },
+            {
+              "id": "sig-recipient-label",
+              "kind": "text",
+              "text": "Received in good order (name, date, signature)",
+              "frame": {
+                "x": 300,
+                "y": 96,
+                "width": 247,
+                "height": 12
+              },
+              "styleName": "house-text"
+            },
+            {
+              "id": "sig-recipient",
+              "kind": "line",
+              "frame": {
+                "x": 300,
+                "y": 112,
+                "width": 247,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "text",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "canGrow": false,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 160,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            },
+            {
+              "id": "footer-note",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(company.name, '  ·  ', company.phone)",
+              "frame": {
+                "x": 220,
+                "y": 12,
+                "width": 327,
+                "height": 14
+              },
+              "styleName": "house-footer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+    "protocolVersion": 2,
+    "case": "notes",
+    "name": "Notes: a design-time annotation is accepted and never drawn",
+    "source": "tests/renderer/cases/notes.json",
+    "runs": [
+        {
+            "id": "notes/0",
+            "name": "pdf: the note is accepted and adds nothing to the page",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "notes",
+                        "name": "Notes"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 300,
+                            "height": 200,
+                            "elements": [
+                                {
+                                    "id": "title",
+                                    "kind": "text",
+                                    "text": "Printed",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 10,
+                                        "width": 200,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "remark",
+                                    "kind": "note",
+                                    "text": "Check the VAT rate with sales before release.",
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 40,
+                                        "width": 200,
+                                        "height": 60
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 487,
+                "sha256": "d47454c966f5445dd6c47316432a2eee35009cd3e7cb8ee21c5c5d66c0b5a099",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":418,\"data\":2},\"format\":\"pdf\"}"
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "page_width_pt": 300,
+                "page_height_pt": 200
+            }
+        },
+        {
+            "id": "notes/1",
+            "name": "png: the note is accepted and adds nothing to the page",
+            "format": "png",
+            "request": {
+                "format": "png",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "notes",
+                        "name": "Notes"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 300,
+                            "height": 200,
+                            "elements": [
+                                {
+                                    "id": "title",
+                                    "kind": "text",
+                                    "text": "Printed",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 10,
+                                        "width": 200,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "remark",
+                                    "kind": "note",
+                                    "text": "Check the VAT rate with sales before release.",
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 40,
+                                        "width": 200,
+                                        "height": 60
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {},
+                "page": 1
+            },
+            "wire": {
+                "bytes": 496,
+                "sha256": "96dd99983a6cb93b224c2c3356a027016ab8a75897cd77cf01037c9223ce4a44",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":418,\"data\":2},\"format\":\"png\",\"page\":1}"
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "pixel_width": 300,
+                "pixel_height": 200
+            }
+        }
+    ]
+}

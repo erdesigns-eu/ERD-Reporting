@@ -1,0 +1,71 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "demo-invoice",
+    "name": "Demo invoice"
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "nl-BE",
+    "timeZone": "Europe/Brussels"
+  },
+  "pages": [
+    {
+      "id": "page",
+      "width": 595,
+      "height": 842,
+      "elements": [
+        {
+          "id": "title",
+          "kind": "text",
+          "text": "Invoice",
+          "font": "Arimo",
+          "size": 28,
+          "bold": true,
+          "frame": { "x": 48, "y": 48, "width": 499, "height": 40 }
+        },
+        {
+          "id": "customer",
+          "kind": "text",
+          "text": "",
+          "expression": "customer",
+          "font": "Arimo",
+          "size": 13,
+          "color": "#475467",
+          "frame": { "x": 48, "y": 100, "width": 499, "height": 20 }
+        },
+        {
+          "id": "total-label",
+          "kind": "text",
+          "text": "Total",
+          "font": "Arimo",
+          "size": 12,
+          "bold": true,
+          "frame": { "x": 48, "y": 150, "width": 100, "height": 20 }
+        },
+        {
+          "id": "total",
+          "kind": "text",
+          "text": "",
+          "expression": "format.currency(total, 'EUR')",
+          "font": "Arimo",
+          "size": 20,
+          "bold": true,
+          "frame": { "x": 148, "y": 146, "width": 200, "height": 28 }
+        },
+        {
+          "id": "footer",
+          "kind": "text",
+          "text": "Rendered by the ERD Report SDK demo",
+          "font": "Arimo",
+          "size": 9,
+          "color": "#98a2b3",
+          "frame": { "x": 48, "y": 790, "width": 499, "height": 14 }
+        }
+      ]
+    }
+  ]
+}

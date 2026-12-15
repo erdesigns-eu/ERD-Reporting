@@ -1,0 +1,59 @@
+{
+    "protocolVersion": 2,
+    "case": "template-version-refused",
+    "name": "A template version this engine does not speak is refused, pointed at /templateVersion",
+    "source": "tests/renderer/cases/template-version-refused.json",
+    "runs": [
+        {
+            "id": "template-version-refused/0",
+            "name": "templateVersion 2",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 2,
+                    "metadata": {
+                        "id": "version",
+                        "name": "Version"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 200,
+                            "height": 100,
+                            "elements": [
+                                {
+                                    "id": "t",
+                                    "kind": "text",
+                                    "text": "x",
+                                    "frame": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 100,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 336,
+                "sha256": "f3e0bbfa2c872bfa86caffec1a229b8ecc523bb6968e84eb785ef772d0fb44d2",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":267,\"data\":2},\"format\":\"pdf\"}"
+            },
+            "engineExpect": {
+                "exit": 3,
+                "code": "ETEMPLATE_MIGRATION",
+                "pointer": "/templateVersion",
+                "category": "invalid_template"
+            }
+        }
+    ]
+}

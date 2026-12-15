@@ -1,0 +1,180 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "shipping-epl2",
+    "name": "Shipping label (EPL2)",
+    "description": "A 4 x 6 inch EPL2 label at 8 dots/mm: sender and addressee as text the host draws into the label's raster graphic, a Code 128 tracking barcode the printer generates with its own B command, and rules between the blocks."
+  },
+  "target": {
+    "kind": "label",
+    "language": "epl2",
+    "density": 8,
+    "darkness": 55,
+    "media": {
+      "width": 101.6,
+      "height": 152.4,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 288.0,
+      "height": 432.0,
+      "elements": [
+        {
+          "id": "sender",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 8.5039,
+            "y": 8.5039,
+            "width": 271,
+            "height": 11.3386
+          },
+          "expression": "shipment.sender",
+          "bold": true
+        },
+        {
+          "id": "sender-address",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 21.2598,
+            "width": 271,
+            "height": 8.5039
+          },
+          "expression": "shipment.senderAddress"
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 8.5039,
+            "y": 34.0157,
+            "width": 271.063,
+            "height": 0.7087
+          },
+          "direction": "horizontal",
+          "thickness": 0.7087
+        },
+        {
+          "id": "to-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SHIP TO",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 42.5197,
+            "width": 100,
+            "height": 11.3386
+          },
+          "bold": true
+        },
+        {
+          "id": "recipient",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 14,
+          "frame": {
+            "x": 8.5039,
+            "y": 56.6929,
+            "width": 271,
+            "height": 17.0079
+          },
+          "expression": "shipment.recipient",
+          "bold": true
+        },
+        {
+          "id": "street",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 8.5039,
+            "y": 76.5354,
+            "width": 271,
+            "height": 14.1732
+          },
+          "expression": "shipment.street"
+        },
+        {
+          "id": "city",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 8.5039,
+            "y": 92.126,
+            "width": 271,
+            "height": 14.1732
+          },
+          "expression": "shipment.city"
+        },
+        {
+          "id": "service-rule",
+          "kind": "line",
+          "frame": {
+            "x": 8.5039,
+            "y": 150,
+            "width": 271.063,
+            "height": 0.7087
+          },
+          "direction": "horizontal",
+          "thickness": 0.7087
+        },
+        {
+          "id": "service",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 18,
+          "frame": {
+            "x": 8.5039,
+            "y": 158,
+            "width": 271,
+            "height": 22.6772
+          },
+          "expression": "shipment.service",
+          "bold": true
+        },
+        {
+          "id": "barcode-rule",
+          "kind": "line",
+          "frame": {
+            "x": 8.5039,
+            "y": 306,
+            "width": 271.063,
+            "height": 0.7087
+          },
+          "direction": "horizontal",
+          "thickness": 0.7087
+        },
+        {
+          "id": "tracking",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "shipment.tracking",
+          "frame": {
+            "x": 8.5039,
+            "y": 318.8976,
+            "width": 271.063,
+            "height": 85.0394
+          }
+        }
+      ]
+    }
+  ]
+}

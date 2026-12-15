@@ -1,0 +1,139 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "parts-epl2",
+    "name": "Parts bin label (EPL2)",
+    "description": "A 3 x 2 inch EPL2 label at 8 dots/mm: a framed part description above a Code 39 of the part number, which the printer draws natively, with quantity and location beside a rule."
+  },
+  "target": {
+    "kind": "label",
+    "language": "epl2",
+    "density": 8,
+    "darkness": 55,
+    "media": {
+      "width": 76.2,
+      "height": 50.8,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 216.0,
+      "height": 144.0,
+      "elements": [
+        {
+          "id": "frame",
+          "kind": "shape",
+          "shape": "rectangle",
+          "frame": {
+            "x": 5.6693,
+            "y": 5.6693,
+            "width": 204.6614,
+            "height": 132.6614
+          }
+        },
+        {
+          "id": "part-desc",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 11.3386,
+            "y": 10,
+            "width": 193,
+            "height": 14
+          },
+          "expression": "part.description",
+          "bold": true
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 11.3386,
+            "y": 28,
+            "width": 193.3,
+            "height": 0.7087
+          },
+          "direction": "horizontal",
+          "thickness": 0.7087
+        },
+        {
+          "id": "qty-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "QTY",
+          "size": 6,
+          "frame": {
+            "x": 11.3386,
+            "y": 32,
+            "width": 40,
+            "height": 9
+          },
+          "bold": true
+        },
+        {
+          "id": "qty",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 11.3386,
+            "y": 41,
+            "width": 60,
+            "height": 14
+          },
+          "expression": "part.quantity",
+          "bold": true
+        },
+        {
+          "id": "loc-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "BIN",
+          "size": 6,
+          "frame": {
+            "x": 90,
+            "y": 32,
+            "width": 40,
+            "height": 9
+          },
+          "bold": true
+        },
+        {
+          "id": "loc",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 90,
+            "y": 41,
+            "width": 114,
+            "height": 14
+          },
+          "expression": "part.location",
+          "bold": true
+        },
+        {
+          "id": "part-code",
+          "kind": "barcode",
+          "barcodeKind": "code39",
+          "showText": false,
+          "text": "",
+          "expression": "part.number",
+          "frame": {
+            "x": 11.3386,
+            "y": 62,
+            "width": 193.3,
+            "height": 60
+          }
+        }
+      ]
+    }
+  ]
+}

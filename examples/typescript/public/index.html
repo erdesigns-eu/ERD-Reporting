@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ERD Reporting — TypeScript demo</title>
+    <link rel="stylesheet" href="/assets/demo.css" />
+  </head>
+  <body class="demo-page demo-landing">
+    <header class="demo-topbar">
+      <a class="demo-brand" href="/">
+        <span class="demo-brand-logo" aria-hidden="true">ERD</span>
+        <span>Reporting<span class="demo-brand-sub">TypeScript demo</span></span>
+      </a>
+      <nav class="demo-tabs" aria-label="Demo targets">
+        <a class="demo-tab" href="/reports">Reports</a>
+        <a class="demo-tab" href="/labels">Labels</a>
+        <a class="demo-tab" href="/receipts">Receipts</a>
+      </nav>
+      <span class="demo-badge">designer v2.9.5 · SDK TypeScript</span>
+    </header>
+
+    <main>
+      <div class="demo-hero">
+        <h1>Design, render and download in one page.</h1>
+        <p>
+          Pick a target. The report designer runs in your browser, so you can edit a template
+          and see the changes immediately. The same page sends your template and data to the
+          report server through the TypeScript SDK, previews the result and lets you download
+          the PDF, DOCX, XLSX, PNG or printer file.
+        </p>
+      </div>
+
+      <div class="demo-cards">
+        <a class="demo-card demo-card-report" href="/reports">
+          <h2 class="demo-card-title">Reports</h2>
+          <p>
+            A4 and Letter paper templates such as an invoice, a quotation and a statement.
+            The same template renders a report with banded pages and flows.
+          </p>
+          <span class="demo-card-meta">Outputs: PNG · PDF · DOCX · XLSX · HTML</span>
+          <span class="demo-card-go">Open the reports demo →</span>
+        </a>
+
+        <a class="demo-card demo-card-label" href="/labels">
+          <h2 class="demo-card-title">Labels</h2>
+          <p>
+            Thermal label templates for ZPL, TSPL, EPL2 and DYMO printers. Pick a label, edit
+            it on the canvas and preview the printed label as an image.
+          </p>
+          <span class="demo-card-meta">Outputs: PNG · PDF · ZPL / TSPL / EPL2 / DYMO</span>
+          <span class="demo-card-go">Open the labels demo →</span>
+        </a>
+
+        <a class="demo-card demo-card-receipt" href="/receipts">
+          <h2 class="demo-card-title">Receipts</h2>
+          <p>
+            80 mm till receipts, 58 mm parking slips and kitchen tickets, laid out for
+            ESC/POS receipt printers. Download the binary ESC/POS job or preview it as PNG or PDF.
+          </p>
+          <span class="demo-card-meta">Outputs: PNG · PDF · ESC/POS</span>
+          <span class="demo-card-go">Open the receipts demo →</span>
+        </a>
+      </div>
+
+    </main>
+  </body>
+</html>

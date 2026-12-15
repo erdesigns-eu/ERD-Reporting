@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "shipping",
+    "category": "Logistics",
+    "name": "Shipping label (ZPL)",
+    "description": "A 4 x 6 inch ZPL label at 8 dots/mm: sender and addressee in text the printer draws from a downloaded face, a Code 128 tracking barcode the firmware generates itself, and a rule between them."
+  },
+  {
+    "slug": "pallet-zpl",
+    "category": "Logistics",
+    "name": "Pallet label, SSCC (ZPL)",
+    "description": "A 4 x 6 inch ZPL pallet label at 8 dots/mm: consignee and destination, carton count and gross weight side by side, and the SSCC as a tall Code 128 the printer generates with its digits repeated underneath."
+  },
+  {
+    "slug": "return-zpl",
+    "category": "Logistics",
+    "name": "Returns label (ZPL)",
+    "description": "A 4 x 3 inch ZPL label at 8 dots/mm: an RMA number in a monospace face beside the issue date, the return address, and a QR of the RMA the printer draws natively."
+  },
+  {
+    "slug": "asset-tag",
+    "category": "Facilities",
+    "name": "Asset tag (ZPL)",
+    "description": "A 50 x 25 mm ZPL tag at 8 dots/mm: a QR the printer generates beside the asset number and its owner, and a fixed line of text that needs no quoting because it is a literal."
+  },
+  {
+    "slug": "shelf-zpl",
+    "category": "Retail",
+    "name": "Shelf edge, printer fonts (ZPL)",
+    "description": "A 57 x 32 mm ZPL label at 8 dots/mm drawn entirely in the printer's OWN fonts - printer:A and printer:B - so the job downloads no font at all. Every size is a whole magnification of the font's cell, which is what the designer snaps them to."
+  },
+  {
+    "slug": "product",
+    "category": "Retail",
+    "name": "Product label (TSPL)",
+    "description": "A 50 x 30 mm TSPL label at 8 dots/mm: the article name and price as text, and an EAN-13 the printer draws from its own command set - TSPL carries EAN-13 where ZPL would send it as dots."
+  },
+  {
+    "slug": "carton-tspl",
+    "category": "Warehouse",
+    "name": "Carton label (TSPL)",
+    "description": "A 4 x 3 inch TSPL label at 8 dots/mm: supplier, part number and quantity above a Code 128 of the part, with the digits repeated in a monospace face beneath it."
+  },
+  {
+    "slug": "batch-tspl",
+    "category": "Manufacturing",
+    "name": "Batch and expiry (TSPL)",
+    "description": "A 57 x 32 mm TSPL label at 8 dots/mm: lot number and expiry side by side in a monospace face, above a Code 128 of the lot. Small stock, so every frame is close to its neighbour."
+  },
+  {
+    "slug": "care-tspl",
+    "category": "Apparel",
+    "name": "Care and composition (TSPL)",
+    "description": "A 50 x 30 mm TSPL label at 8 dots/mm: fibre composition and washing instructions as multi-line text, with a QR to the full care page and the country of origin beside it."
+  },
+  {
+    "slug": "dymo-shipping",
+    "category": "Logistics",
+    "name": "Shipping (DYMO LabelWriter 5XL)",
+    "description": "A DYMO S0904980 roll: 104.4 x 159.4 mm of liner with 101.6 x 152.4 mm printable, which is what the page is. Carrier, recipient and sender blocks above a Code 128 of the tracking number. A DYMO label names its roll by SKU and the page is the roll’s printable area, not its liner — the head cannot reach the difference."
+  },
+  {
+    "slug": "dymo-multipurpose",
+    "category": "Office",
+    "name": "Multipurpose (DYMO 11354)",
+    "description": "A DYMO 11354 roll: 57.1 x 31.7 mm of liner with 55.1 x 28.7 mm printable, landscape on both counts, so nothing turns. A title, a two-line detail block and a reference in a monospace face, with a QR of the reference and a shelf location beside it."
+  },
+  {
+    "slug": "shipping-epl2",
+    "category": "Logistics",
+    "name": "Shipping label (EPL2)",
+    "description": "A 4 x 6 inch EPL2 label at 8 dots/mm: sender and addressee as text the host draws into the label's raster graphic, a Code 128 tracking barcode the printer generates with its own B command, and rules between the blocks."
+  },
+  {
+    "slug": "parts-epl2",
+    "category": "Warehouse",
+    "name": "Parts bin label (EPL2)",
+    "description": "A 3 x 2 inch EPL2 label at 8 dots/mm: a framed part description above a Code 39 of the part number, which the printer draws natively, with quantity and location beside a rule."
+  },
+  {
+    "slug": "badge-epl2",
+    "category": "Facilities",
+    "name": "Visitor pass (EPL2)",
+    "description": "A 100 x 50 mm EPL2 label at 8 dots/mm: visitor name and host as text, a framed date box, and a Code 128 of the pass number the printer generates itself."
+  }
+]

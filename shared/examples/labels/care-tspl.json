@@ -1,0 +1,142 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "care-tspl",
+    "name": "Care and composition",
+    "description": "A 50 x 30 mm TSPL label at 8 dots/mm: fibre composition and washing instructions as multi-line text, with a QR to the full care page and the country of origin beside it."
+  },
+  "target": {
+    "kind": "label",
+    "language": "tspl",
+    "density": 8,
+    "darkness": 8,
+    "media": {
+      "width": 50,
+      "height": 30,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 141.7323,
+      "height": 85.0394,
+      "elements": [
+        {
+          "id": "brand",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8,
+          "frame": {
+            "x": 8.5039,
+            "y": 5.6693,
+            "width": 85.0394,
+            "height": 14.1732
+          },
+          "expression": "care.brand",
+          "bold": true
+        },
+        {
+          "id": "size",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 9,
+          "frame": {
+            "x": 99.2126,
+            "y": 5.6693,
+            "width": 34.0157,
+            "height": 14.1732
+          },
+          "expression": "care.size",
+          "bold": true
+        },
+        {
+          "id": "composition-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "care.composition_1",
+          "size": 6,
+          "frame": {
+            "x": 8.5039,
+            "y": 22.6772,
+            "width": 85.0394,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "composition-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "care.composition_2",
+          "size": 6,
+          "frame": {
+            "x": 8.5039,
+            "y": 34.0157,
+            "width": 85.0394,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "wash-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "care.instructions_1",
+          "size": 6,
+          "frame": {
+            "x": 8.5039,
+            "y": 48.189,
+            "width": 85.0394,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "wash-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "care.instructions_2",
+          "size": 6,
+          "frame": {
+            "x": 8.5039,
+            "y": 59.5276,
+            "width": 85.0394,
+            "height": 11.3386
+          }
+        },
+        {
+          "id": "qr",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "text": "",
+          "expression": "care.url",
+          "frame": {
+            "x": 99.2126,
+            "y": 22.6772,
+            "width": 34.0157,
+            "height": 34.0157
+          }
+        },
+        {
+          "id": "origin",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 6,
+          "frame": {
+            "x": 96.378,
+            "y": 59.5276,
+            "width": 36.8504,
+            "height": 14.1732
+          },
+          "expression": "care.origin"
+        }
+      ]
+    }
+  ]
+}

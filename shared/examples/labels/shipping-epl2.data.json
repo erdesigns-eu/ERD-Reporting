@@ -1,0 +1,11 @@
+{
+  "shipment": {
+    "sender": "ERDesigns BV",
+    "senderAddress": "Postbus 1042, 8901 BA Leeuwarden",
+    "recipient": "Marit de Vries",
+    "street": "Kerkstraat 18",
+    "city": "3511 KB Utrecht",
+    "service": "EXPRESS",
+    "tracking": "3SERD0042917"
+  }
+}

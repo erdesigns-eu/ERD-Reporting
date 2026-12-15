@@ -1,0 +1,568 @@
+{
+    "protocolVersion": 2,
+    "case": "receipt-escpos",
+    "name": "An ESC/POS job opens with ESC @, ends in a cut, and states the head's density and strip",
+    "source": "tests/renderer/cases/receipt-escpos.json",
+    "runs": [
+        {
+            "id": "receipt-escpos/0",
+            "name": "escpos: initialise, raster strip, partial cut",
+            "format": "escpos",
+            "request": {
+                "format": "escpos",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "receipt-escpos",
+                        "name": "Receipt (ESC/POS)"
+                    },
+                    "target": {
+                        "kind": "receipt",
+                        "receiptLanguage": "escpos",
+                        "paperWidth": "80mm",
+                        "density": 8,
+                        "cut": "partial",
+                        "feedBeforeCut": 0
+                    },
+                    "pages": [
+                        {
+                            "id": "receipt",
+                            "width": 204.0944881889764,
+                            "height": 240,
+                            "elements": [],
+                            "bands": [
+                                {
+                                    "id": "shop",
+                                    "kind": "reportHeader",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "shop-name",
+                                            "kind": "text",
+                                            "text": "SHOP NAME",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "items",
+                                    "kind": "detail",
+                                    "height": 24,
+                                    "elements": [
+                                        {
+                                            "id": "item",
+                                            "kind": "text",
+                                            "text": "Item",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 2,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 10
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "totals",
+                                    "kind": "reportFooter",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "total",
+                                            "kind": "text",
+                                            "text": "TOTAL",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 996,
+                "sha256": "9a3fa02c77237c99f81b1a58708ecbaa64dc562cba67822e67e36ef1856f56cb",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":924,\"data\":2},\"format\":\"escpos\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "receipt_target": {
+                    "dots_per_mm": 8,
+                    "printable_dots": 576,
+                    "receipt_language": "escpos"
+                },
+                "job_contains": [
+                    "\u001b@",
+                    "\u001dVB\u0000"
+                ]
+            }
+        },
+        {
+            "id": "receipt-escpos/1",
+            "name": "a receipt job takes no page, resolution or quality",
+            "format": "escpos",
+            "request": {
+                "format": "escpos",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "receipt-escpos",
+                        "name": "Receipt (ESC/POS)"
+                    },
+                    "target": {
+                        "kind": "receipt",
+                        "receiptLanguage": "escpos",
+                        "paperWidth": "80mm",
+                        "density": 8,
+                        "cut": "partial",
+                        "feedBeforeCut": 0
+                    },
+                    "pages": [
+                        {
+                            "id": "receipt",
+                            "width": 204.0944881889764,
+                            "height": 240,
+                            "elements": [],
+                            "bands": [
+                                {
+                                    "id": "shop",
+                                    "kind": "reportHeader",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "shop-name",
+                                            "kind": "text",
+                                            "text": "SHOP NAME",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "items",
+                                    "kind": "detail",
+                                    "height": 24,
+                                    "elements": [
+                                        {
+                                            "id": "item",
+                                            "kind": "text",
+                                            "text": "Item",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 2,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 10
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "totals",
+                                    "kind": "reportFooter",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "total",
+                                            "kind": "text",
+                                            "text": "TOTAL",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {},
+                "options": {
+                    "dpi": 300
+                }
+            },
+            "clientRefusal": {
+                "code": "ECLIENT_CONFIG",
+                "reason": "options belongs to png, jpeg and webp; a escpos render takes none"
+            },
+            "engineExpect": {
+                "exit": 2,
+                "code": "EREQUEST_MANIFEST"
+            }
+        },
+        {
+            "id": "receipt-escpos/2",
+            "name": "a label language is refused for a receipt rather than converted",
+            "format": "zpl",
+            "request": {
+                "format": "zpl",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "receipt-escpos",
+                        "name": "Receipt (ESC/POS)"
+                    },
+                    "target": {
+                        "kind": "receipt",
+                        "receiptLanguage": "escpos",
+                        "paperWidth": "80mm",
+                        "density": 8,
+                        "cut": "partial",
+                        "feedBeforeCut": 0
+                    },
+                    "pages": [
+                        {
+                            "id": "receipt",
+                            "width": 204.0944881889764,
+                            "height": 240,
+                            "elements": [],
+                            "bands": [
+                                {
+                                    "id": "shop",
+                                    "kind": "reportHeader",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "shop-name",
+                                            "kind": "text",
+                                            "text": "SHOP NAME",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "items",
+                                    "kind": "detail",
+                                    "height": 24,
+                                    "elements": [
+                                        {
+                                            "id": "item",
+                                            "kind": "text",
+                                            "text": "Item",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 2,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 10
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "totals",
+                                    "kind": "reportFooter",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "total",
+                                            "kind": "text",
+                                            "text": "TOTAL",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 993,
+                "sha256": "ccc4f93d8e01a549e144becf03ba50cc78718806f2125c4192bd21bed38b8712",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":924,\"data\":2},\"format\":\"zpl\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 3,
+                "code": "ETEMPLATE_TARGET",
+                "category": "invalid_template"
+            }
+        },
+        {
+            "id": "receipt-escpos/3",
+            "name": "a receipt has a PNG proof at the head's density",
+            "format": "png",
+            "request": {
+                "format": "png",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "receipt-escpos",
+                        "name": "Receipt (ESC/POS)"
+                    },
+                    "target": {
+                        "kind": "receipt",
+                        "receiptLanguage": "escpos",
+                        "paperWidth": "80mm",
+                        "density": 8,
+                        "cut": "partial",
+                        "feedBeforeCut": 0
+                    },
+                    "pages": [
+                        {
+                            "id": "receipt",
+                            "width": 204.0944881889764,
+                            "height": 240,
+                            "elements": [],
+                            "bands": [
+                                {
+                                    "id": "shop",
+                                    "kind": "reportHeader",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "shop-name",
+                                            "kind": "text",
+                                            "text": "SHOP NAME",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "items",
+                                    "kind": "detail",
+                                    "height": 24,
+                                    "elements": [
+                                        {
+                                            "id": "item",
+                                            "kind": "text",
+                                            "text": "Item",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 2,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 10
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "totals",
+                                    "kind": "reportFooter",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "total",
+                                            "kind": "text",
+                                            "text": "TOTAL",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 993,
+                "sha256": "ccbf3d4200402a97d3c34a6c51de4684dffaafbd08529033f968b78962b6e3bd",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":924,\"data\":2},\"format\":\"png\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "receipt_target": {
+                    "dots_per_mm": 8,
+                    "printable_dots": 576,
+                    "receipt_language": "escpos"
+                }
+            }
+        },
+        {
+            "id": "receipt-escpos/4",
+            "name": "a receipt has no JPEG proof",
+            "format": "jpeg",
+            "request": {
+                "format": "jpeg",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "receipt-escpos",
+                        "name": "Receipt (ESC/POS)"
+                    },
+                    "target": {
+                        "kind": "receipt",
+                        "receiptLanguage": "escpos",
+                        "paperWidth": "80mm",
+                        "density": 8,
+                        "cut": "partial",
+                        "feedBeforeCut": 0
+                    },
+                    "pages": [
+                        {
+                            "id": "receipt",
+                            "width": 204.0944881889764,
+                            "height": 240,
+                            "elements": [],
+                            "bands": [
+                                {
+                                    "id": "shop",
+                                    "kind": "reportHeader",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "shop-name",
+                                            "kind": "text",
+                                            "text": "SHOP NAME",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "items",
+                                    "kind": "detail",
+                                    "height": 24,
+                                    "elements": [
+                                        {
+                                            "id": "item",
+                                            "kind": "text",
+                                            "text": "Item",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 2,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 10
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "totals",
+                                    "kind": "reportFooter",
+                                    "height": 40,
+                                    "elements": [
+                                        {
+                                            "id": "total",
+                                            "kind": "text",
+                                            "text": "TOTAL",
+                                            "frame": {
+                                                "x": 0,
+                                                "y": 10,
+                                                "width": 204.0944881889764,
+                                                "height": 20
+                                            },
+                                            "font": "Arimo",
+                                            "size": 12,
+                                            "bold": true
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 994,
+                "sha256": "dcebfa446acad5318a2b9d8c9524667cbe76bf8be084142dbf4d88127a344662",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":924,\"data\":2},\"format\":\"jpeg\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 3,
+                "code": "ETEMPLATE_TARGET",
+                "category": "invalid_template"
+            }
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "protocolVersion": 2,
+    "case": "house-styles",
+    "name": "Host style sheet: a house style is overridden by id",
+    "source": "tests/renderer/cases/house-styles.json",
+    "runs": [
+        {
+            "id": "house-styles/0",
+            "name": "pdf: the host sheet replaces the template's house style of the same id",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "house-styles",
+                        "name": "House styles"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "styleSheet": [
+                        {
+                            "id": "house-title",
+                            "color": "#1f2933",
+                            "size": 14,
+                            "bold": true
+                        }
+                    ],
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 300,
+                            "height": 200,
+                            "elements": [
+                                {
+                                    "id": "title",
+                                    "kind": "text",
+                                    "styleName": "house-title",
+                                    "text": "Styled by the host",
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 10,
+                                        "width": 280,
+                                        "height": 24
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {},
+                "styleSheet": [
+                    {
+                        "id": "house-title",
+                        "color": "#b42318",
+                        "size": 18,
+                        "bold": true
+                    }
+                ]
+            },
+            "wire": {
+                "bytes": 547,
+                "sha256": "23c6e95c8fbcfa223fa501210f032eb4f90857b2501708499136626d6fbfede6",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":402,\"data\":2},\"format\":\"pdf\",\"styleSheet\":[{\"id\":\"house-title\",\"color\":\"#b42318\",\"size\":18,\"bold\":true}]}"
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "page_width_pt": 300,
+                "page_height_pt": 200
+            }
+        }
+    ]
+}

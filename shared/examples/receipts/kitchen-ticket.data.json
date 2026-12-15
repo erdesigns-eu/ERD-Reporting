@@ -1,0 +1,26 @@
+{
+  "order": {
+    "number": "K-0417",
+    "table": "12",
+    "server": "Sanne",
+    "placedAt": "2026-10-24 19:05"
+  },
+  "items": [
+    {
+      "quantity": 2,
+      "name": "Soup of the day"
+    },
+    {
+      "quantity": 1,
+      "name": "Burger, no onion"
+    },
+    {
+      "quantity": 3,
+      "name": "Frites, mayo"
+    },
+    {
+      "quantity": 1,
+      "name": "Caesar salad"
+    }
+  ]
+}

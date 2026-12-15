@@ -1,0 +1,196 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "pallet-zpl",
+    "name": "Pallet label (SSCC)",
+    "description": "A 4 x 6 inch ZPL pallet label at 8 dots/mm: consignee and destination, carton count and gross weight side by side, and the SSCC as a tall Code 128 the printer generates with its digits repeated underneath."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "darkness": 20,
+    "media": {
+      "width": 101.6,
+      "height": 152.4,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 288.0,
+      "height": 432.0,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "PALLET / SSCC",
+          "size": 13,
+          "frame": {
+            "x": 14.1732,
+            "y": 14.1732,
+            "width": 257.9528,
+            "height": 25.5118
+          },
+          "bold": true
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.4,
+          "frame": {
+            "x": 14.1732,
+            "y": 42.5197,
+            "width": 257.9528,
+            "height": 2.8346
+          }
+        },
+        {
+          "id": "ship-to-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SHIP TO",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 53.8583,
+            "width": 257.9528,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "ship-to",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 11,
+          "frame": {
+            "x": 14.1732,
+            "y": 73.7008,
+            "width": 257.9528,
+            "height": 22.6772
+          },
+          "expression": "pallet.consignee",
+          "bold": true
+        },
+        {
+          "id": "dest",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 9,
+          "frame": {
+            "x": 14.1732,
+            "y": 99.2126,
+            "width": 257.9528,
+            "height": 19.8425
+          },
+          "expression": "pallet.destination"
+        },
+        {
+          "id": "count-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "CARTONS",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 136.063,
+            "width": 127.5591,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "count",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 12,
+          "frame": {
+            "x": 14.1732,
+            "y": 155.9055,
+            "width": 127.5591,
+            "height": 25.5118
+          },
+          "expression": "pallet.cartons"
+        },
+        {
+          "id": "weight-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "GROSS WEIGHT",
+          "size": 7,
+          "frame": {
+            "x": 147.4016,
+            "y": 136.063,
+            "width": 124.7244,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "weight",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 12,
+          "frame": {
+            "x": 147.4016,
+            "y": 155.9055,
+            "width": 124.7244,
+            "height": 25.5118
+          },
+          "expression": "pallet.weight"
+        },
+        {
+          "id": "sscc-label",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "SSCC (00)",
+          "size": 7,
+          "frame": {
+            "x": 14.1732,
+            "y": 209.7638,
+            "width": 257.9528,
+            "height": 17.0079
+          },
+          "bold": true
+        },
+        {
+          "id": "sscc",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "pallet.sscc",
+          "frame": {
+            "x": 14.1732,
+            "y": 229.6063,
+            "width": 257.9528,
+            "height": 119.0551
+          }
+        },
+        {
+          "id": "sscc-text",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 14.1732,
+            "y": 357.1654,
+            "width": 257.9528,
+            "height": 25.5118
+          },
+          "expression": "pallet.sscc"
+        }
+      ]
+    }
+  ]
+}

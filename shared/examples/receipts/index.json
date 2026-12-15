@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "till-receipt",
+    "category": "Retail",
+    "name": "Till receipt (80 mm)",
+    "description": "An 80 mm ESC/POS till receipt: shop name and address, one line per item bound to the data, VAT and total, and a QR of the receipt number the printer draws as dots, ending in a partial cut."
+  },
+  {
+    "slug": "parking-receipt",
+    "category": "Tickets",
+    "name": "Parking receipt (58 mm)",
+    "description": "A 58 mm ESC/POS parking receipt: the garage, the plate and the times as label and value pairs, the fee, and a Code 128 of the ticket number, ending in a full cut."
+  },
+  {
+    "slug": "kitchen-ticket",
+    "category": "Kitchen",
+    "name": "Kitchen ticket (80 mm)",
+    "description": "An 80 mm ESC/POS kitchen ticket: the table in large type, one line per dish with its quantity, and a QR of the order number the printer draws as dots, ending in a full cut."
+  }
+]

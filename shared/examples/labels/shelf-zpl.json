@@ -1,0 +1,99 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "shelf-zpl",
+    "name": "Shelf edge (resident fonts)",
+    "description": "A 57 x 32 mm ZPL label at 8 dots/mm drawn entirely in the printer's OWN fonts - printer:A and printer:B - so the job downloads no font at all. Every size is a whole magnification of the font's cell, which is what the designer snaps them to."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "darkness": 20,
+    "media": {
+      "width": 57,
+      "height": 32,
+      "gap": 3
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 161.5748,
+      "height": 90.7087,
+      "elements": [
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "printer:B",
+          "text": "",
+          "size": 7.795,
+          "frame": {
+            "x": 8.5039,
+            "y": 8.5039,
+            "width": 144.5669,
+            "height": 14.1732
+          },
+          "expression": "shelf.name"
+        },
+        {
+          "id": "sku",
+          "kind": "text",
+          "font": "printer:A",
+          "text": "",
+          "size": 6.378,
+          "frame": {
+            "x": 8.5039,
+            "y": 25.5118,
+            "width": 144.5669,
+            "height": 11.3386
+          },
+          "expression": "shelf.sku"
+        },
+        {
+          "id": "price",
+          "kind": "text",
+          "font": "printer:B",
+          "text": "",
+          "size": 11.693,
+          "frame": {
+            "x": 8.5039,
+            "y": 42.5197,
+            "width": 96.378,
+            "height": 19.8425
+          },
+          "expression": "shelf.price"
+        },
+        {
+          "id": "unit",
+          "kind": "text",
+          "font": "printer:A",
+          "text": "",
+          "size": 6.378,
+          "frame": {
+            "x": 107.7165,
+            "y": 48.189,
+            "width": 45.3543,
+            "height": 11.3386
+          },
+          "expression": "shelf.unit"
+        },
+        {
+          "id": "ean",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "showText": false,
+          "text": "",
+          "expression": "shelf.sku",
+          "frame": {
+            "x": 8.5039,
+            "y": 65.1969,
+            "width": 144.5669,
+            "height": 19.8425
+          }
+        }
+      ]
+    }
+  ]
+}

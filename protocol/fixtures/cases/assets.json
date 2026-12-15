@@ -1,0 +1,152 @@
+{
+    "protocolVersion": 2,
+    "case": "assets",
+    "name": "Assets and fonts: data URIs always, host resources only when the manifest publishes them",
+    "source": "tests/renderer/cases/assets.json",
+    "runs": [
+        {
+            "id": "assets/0",
+            "name": "png with the resources directory published",
+            "format": "png",
+            "engineOnly": {
+                "reason": "the run needs a host asset root, and a client names none",
+                "expect": {
+                    "exit": 0,
+                    "page_count": 1,
+                    "pixel_width": 300,
+                    "pixel_height": 200
+                }
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "pixel_width": 300,
+                "pixel_height": 200
+            }
+        },
+        {
+            "id": "assets/1",
+            "name": "pdf with the resources directory published",
+            "format": "pdf",
+            "engineOnly": {
+                "reason": "the run needs a host asset root, and a client names none",
+                "expect": {
+                    "exit": 0,
+                    "page_count": 1,
+                    "page_width_pt": 300,
+                    "page_height_pt": 200
+                }
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "page_width_pt": 300,
+                "page_height_pt": 200
+            }
+        },
+        {
+            "id": "assets/2",
+            "name": "a host resource is unreachable when nothing is published",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "assets",
+                        "name": "Assets"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "assets": [
+                        {
+                            "id": "inline",
+                            "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR42mO4o6EBRwzEcQDzAxLBy9ItygAAAABJRU5ErkJggg==",
+                            "mediaType": "image/png"
+                        },
+                        {
+                            "id": "hosted",
+                            "source": "logo.png",
+                            "mediaType": "image/png"
+                        }
+                    ],
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 300,
+                            "height": 200,
+                            "elements": [
+                                {
+                                    "id": "inlineImage",
+                                    "kind": "image",
+                                    "assetId": "inline",
+                                    "fit": "contain",
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 10,
+                                        "width": 80,
+                                        "height": 80
+                                    }
+                                },
+                                {
+                                    "id": "hostedImage",
+                                    "kind": "image",
+                                    "assetId": "hosted",
+                                    "fit": "cover",
+                                    "visibleWhen": "useHosted",
+                                    "frame": {
+                                        "x": 100,
+                                        "y": 10,
+                                        "width": 80,
+                                        "height": 80
+                                    }
+                                },
+                                {
+                                    "id": "hostedFont",
+                                    "kind": "text",
+                                    "text": "Host font",
+                                    "font": "DejaVuSans.ttf",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 110,
+                                        "width": 200,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "familyFont",
+                                    "kind": "text",
+                                    "text": "Family font",
+                                    "font": "sans-serif",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 10,
+                                        "y": 140,
+                                        "width": 200,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {
+                    "useHosted": true
+                }
+            },
+            "wire": {
+                "bytes": 1045,
+                "sha256": "3efb0bd35fa2a1bed3e829f8c31e26599c7e0f872423ef1db8445ff8543af4f7",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":959,\"data\":18},\"format\":\"pdf\"}"
+            },
+            "engineExpect": {
+                "exit": 5,
+                "code": "EASSET_RESOLVE",
+                "category": "asset_unavailable"
+            }
+        }
+    ]
+}

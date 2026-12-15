@@ -1,0 +1,732 @@
+{
+    "protocolVersion": 2,
+    "case": "fonts",
+    "name": "The shipped font set: families resolve by name and style from the fonts directory, never from the host",
+    "source": "tests/renderer/cases/fonts.json",
+    "runs": [
+        {
+            "id": "fonts/0",
+            "name": "pdf embeds the shipped faces the template names, chosen by weight and slant",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "fonts",
+                        "name": "Fonts"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 400,
+                            "height": 300,
+                            "elements": [
+                                {
+                                    "id": "arimo",
+                                    "kind": "text",
+                                    "text": "Arimo regular",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 20,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBold",
+                                    "kind": "text",
+                                    "text": "Arimo bold",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 50,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoItalic",
+                                    "kind": "text",
+                                    "text": "Arimo italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 80,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBoldItalic",
+                                    "kind": "text",
+                                    "text": "Arimo bold italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 110,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "tinos",
+                                    "kind": "text",
+                                    "text": "Tinos regular",
+                                    "font": "Tinos",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 140,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "cousine",
+                                    "kind": "text",
+                                    "text": "Cousine bold",
+                                    "font": "Cousine",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 170,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "sourceSans",
+                                    "kind": "text",
+                                    "text": "Source Sans 3 italic",
+                                    "font": "Source Sans 3",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 200,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "unknown",
+                                    "kind": "text",
+                                    "text": "An unknown family",
+                                    "font": "No Such Family",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 230,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "generic",
+                                    "kind": "text",
+                                    "text": "A generic family",
+                                    "font": "serif",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 260,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 1523,
+                "sha256": "02a36a31806500583e83e95926fa5713cc1227353c481ab15c1779ad46af9e7d",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":1453,\"data\":2},\"format\":\"pdf\"}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "page_width_pt": 400,
+                "page_height_pt": 300,
+                "pdf_fonts_include": [
+                    "Arimo-Regular",
+                    "Arimo-Bold",
+                    "Arimo-Italic",
+                    "Arimo-BoldItalic",
+                    "Tinos-Regular",
+                    "Cousine-Bold",
+                    "SourceSans3-It",
+                    "DejaVuSans",
+                    "DejaVuSerif"
+                ]
+            }
+        },
+        {
+            "id": "fonts/1",
+            "name": "without the fonts directory every family falls through to the bundled faces, not to a host font",
+            "format": "pdf",
+            "request": {
+                "format": "pdf",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "fonts",
+                        "name": "Fonts"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 400,
+                            "height": 300,
+                            "elements": [
+                                {
+                                    "id": "arimo",
+                                    "kind": "text",
+                                    "text": "Arimo regular",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 20,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBold",
+                                    "kind": "text",
+                                    "text": "Arimo bold",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 50,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoItalic",
+                                    "kind": "text",
+                                    "text": "Arimo italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 80,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBoldItalic",
+                                    "kind": "text",
+                                    "text": "Arimo bold italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 110,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "tinos",
+                                    "kind": "text",
+                                    "text": "Tinos regular",
+                                    "font": "Tinos",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 140,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "cousine",
+                                    "kind": "text",
+                                    "text": "Cousine bold",
+                                    "font": "Cousine",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 170,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "sourceSans",
+                                    "kind": "text",
+                                    "text": "Source Sans 3 italic",
+                                    "font": "Source Sans 3",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 200,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "unknown",
+                                    "kind": "text",
+                                    "text": "An unknown family",
+                                    "font": "No Such Family",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 230,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "generic",
+                                    "kind": "text",
+                                    "text": "A generic family",
+                                    "font": "serif",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 260,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {}
+            },
+            "wire": {
+                "bytes": 1523,
+                "sha256": "02a36a31806500583e83e95926fa5713cc1227353c481ab15c1779ad46af9e7d",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":1453,\"data\":2},\"format\":\"pdf\"}"
+            },
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "pdf_fonts_include": [
+                    "DejaVuSans",
+                    "DejaVuSans-Bold",
+                    "DejaVuSans-Oblique",
+                    "DejaVuSans-BoldOblique",
+                    "DejaVuSerif"
+                ],
+                "pdf_fonts_exclude": [
+                    "Arimo-Regular",
+                    "Arimo-Bold",
+                    "Tinos-Regular",
+                    "Cousine-Bold",
+                    "SourceSans3-It"
+                ]
+            }
+        },
+        {
+            "id": "fonts/2",
+            "name": "png with the shipped fonts",
+            "format": "png",
+            "request": {
+                "format": "png",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "fonts",
+                        "name": "Fonts"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 400,
+                            "height": 300,
+                            "elements": [
+                                {
+                                    "id": "arimo",
+                                    "kind": "text",
+                                    "text": "Arimo regular",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 20,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBold",
+                                    "kind": "text",
+                                    "text": "Arimo bold",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 50,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoItalic",
+                                    "kind": "text",
+                                    "text": "Arimo italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 80,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBoldItalic",
+                                    "kind": "text",
+                                    "text": "Arimo bold italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 110,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "tinos",
+                                    "kind": "text",
+                                    "text": "Tinos regular",
+                                    "font": "Tinos",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 140,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "cousine",
+                                    "kind": "text",
+                                    "text": "Cousine bold",
+                                    "font": "Cousine",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 170,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "sourceSans",
+                                    "kind": "text",
+                                    "text": "Source Sans 3 italic",
+                                    "font": "Source Sans 3",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 200,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "unknown",
+                                    "kind": "text",
+                                    "text": "An unknown family",
+                                    "font": "No Such Family",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 230,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "generic",
+                                    "kind": "text",
+                                    "text": "A generic family",
+                                    "font": "serif",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 260,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {},
+                "page": 1,
+                "options": {
+                    "dpi": 144
+                }
+            },
+            "wire": {
+                "bytes": 1554,
+                "sha256": "e03633aafef8f01922e2c8c0bb69048fa7255eefe39ae73ad4212930f14986ff",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":1453,\"data\":2},\"format\":\"png\",\"page\":1,\"options\":{\"dpi\":144}}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "pixel_width": 800,
+                "pixel_height": 600
+            }
+        },
+        {
+            "id": "fonts/3",
+            "name": "a fonts directory holding a file that is not a font refuses the render",
+            "format": "pdf",
+            "engineOnly": {
+                "reason": "the run needs a host fonts root the harness breaks on purpose",
+                "expect": {
+                    "exit": 2,
+                    "code": "EREQUEST_FONTS"
+                }
+            },
+            "engineExpect": {
+                "exit": 2,
+                "code": "EREQUEST_FONTS"
+            }
+        },
+        {
+            "id": "fonts/4",
+            "name": "a fonts directory that does not exist refuses the render",
+            "format": "pdf",
+            "engineOnly": {
+                "reason": "the run names a manifest member no client API sends (manifestExtra)",
+                "expect": {
+                    "exit": 2,
+                    "code": "EREQUEST_FONTS"
+                }
+            },
+            "engineExpect": {
+                "exit": 2,
+                "code": "EREQUEST_FONTS"
+            }
+        },
+        {
+            "id": "fonts/5",
+            "name": "png at 96 dpi covers fractional-size CFF glyph rasterization",
+            "format": "png",
+            "request": {
+                "format": "png",
+                "template": {
+                    "format": "erd-report-template",
+                    "templateVersion": 1,
+                    "metadata": {
+                        "id": "fonts",
+                        "name": "Fonts"
+                    },
+                    "target": {
+                        "kind": "paper"
+                    },
+                    "pages": [
+                        {
+                            "id": "page",
+                            "width": 400,
+                            "height": 300,
+                            "elements": [
+                                {
+                                    "id": "arimo",
+                                    "kind": "text",
+                                    "text": "Arimo regular",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 20,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBold",
+                                    "kind": "text",
+                                    "text": "Arimo bold",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 50,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoItalic",
+                                    "kind": "text",
+                                    "text": "Arimo italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 80,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "arimoBoldItalic",
+                                    "kind": "text",
+                                    "text": "Arimo bold italic",
+                                    "font": "Arimo",
+                                    "size": 14,
+                                    "bold": true,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 110,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "tinos",
+                                    "kind": "text",
+                                    "text": "Tinos regular",
+                                    "font": "Tinos",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 140,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "cousine",
+                                    "kind": "text",
+                                    "text": "Cousine bold",
+                                    "font": "Cousine",
+                                    "size": 14,
+                                    "bold": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 170,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "sourceSans",
+                                    "kind": "text",
+                                    "text": "Source Sans 3 italic",
+                                    "font": "Source Sans 3",
+                                    "size": 14,
+                                    "italic": true,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 200,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "unknown",
+                                    "kind": "text",
+                                    "text": "An unknown family",
+                                    "font": "No Such Family",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 230,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                },
+                                {
+                                    "id": "generic",
+                                    "kind": "text",
+                                    "text": "A generic family",
+                                    "font": "serif",
+                                    "size": 14,
+                                    "frame": {
+                                        "x": 20,
+                                        "y": 260,
+                                        "width": 360,
+                                        "height": 20
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "data": {},
+                "page": 1,
+                "options": {
+                    "dpi": 96
+                }
+            },
+            "wire": {
+                "bytes": 1553,
+                "sha256": "f0396d6dc517d01621c2acca157af6f914a5d2f5de82b6ea9ac61b4f0f50024d",
+                "manifest": "{\"protocol\":2,\"sections\":{\"template\":1453,\"data\":2},\"format\":\"png\",\"page\":1,\"options\":{\"dpi\":96}}"
+            },
+            "hostNeeds": [
+                "fonts"
+            ],
+            "engineExpect": {
+                "exit": 0,
+                "page_count": 1,
+                "pixel_width": 533,
+                "pixel_height": 400
+            }
+        }
+    ]
+}
