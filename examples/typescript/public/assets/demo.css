@@ -70,7 +70,7 @@
 .demo-page .demo-brand {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 4px;
   color: var(--ink);
   text-decoration: none;
   font-weight: 700;
