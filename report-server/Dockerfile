@@ -22,6 +22,8 @@ ARG TARGETARCH
 
 COPY ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 COPY erd-report-server-${TARGETARCH} /usr/local/bin/erd-report-server
+COPY THIRD-PARTY-NOTICES.md /usr/share/doc/erd/THIRD-PARTY-NOTICES.md
+COPY licences/ /usr/share/doc/erd/licences/
 COPY fonts/ /usr/share/erd-report/fonts/
 COPY resources/ /usr/share/erd-report/resources/
 
