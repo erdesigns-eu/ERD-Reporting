@@ -1,0 +1,121 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "sample-specimen-label",
+    "name": "Sample specimen label",
+    "description": "A specimen label: the sample number as the key value, when it was collected, what it is and which tests are ordered."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          },
+          "text": "SPECIMEN",
+          "size": 10,
+          "bold": true
+        },
+        {
+          "id": "primary",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 36,
+            "width": 252,
+            "height": 26
+          },
+          "text": "",
+          "expression": "sample.id",
+          "size": 18,
+          "bold": true
+        },
+        {
+          "id": "line-0",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 70,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Collected ', sample.collectedOn)",
+          "size": 12
+        },
+        {
+          "id": "line-1",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 90,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "sample.specimen",
+          "size": 12
+        },
+        {
+          "id": "line-2",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 110,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Tests: ', sample.tests)",
+          "size": 12
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 136,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "text": "",
+          "expression": "sample.id",
+          "frame": {
+            "x": 18,
+            "y": 300,
+            "width": 252,
+            "height": 96
+          }
+        }
+      ]
+    }
+  ]
+}

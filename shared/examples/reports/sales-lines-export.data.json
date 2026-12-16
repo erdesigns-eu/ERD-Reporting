@@ -1,0 +1,91 @@
+{
+  "period": {
+    "label": "September 2026",
+    "from": "2026-09-01",
+    "to": "2026-09-30",
+    "currency": "EUR"
+  },
+  "company": {
+    "name": "ERDesigns BV",
+    "addressLine1": "Kaaistraat 12",
+    "postcode": "2000",
+    "city": "Antwerpen",
+    "country": "BE",
+    "vat": "BE0123456749",
+    "email": "billing@erdesigns.be"
+  },
+  "lines": [
+    {
+      "invoice": "2026-0901",
+      "date": "2026-09-02",
+      "customer": "Kade Techniek BV",
+      "description": "ERD-Report Server licence — 12 months",
+      "quantity": 1,
+      "unitPrice": 980,
+      "amount": 980
+    },
+    {
+      "invoice": "2026-0902",
+      "date": "2026-09-04",
+      "customer": "Antwerp Cloud Services NV",
+      "description": "Template design workshop",
+      "quantity": 2,
+      "unitPrice": 145,
+      "amount": 290
+    },
+    {
+      "invoice": "2026-0903",
+      "date": "2026-09-08",
+      "customer": "Scheldt Logistics BV",
+      "description": "Peppol mapping and integration support",
+      "quantity": 4,
+      "unitPrice": 120,
+      "amount": 480
+    },
+    {
+      "invoice": "2026-0904",
+      "date": "2026-09-11",
+      "customer": "Studio Noord BV",
+      "description": "Factur-X and Peppol test render",
+      "quantity": 1,
+      "unitPrice": 180,
+      "amount": 180
+    },
+    {
+      "invoice": "2026-0905",
+      "date": "2026-09-15",
+      "customer": "Kade Techniek BV",
+      "description": "On-site integration day",
+      "quantity": 1,
+      "unitPrice": 640,
+      "amount": 640
+    },
+    {
+      "invoice": "2026-0906",
+      "date": "2026-09-18",
+      "customer": "Harbour Data NV",
+      "description": "Documentation review",
+      "quantity": 2,
+      "unitPrice": 95,
+      "amount": 190
+    },
+    {
+      "invoice": "2026-0907",
+      "date": "2026-09-23",
+      "customer": "Meuse Manufacturing BV",
+      "description": "Report Server support — monthly",
+      "quantity": 1,
+      "unitPrice": 310,
+      "amount": 310
+    },
+    {
+      "invoice": "2026-0908",
+      "date": "2026-09-29",
+      "customer": "Antwerp Cloud Services NV",
+      "description": "Custom report template",
+      "quantity": 1,
+      "unitPrice": 540,
+      "amount": 540
+    }
+  ]
+}

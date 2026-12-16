@@ -1,0 +1,566 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "inventory-stock",
+    "name": "Stock report",
+    "description": "A stock report: the warehouse and cut-off date, on-hand quantities with the reorder level, and the stock value per line."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 196,
+          "elements": [
+            {
+              "id": "doc-title",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 290,
+                "height": 34
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'STOCK REPORT'",
+                  "size": 24,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "doc-number",
+              "kind": "richText",
+              "frame": {
+                "x": 372,
+                "y": 30,
+                "width": 175,
+                "height": 16
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "concat('No. ', document.number)",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "doc-date",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 48,
+                "width": 175,
+                "height": 14
+              },
+              "text": "",
+              "expression": "concat('As of ', format.date(document.asOf))",
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "meta-label-0",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 66,
+                "width": 60,
+                "height": 14
+              },
+              "text": "Warehouse",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-value-0",
+              "kind": "text",
+              "frame": {
+                "x": 436,
+                "y": 66,
+                "width": 111,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.warehouse",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-label-1",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 82,
+                "width": 60,
+                "height": 14
+              },
+              "text": "Counted by",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-value-1",
+              "kind": "text",
+              "frame": {
+                "x": 436,
+                "y": 82,
+                "width": 111,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.countedBy",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "party-label",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 84,
+                "width": 240,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Location'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "party-name",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 102,
+                "width": 290,
+                "height": 16
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "party.name",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "party-line-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 120,
+                "width": 290,
+                "height": 14
+              },
+              "text": "",
+              "expression": "party.addressLine1"
+            },
+            {
+              "id": "party-line-1",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 136,
+                "width": 290,
+                "height": 14
+              },
+              "text": "",
+              "expression": "concat(party.postcode, ' ', party.city)"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 160,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "col-0",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 168,
+                "width": 90,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'SKU'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-1",
+              "kind": "richText",
+              "frame": {
+                "x": 146,
+                "y": 168,
+                "width": 200,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Item'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-2",
+              "kind": "richText",
+              "frame": {
+                "x": 356,
+                "y": 168,
+                "width": 60,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'On hand'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-3",
+              "kind": "richText",
+              "frame": {
+                "x": 424,
+                "y": 168,
+                "width": 70,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Reorder at'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-4",
+              "kind": "richText",
+              "frame": {
+                "x": 500,
+                "y": 168,
+                "width": 47,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Value'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "columns-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 186,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "rows",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "lines",
+          "elements": [
+            {
+              "id": "cell-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 90,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.sku"
+            },
+            {
+              "id": "cell-1",
+              "kind": "text",
+              "frame": {
+                "x": 146,
+                "y": 2,
+                "width": 200,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.description"
+            },
+            {
+              "id": "cell-2",
+              "kind": "text",
+              "frame": {
+                "x": 356,
+                "y": 2,
+                "width": 60,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.onHand"
+            },
+            {
+              "id": "cell-3",
+              "kind": "text",
+              "frame": {
+                "x": 424,
+                "y": 2,
+                "width": 70,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.reorderAt"
+            },
+            {
+              "id": "cell-4",
+              "kind": "text",
+              "frame": {
+                "x": 500,
+                "y": 2,
+                "width": 47,
+                "height": 14
+              },
+              "text": "",
+              "expression": "format.currency(row.value, document.currency)"
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 150,
+          "elements": [
+            {
+              "id": "notes-title",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 260,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Replenishment'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "note-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 26,
+                "width": 260,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.replenishment",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "note-1",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 42,
+                "width": 260,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.cycle",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "totals-rule",
+              "kind": "line",
+              "frame": {
+                "x": 320,
+                "y": 8,
+                "width": 227,
+                "height": 1
+              }
+            },
+            {
+              "id": "total-label-0",
+              "kind": "text",
+              "frame": {
+                "x": 320,
+                "y": 18,
+                "width": 120,
+                "height": 16
+              },
+              "text": "Lines below reorder level"
+            },
+            {
+              "id": "total-value-0",
+              "kind": "text",
+              "frame": {
+                "x": 447,
+                "y": 18,
+                "width": 100,
+                "height": 16
+              },
+              "text": "",
+              "expression": "document.belowReorder"
+            },
+            {
+              "id": "total-label-1",
+              "kind": "richText",
+              "frame": {
+                "x": 320,
+                "y": 38,
+                "width": 120,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Stock value'",
+                  "size": 12,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "total-value-1",
+              "kind": "richText",
+              "frame": {
+                "x": 447,
+                "y": 38,
+                "width": 100,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "format.currency(sum(lines.value), document.currency)",
+                  "size": 12,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "footer-note",
+              "kind": "text",
+              "frame": {
+                "x": 320,
+                "y": 66,
+                "width": 227,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.footerNote",
+              "size": 9,
+              "color": "#555555"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 120,
+                "height": 14
+              }
+            },
+            {
+              "id": "footer-text",
+              "kind": "text",
+              "frame": {
+                "x": 160,
+                "y": 12,
+                "width": 387,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.footerLine",
+              "size": 9,
+              "color": "#555555"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true
+    }
+  ]
+}

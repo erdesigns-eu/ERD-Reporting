@@ -1,0 +1,858 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "european-invoice",
+    "name": "European invoice",
+    "description": "An EU invoice with VAT numbers, Peppol endpoints, a SEPA QR with Belgian structured communication, and exportOptions mappings for Factur-X (EN 16931) and Peppol BIS Billing 3.0 UBL. Builds the files only: no Access Point delivery or bank transmission."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Brussels"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "exportOptions": {
+    "peppol": {
+      "source": "mapping",
+      "mapping": {
+        "BT-1": "invoice.number",
+        "BT-2": "invoice.issuedOn",
+        "BT-3": "invoice.typeCode",
+        "BT-5": "invoice.currency",
+        "BT-10": "invoice.buyerReference",
+        "BG-4": {
+          "BT-27": "seller.name",
+          "BT-31": "seller.vat",
+          "BT-34": {
+            "value": "seller.endpoint",
+            "scheme": "'0208'"
+          },
+          "BG-5": {
+            "BT-35": "seller.addressLine1",
+            "BT-37": "seller.city",
+            "BT-38": "seller.postcode",
+            "BT-40": "seller.country"
+          }
+        },
+        "BG-7": {
+          "BT-44": "buyer.name",
+          "BT-49": {
+            "value": "buyer.endpoint",
+            "scheme": "'0208'"
+          },
+          "BG-8": {
+            "BT-50": "buyer.addressLine1",
+            "BT-52": "buyer.city",
+            "BT-53": "buyer.postcode",
+            "BT-55": "buyer.country"
+          }
+        },
+        "BG-16": {
+          "source": "payments",
+          "BT-81": "row.code",
+          "BG-17": {
+            "BT-84": "row.account"
+          }
+        },
+        "BG-25": {
+          "source": "lines",
+          "BT-126": "row.position",
+          "BT-129": "row.quantity",
+          "BT-130": "row.unit",
+          "BT-146": "row.unitPrice",
+          "BT-153": "row.description",
+          "BT-151": "row.vatCategory",
+          "BT-152": "row.vatRate"
+        }
+      }
+    },
+    "facturX": {
+      "source": "mapping",
+      "profile": "en16931",
+      "ciiProfile": "facturx",
+      "mapping": {
+        "BT-1": "invoice.number",
+        "BT-2": "invoice.issuedOn",
+        "BT-3": "invoice.typeCode",
+        "BT-5": "invoice.currency",
+        "BT-10": "invoice.buyerReference",
+        "BT-72": "coalesce(invoice.deliveryDate, invoice.issuedOn)",
+        "BG-4": {
+          "BT-27": "seller.name",
+          "BT-31": "seller.vat",
+          "BT-34": {
+            "value": "seller.endpoint",
+            "scheme": "'0208'"
+          },
+          "BG-5": {
+            "BT-35": "seller.addressLine1",
+            "BT-37": "seller.city",
+            "BT-38": "seller.postcode",
+            "BT-40": "seller.country"
+          }
+        },
+        "BG-7": {
+          "BT-44": "buyer.name",
+          "BT-49": {
+            "value": "buyer.endpoint",
+            "scheme": "'0208'"
+          },
+          "BG-8": {
+            "BT-50": "buyer.addressLine1",
+            "BT-52": "buyer.city",
+            "BT-53": "buyer.postcode",
+            "BT-55": "buyer.country"
+          }
+        },
+        "BG-16": {
+          "source": "payments",
+          "BT-81": "row.code",
+          "BG-17": {
+            "BT-84": "row.account"
+          }
+        },
+        "BG-25": {
+          "source": "lines",
+          "BT-126": "row.position",
+          "BT-129": "row.quantity",
+          "BT-130": "row.unit",
+          "BT-146": "row.unitPrice",
+          "BT-153": "row.description",
+          "BT-151": "row.vatCategory",
+          "BT-152": "row.vatRate"
+        }
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 224,
+          "elements": [
+            {
+              "id": "logo-mark",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 24,
+                "width": 52,
+                "height": 52
+              }
+            },
+            {
+              "id": "seller-name",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 12,
+              "frame": {
+                "x": 112,
+                "y": 24,
+                "width": 230,
+                "height": 16
+              },
+              "expression": "seller.name",
+              "bold": true,
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "seller-street",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 43,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "seller.addressLine1",
+              "color": "#444444"
+            },
+            {
+              "id": "seller-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 56,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "concat(seller.postcode, ' ', seller.city, ' · ', seller.country)",
+              "color": "#444444"
+            },
+            {
+              "id": "seller-vat",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 69,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "concat('VAT ', seller.vat, ' · ', seller.email)",
+              "color": "#444444"
+            },
+            {
+              "id": "doc-title",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 24,
+              "frame": {
+                "x": 380,
+                "y": 20,
+                "width": 167,
+                "height": 30
+              },
+              "expression": "'INVOICE'",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "invoice-subtitle",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 51,
+                "width": 197,
+                "height": 13
+              },
+              "expression": "'European invoice · EN 16931'",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "invoice-number",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 11,
+              "frame": {
+                "x": 380,
+                "y": 67,
+                "width": 167,
+                "height": 14
+              },
+              "expression": "concat('No. ', invoice.number)",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "invoice-date",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 83,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Issued ', format.date(invoice.issuedOn, 'long'))",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "invoice-due",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 95,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Due ', format.date(invoice.dueOn, 'long'))",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "buyer-reference",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 107,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Buyer reference ', invoice.buyerReference)",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "bill-to-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 108,
+                "width": 200,
+                "height": 12
+              },
+              "expression": "'Bill to'",
+              "bold": true,
+              "color": "#555555"
+            },
+            {
+              "id": "bill-to-name",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 11,
+              "frame": {
+                "x": 48,
+                "y": 123,
+                "width": 290,
+                "height": 16
+              },
+              "expression": "buyer.name",
+              "bold": true
+            },
+            {
+              "id": "bill-to-street",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 141,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "buyer.addressLine1"
+            },
+            {
+              "id": "bill-to-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 155,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "concat(buyer.postcode, ' ', buyer.city)"
+            },
+            {
+              "id": "bill-to-vat",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 169,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "concat('VAT ', buyer.vat)",
+              "color": "#444444"
+            },
+            {
+              "id": "rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 187,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "col-description",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 195,
+                "width": 236,
+                "height": 14
+              },
+              "expression": "'Description'",
+              "bold": true,
+              "color": "#444444"
+            },
+            {
+              "id": "col-quantity",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 292,
+                "y": 195,
+                "width": 36,
+                "height": 14
+              },
+              "expression": "'Qty'",
+              "bold": true,
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "col-unit-price",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 334,
+                "y": 195,
+                "width": 84,
+                "height": 14
+              },
+              "expression": "'Unit price'",
+              "bold": true,
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "col-amount",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 426,
+                "y": 195,
+                "width": 121,
+                "height": 14
+              },
+              "expression": "'Amount'",
+              "bold": true,
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 217,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "line",
+          "kind": "detail",
+          "height": 20,
+          "dataSource": "lines",
+          "elements": [
+            {
+              "id": "line-description",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 3,
+                "width": 236,
+                "height": 14
+              },
+              "expression": "row.description"
+            },
+            {
+              "id": "line-quantity",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 292,
+                "y": 3,
+                "width": 36,
+                "height": 14
+              },
+              "expression": "row.quantity",
+              "align": "end"
+            },
+            {
+              "id": "line-unit-price",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 334,
+                "y": 3,
+                "width": 84,
+                "height": 14
+              },
+              "expression": "format.currency(row.unitPrice, invoice.currency)",
+              "align": "end"
+            },
+            {
+              "id": "line-amount",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 426,
+                "y": 3,
+                "width": 121,
+                "height": 14
+              },
+              "expression": "format.currency(row.amount, invoice.currency)",
+              "align": "end"
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 178,
+          "elements": [
+            {
+              "id": "rule-totals",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "payment-heading",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 10,
+              "frame": {
+                "x": 48,
+                "y": 20,
+                "width": 240,
+                "height": 14
+              },
+              "expression": "'Payment details'",
+              "bold": true
+            },
+            {
+              "id": "pay-by",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 36,
+                "width": 240,
+                "height": 12
+              },
+              "expression": "concat('Payable by ', format.date(invoice.dueOn, 'long'))",
+              "color": "#444444"
+            },
+            {
+              "id": "payment-qr",
+              "kind": "barcode",
+              "barcodeKind": "qr",
+              "font": "Roboto",
+              "text": "SEPA payment QR",
+              "frame": {
+                "x": 48,
+                "y": 56,
+                "width": 84,
+                "height": 84
+              },
+              "payment": {
+                "kind": "epc",
+                "version": 2,
+                "beneficiary": "seller.name",
+                "iban": "seller.iban",
+                "amount": "round(sum(lines.amount) * (1 + invoice.vatRate), 2)",
+                "reference": "invoice.structuredCommunication",
+                "information": "concat('Invoice ', invoice.number)"
+              }
+            },
+            {
+              "id": "payment-scan",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 144,
+                "y": 56,
+                "width": 170,
+                "height": 12
+              },
+              "expression": "'Scan with your banking app'",
+              "bold": true
+            },
+            {
+              "id": "payment-beneficiary",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 144,
+                "y": 71,
+                "width": 170,
+                "height": 12
+              },
+              "expression": "concat('Beneficiary ', seller.name)"
+            },
+            {
+              "id": "payment-iban",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 144,
+                "y": 85,
+                "width": 170,
+                "height": 12
+              },
+              "expression": "concat('IBAN ', seller.iban)"
+            },
+            {
+              "id": "payment-reference",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 144,
+                "y": 99,
+                "width": 170,
+                "height": 12
+              },
+              "expression": "concat('Ref. ', invoice.structuredCommunication)",
+              "bold": true
+            },
+            {
+              "id": "payment-note",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "frame": {
+                "x": 48,
+                "y": 146,
+                "width": 250,
+                "height": 24
+              },
+              "expression": "'EPC069-12 payment QR. The engine builds the code; the payer sends the SEPA transfer from their banking app.'",
+              "color": "#666666"
+            },
+            {
+              "id": "subtotal-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 320,
+                "y": 28,
+                "width": 120,
+                "height": 14
+              },
+              "expression": "'Subtotal'"
+            },
+            {
+              "id": "subtotal-value",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 447,
+                "y": 28,
+                "width": 100,
+                "height": 14
+              },
+              "expression": "format.currency(sum(lines.amount), invoice.currency)",
+              "align": "end"
+            },
+            {
+              "id": "vat-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 320,
+                "y": 46,
+                "width": 120,
+                "height": 14
+              },
+              "expression": "concat('VAT ', round(invoice.vatRate * 100), '%')"
+            },
+            {
+              "id": "vat-value",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 447,
+                "y": 46,
+                "width": 100,
+                "height": 14
+              },
+              "expression": "format.currency(sum(lines.amount) * invoice.vatRate, invoice.currency)",
+              "align": "end"
+            },
+            {
+              "id": "total-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 12,
+              "frame": {
+                "x": 320,
+                "y": 68,
+                "width": 120,
+                "height": 22
+              },
+              "expression": "'Total due'",
+              "bold": true
+            },
+            {
+              "id": "total-value",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 12,
+              "frame": {
+                "x": 427,
+                "y": 68,
+                "width": 120,
+                "height": 22
+              },
+              "expression": "format.currency(sum(lines.amount) * (1 + invoice.vatRate), invoice.currency)",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "vat-note",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 320,
+                "y": 96,
+                "width": 227,
+                "height": 12
+              },
+              "expression": "'VAT 21% · EUR'",
+              "color": "#666666",
+              "align": "end"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 40,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-seller",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 400,
+                "height": 12
+              },
+              "expression": "concat(seller.name, ' · ', seller.addressLine1, ' · ', seller.postcode, ' ', seller.city, ' · VAT ', seller.vat)",
+              "color": "#666666"
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "color": "#666666",
+              "align": "end",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 447,
+                "y": 12,
+                "width": 100,
+                "height": 12
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    }
+  ]
+}

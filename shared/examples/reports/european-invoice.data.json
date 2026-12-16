@@ -1,0 +1,101 @@
+{
+  "invoice": {
+    "number": "2026-0042",
+    "issuedOn": "2026-10-05",
+    "deliveryDate": "2026-10-05",
+    "dueOn": "2026-11-04",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "typeCode": "380",
+    "buyerReference": "PO-2026-118",
+    "structuredCommunication": "+++123/4567/89002+++"
+  },
+  "seller": {
+    "name": "ERDesigns BV",
+    "addressLine1": "Kaaistraat 12",
+    "postcode": "2000",
+    "city": "Antwerpen",
+    "country": "BE",
+    "vat": "BE0123456749",
+    "iban": "BE68539007547034",
+    "endpoint": "0123456749",
+    "email": "billing@erdesigns.be"
+  },
+  "buyer": {
+    "name": "Kade Techniek BV",
+    "addressLine1": "Nieuwpoortlaan 40",
+    "postcode": "9000",
+    "city": "Gent",
+    "country": "BE",
+    "vat": "BE0987654394",
+    "endpoint": "0987654394"
+  },
+  "payments": [
+    {
+      "code": "30",
+      "account": "BE68539007547034"
+    }
+  ],
+  "lines": [
+    {
+      "position": "1",
+      "description": "ERD-Report Server licence — 12 months",
+      "quantity": 1,
+      "unit": "C62",
+      "unitPrice": 980.0,
+      "amount": 980.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    },
+    {
+      "position": "2",
+      "description": "Template design workshop",
+      "quantity": 2,
+      "unit": "HUR",
+      "unitPrice": 145.0,
+      "amount": 290.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    },
+    {
+      "position": "3",
+      "description": "Peppol mapping and integration support",
+      "quantity": 4,
+      "unit": "HUR",
+      "unitPrice": 120.0,
+      "amount": 480.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    },
+    {
+      "position": "4",
+      "description": "Factur-X and Peppol test render",
+      "quantity": 1,
+      "unit": "C62",
+      "unitPrice": 180.0,
+      "amount": 180.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    },
+    {
+      "position": "5",
+      "description": "On-site integration day",
+      "quantity": 1,
+      "unit": "DAY",
+      "unitPrice": 640.0,
+      "amount": 640.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    },
+    {
+      "position": "6",
+      "description": "Documentation review",
+      "quantity": 2,
+      "unit": "HUR",
+      "unitPrice": 95.0,
+      "amount": 190.0,
+      "vatCategory": "S",
+      "vatRate": "21"
+    }
+  ]
+}

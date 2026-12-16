@@ -1,0 +1,135 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "return-address-label",
+    "name": "Return address label",
+    "description": "A return label: the sender block, the RMA number and a Code 128 barcode the returns desk scans."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          },
+          "text": "RETURN TO",
+          "size": 10,
+          "bold": true
+        },
+        {
+          "id": "primary",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 36,
+            "width": 252,
+            "height": 26
+          },
+          "text": "",
+          "expression": "sender.name",
+          "size": 18,
+          "bold": true
+        },
+        {
+          "id": "line-0",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 70,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "sender.street",
+          "size": 12
+        },
+        {
+          "id": "line-1",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 90,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat(sender.postcode, ' ', sender.city)",
+          "size": 12
+        },
+        {
+          "id": "line-2",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 110,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "sender.country",
+          "size": 12
+        },
+        {
+          "id": "line-3",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 130,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('RMA ', rma)",
+          "size": 12
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 156,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "text": "",
+          "expression": "rma",
+          "frame": {
+            "x": 18,
+            "y": 300,
+            "width": 252,
+            "height": 96
+          }
+        }
+      ]
+    }
+  ]
+}

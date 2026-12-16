@@ -359,10 +359,11 @@ async function handleRender(req: IncomingMessage, res: ServerResponse, client: R
   }
   const { template, data, format } = parseRenderInput(raw);
   const result = await client.render({ template, data, format } as RenderRequest);
+  const extensions: Partial<Record<ReportFormat, string>> = { facturx: 'pdf', peppol: 'xml', iso20022: 'xml' };
   const headers: Record<string, string> = {
     'Content-Type': result.contentType,
     'Content-Length': String(result.bytes.byteLength),
-    'Content-Disposition': `inline; filename="render.${result.format}"`,
+    'Content-Disposition': `inline; filename="render.${extensions[result.format] ?? result.format}"`,
     'Cache-Control': 'no-store',
     'X-Erd-Format': result.format,
     'X-Erd-Mode': client.mode,

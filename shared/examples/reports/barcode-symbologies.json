@@ -1,0 +1,583 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "barcode-symbologies",
+    "name": "Barcode symbologies",
+    "description": "A scannable A4 test sheet: twelve common 1D and 2D symbologies, from Code 128 and EAN-13 to GS1-128, Data Matrix and PDF417."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "elements": [
+        {
+          "id": "title",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Barcode symbologies",
+          "size": 22,
+          "bold": true,
+          "frame": {
+            "x": 48,
+            "y": 38,
+            "width": 499,
+            "height": 30
+          },
+          "styleName": "house-subtitle"
+        },
+        {
+          "id": "intro",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 9,
+          "color": "#555555",
+          "text": "Twelve scannable symbologies from the 64 the renderer supports. The caption under each symbol is the value it encodes.",
+          "frame": {
+            "x": 48,
+            "y": 72,
+            "width": 499,
+            "height": 14
+          }
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 48,
+            "y": 94,
+            "width": 499,
+            "height": 1
+          }
+        },
+        {
+          "id": "label-0",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Code 128",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 48,
+            "y": 116,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-0",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "font": "Roboto",
+          "text": "ERD-2026-001",
+          "frame": {
+            "x": 48,
+            "y": 132,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-0",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD-2026-001",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 48,
+            "y": 194,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-1",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "QR Code",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 230,
+            "y": 116,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-1",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "font": "Roboto",
+          "text": "https://erdreport.be/reporting",
+          "frame": {
+            "x": 230,
+            "y": 132,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-1",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "https://erdreport.be/reporting",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 230,
+            "y": 194,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-2",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Data Matrix",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 412,
+            "y": 116,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-2",
+          "kind": "barcode",
+          "barcodeKind": "dataMatrix",
+          "font": "Roboto",
+          "text": "ERD-REPORT-2026",
+          "frame": {
+            "x": 412,
+            "y": 132,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-2",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD-REPORT-2026",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 412,
+            "y": 194,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-3",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Code 39",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 48,
+            "y": 286,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-3",
+          "kind": "barcode",
+          "barcodeKind": "code39",
+          "font": "Roboto",
+          "text": "ERD-2026",
+          "frame": {
+            "x": 48,
+            "y": 302,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-3",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD-2026",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 48,
+            "y": 364,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-4",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "EAN-13",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 230,
+            "y": 286,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-4",
+          "kind": "barcode",
+          "barcodeKind": "ean13",
+          "font": "Roboto",
+          "text": "5901234123457",
+          "frame": {
+            "x": 230,
+            "y": 302,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-4",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "5901234123457",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 230,
+            "y": 364,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-5",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "EAN-8",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 412,
+            "y": 286,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-5",
+          "kind": "barcode",
+          "barcodeKind": "ean8",
+          "font": "Roboto",
+          "text": "96385074",
+          "frame": {
+            "x": 412,
+            "y": 302,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-5",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "96385074",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 412,
+            "y": 364,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-6",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "UPC-A",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 48,
+            "y": 456,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-6",
+          "kind": "barcode",
+          "barcodeKind": "upcA",
+          "font": "Roboto",
+          "text": "036000291452",
+          "frame": {
+            "x": 48,
+            "y": 472,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-6",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "036000291452",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 48,
+            "y": 534,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-7",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ITF-14",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 230,
+            "y": 456,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-7",
+          "kind": "barcode",
+          "barcodeKind": "itf14",
+          "font": "Roboto",
+          "text": "12345678901231",
+          "frame": {
+            "x": 230,
+            "y": 472,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-7",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "12345678901231",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 230,
+            "y": 534,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-8",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "GS1-128",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 412,
+            "y": 456,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-8",
+          "kind": "barcode",
+          "barcodeKind": "gs1_128",
+          "font": "Roboto",
+          "text": "(01)09520123456788",
+          "frame": {
+            "x": 412,
+            "y": 472,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-8",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "(01)09520123456788",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 412,
+            "y": 534,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-9",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "PDF417",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 48,
+            "y": 626,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-9",
+          "kind": "barcode",
+          "barcodeKind": "pdf417",
+          "font": "Roboto",
+          "text": "ERD Report Cloud 1.1",
+          "frame": {
+            "x": 48,
+            "y": 642,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-9",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD Report Cloud 1.1",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 48,
+            "y": 704,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-10",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Aztec Code",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 230,
+            "y": 626,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-10",
+          "kind": "barcode",
+          "barcodeKind": "aztec",
+          "font": "Roboto",
+          "text": "ERD-REPORTING-2026",
+          "frame": {
+            "x": 230,
+            "y": 642,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-10",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD-REPORTING-2026",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 230,
+            "y": 704,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "label-11",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "Micro QR",
+          "size": 8,
+          "bold": true,
+          "frame": {
+            "x": 412,
+            "y": 626,
+            "width": 135,
+            "height": 12
+          }
+        },
+        {
+          "id": "symbol-11",
+          "kind": "barcode",
+          "barcodeKind": "microQr",
+          "font": "Roboto",
+          "text": "ERD-2026",
+          "frame": {
+            "x": 412,
+            "y": 642,
+            "width": 135,
+            "height": 58
+          }
+        },
+        {
+          "id": "value-11",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "ERD-2026",
+          "size": 6.5,
+          "color": "#555555",
+          "frame": {
+            "x": 412,
+            "y": 704,
+            "width": 135,
+            "height": 10
+          }
+        },
+        {
+          "id": "foot-rule",
+          "kind": "line",
+          "frame": {
+            "x": 48,
+            "y": 778,
+            "width": 499,
+            "height": 1
+          }
+        },
+        {
+          "id": "foot",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 7,
+          "color": "#777777",
+          "text": "ERDesigns reporting · barcode test sheet · 12 of 64 symbologies",
+          "frame": {
+            "x": 48,
+            "y": 788,
+            "width": 499,
+            "height": 12
+          }
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 22,
+      "bold": true
+    }
+  ]
+}

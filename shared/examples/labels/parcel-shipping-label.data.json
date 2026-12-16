@@ -1,0 +1,11 @@
+{
+  "recipient": {
+    "name": "Meridian Systems BV",
+    "street": "Havenlaan 88",
+    "postcode": "1000",
+    "city": "Brussels",
+    "country": "Belgium"
+  },
+  "reference": "ORDER-1001",
+  "tracking": "1Z999AA10123456784"
+}

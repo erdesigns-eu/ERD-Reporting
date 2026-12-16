@@ -1,0 +1,559 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "payslip",
+    "name": "Payslip",
+    "description": "A monthly payslip: employee and period block, earnings and deductions per component, and the net pay."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 196,
+          "elements": [
+            {
+              "id": "doc-title",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 290,
+                "height": 34
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'PAYSLIP'",
+                  "size": 24,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "doc-number",
+              "kind": "richText",
+              "frame": {
+                "x": 372,
+                "y": 30,
+                "width": 175,
+                "height": 16
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "concat('No. ', document.number)",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "doc-date",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 48,
+                "width": 175,
+                "height": 14
+              },
+              "text": "",
+              "expression": "concat('Period ', document.periodLabel)",
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "meta-label-0",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 66,
+                "width": 60,
+                "height": 14
+              },
+              "text": "Paid on",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-value-0",
+              "kind": "text",
+              "frame": {
+                "x": 436,
+                "y": 66,
+                "width": 111,
+                "height": 14
+              },
+              "text": "",
+              "expression": "format.date(document.paidOn)",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-label-1",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 82,
+                "width": 60,
+                "height": 14
+              },
+              "text": "Employee",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "meta-value-1",
+              "kind": "text",
+              "frame": {
+                "x": 436,
+                "y": 82,
+                "width": 111,
+                "height": 14
+              },
+              "text": "",
+              "expression": "party.number",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "party-label",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 84,
+                "width": 240,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Employee'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "party-name",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 102,
+                "width": 290,
+                "height": 16
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "party.name",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "party-line-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 120,
+                "width": 290,
+                "height": 14
+              },
+              "text": "",
+              "expression": "party.role"
+            },
+            {
+              "id": "party-line-1",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 136,
+                "width": 290,
+                "height": 14
+              },
+              "text": "",
+              "expression": "party.department"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 160,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "col-0",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 168,
+                "width": 250,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Component'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-1",
+              "kind": "richText",
+              "frame": {
+                "x": 306,
+                "y": 168,
+                "width": 50,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Hours'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-2",
+              "kind": "richText",
+              "frame": {
+                "x": 372,
+                "y": 168,
+                "width": 84,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Rate'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "col-3",
+              "kind": "richText",
+              "frame": {
+                "x": 464,
+                "y": 168,
+                "width": 83,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Amount'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "columns-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 186,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "rows",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "lines",
+          "elements": [
+            {
+              "id": "cell-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 250,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.description"
+            },
+            {
+              "id": "cell-1",
+              "kind": "text",
+              "frame": {
+                "x": 306,
+                "y": 2,
+                "width": 50,
+                "height": 14
+              },
+              "text": "",
+              "expression": "row.hours"
+            },
+            {
+              "id": "cell-2",
+              "kind": "text",
+              "frame": {
+                "x": 372,
+                "y": 2,
+                "width": 84,
+                "height": 14
+              },
+              "text": "",
+              "expression": "format.currency(row.rate, document.currency)"
+            },
+            {
+              "id": "cell-3",
+              "kind": "text",
+              "frame": {
+                "x": 464,
+                "y": 2,
+                "width": 83,
+                "height": 14
+              },
+              "text": "",
+              "expression": "format.currency(row.amount, document.currency)"
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 150,
+          "elements": [
+            {
+              "id": "notes-title",
+              "kind": "richText",
+              "frame": {
+                "x": 48,
+                "y": 8,
+                "width": 260,
+                "height": 14
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Notes'",
+                  "size": 9,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "note-0",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 26,
+                "width": 260,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.note",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "note-1",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 42,
+                "width": 260,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.questions",
+              "size": 9,
+              "color": "#555555"
+            },
+            {
+              "id": "totals-rule",
+              "kind": "line",
+              "frame": {
+                "x": 320,
+                "y": 8,
+                "width": 227,
+                "height": 1
+              }
+            },
+            {
+              "id": "total-label-0",
+              "kind": "text",
+              "frame": {
+                "x": 320,
+                "y": 18,
+                "width": 120,
+                "height": 16
+              },
+              "text": "Gross pay"
+            },
+            {
+              "id": "total-value-0",
+              "kind": "text",
+              "frame": {
+                "x": 447,
+                "y": 18,
+                "width": 100,
+                "height": 16
+              },
+              "text": "",
+              "expression": "format.currency(sum(lines.amount), document.currency)"
+            },
+            {
+              "id": "total-label-1",
+              "kind": "text",
+              "frame": {
+                "x": 320,
+                "y": 38,
+                "width": 120,
+                "height": 16
+              },
+              "text": "Deductions"
+            },
+            {
+              "id": "total-value-1",
+              "kind": "text",
+              "frame": {
+                "x": 447,
+                "y": 38,
+                "width": 100,
+                "height": 16
+              },
+              "text": "",
+              "expression": "format.currency(document.deductions, document.currency)"
+            },
+            {
+              "id": "total-label-2",
+              "kind": "richText",
+              "frame": {
+                "x": 320,
+                "y": 58,
+                "width": 120,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Net pay'",
+                  "size": 12,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "total-value-2",
+              "kind": "richText",
+              "frame": {
+                "x": 447,
+                "y": 58,
+                "width": 100,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "format.currency(sum(lines.amount) - document.deductions, document.currency)",
+                  "size": 12,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "footer-note",
+              "kind": "text",
+              "frame": {
+                "x": 320,
+                "y": 86,
+                "width": 227,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.footerNote",
+              "size": 9,
+              "color": "#555555"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 120,
+                "height": 14
+              }
+            },
+            {
+              "id": "footer-text",
+              "kind": "text",
+              "frame": {
+                "x": 160,
+                "y": 12,
+                "width": 387,
+                "height": 14
+              },
+              "text": "",
+              "expression": "document.footerLine",
+              "size": 9,
+              "color": "#555555"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true
+    }
+  ]
+}

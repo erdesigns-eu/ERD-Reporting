@@ -220,7 +220,13 @@ export type WidenedRenderRequest = RenderRequestBase & {
   signing?: SigningRequest;
 };
 
+/** Structured exports use the mappings on the report template. */
+export interface StructuredRenderRequest extends RenderRequestBase {
+  format: 'peppol' | 'facturx' | 'iso20022' | 'csv' | 'tsv' | 'json';
+}
+
 export type RenderRequest =
+  | StructuredRenderRequest
   | PaperRenderRequest
   | DocxRenderRequest
   | XlsxRenderRequest

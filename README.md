@@ -11,8 +11,8 @@ The demo has three pages that use the same designer with another target:
 
 | Page | Target | Output formats |
 |---|---|---|
-| `/reports` | Paper report (`composition: { mode: 'report' }`) | PNG, PDF, DOCX, XLSX, HTML |
-| `/labels` | Label (`composition: { mode: 'label' }`) | PNG, PDF and the label's printer language: ZPL, TSPL, EPL2 or DYMO |
+| `/reports` | Paper report (`composition: { mode: 'report' }`) | PDF, HTML, DOCX, XLSX, PNG, JPEG, WebP and mapped exports below |
+| `/labels` | Label (`composition: { mode: 'label' }`) | PNG, PDF and the label's printer language: ZPL, TSPL, EPL2, CPCL or DYMO |
 | `/receipts` | Receipt (`composition.targets: { paper: false, label: false, receipt: true }`) | PNG, PDF, ESC/POS |
 
 On every page you can pick an example, edit the template in the designer, change the sample
@@ -22,6 +22,35 @@ the SDK of that language. The page shows which language it runs.
 
 You need Docker. No API key is needed. The repo has everything: the pages, the SDKs and the
 report server release in `report-server/`.
+
+## Which example to open
+
+The report picker offers standard page formats for every design. Additional formats depend on
+the mappings in the template. Use **Download** for XML, delimited files, JSON and Office files.
+
+| Design | Output | Data to edit |
+|---|---|---|
+| European invoice | Peppol BIS Billing 3.0 UBL XML or Factur-X PDF with EN 16931 XML | Invoice dates, seller, buyer and lines |
+| SEPA payment run | ISO 20022 pain.001 | Transfers |
+| SEPA direct debit run | ISO 20022 pain.008 | Collections and mandates |
+| Bank statement (camt.053) | ISO 20022 camt.053 | Balances and movements |
+| Sales lines export | CSV, TSV or JSON | The rows of the sales table |
+| PDF/UA-1 and PDF/UA-2 service notices | PDF with language, heading levels and a single reading column | Service window |
+| PDF/A-2u service notice | Archival PDF with Unicode text | Service window |
+| Mobile shipping label | CPCL | Recipient and town |
+
+The XML and invoice exports generate files locally. They do not submit payments or send invoices.
+The PDF variants use `format: 'pdf'` with `template.exportOptions.pdf`. To render the full set of
+PDF/A levels (1a, 1b, 2a, 2b, 2u, 3a, 3b, 3u, 4, 4e, 4f) and both PDF/UA versions, use the local
+binary with Node 26 from `examples/typescript`:
+
+```sh
+ERD_REPORT_RENDERER=/path/to/erd-report-render node pdf-profiles.ts
+```
+
+The script prints the temporary output directory. It supplies `resources/notes.txt` as a
+supplement for PDF/A-4f. Validate the generated files separately with a conformance checker
+such as veraPDF before relying on them for archival or accessibility requirements.
 
 ## Quick start
 
@@ -164,7 +193,7 @@ Routes of the demo server:
 
 | Folder | What is in it |
 |---|---|
-| `designer/` | The report designer v2.9.5 (browser script, stylesheet, fonts, schema). |
+| `designer/` | The report designer built from the TSVM revision in `PROVENANCE` (browser script, stylesheet, fonts, schema). |
 | `report-server/` | The report server 1.3.0 release: binaries for linux/amd64 and linux/arm64, fonts, Dockerfile, licences and provenance. Compose builds `erd-report-server:1.3.0` from this folder. |
 | `sdk/typescript/` | The TypeScript SDK. |
 | `sdk/python/` | The Python SDK. |
@@ -200,3 +229,18 @@ A licence for this repo is not added yet; it will be added last. The files in `d
 keep the terms of the designer release they come from (see `designer/NOTICE.txt` and
 `designer/PROVENANCE`). Host the designer with its own application; do not publish it on a
 public CDN.
+
+## Shared report examples
+
+The canonical gallery is `ERD-TSVM/examples/reports/gallery/`. Read its README
+before changing a design, its sample data or menu metadata. Treat `shared/examples/` as generated. All demo servers share these files.
+
+From this repository root with Node 26 and sibling checkouts, run
+
+```sh
+node ../ERD-TSVM/scripts/sync-report-examples.mjs --write --reporting .
+node ../ERD-TSVM/scripts/sync-report-examples.mjs --check --reporting .
+```
+
+Review local changes before writing. Run the full sync in ERD-TSVM for every
+gallery change and include the generated files in each downstream release.

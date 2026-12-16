@@ -1,0 +1,29 @@
+{
+  "company": {
+    "name": "Taxi Centraal",
+    "address": "Stationsplein 4, Antwerp",
+    "licence": "TX-2019-0451",
+    "driver": "Driver: Karim B."
+  },
+  "trip": {
+    "number": "#77120",
+    "startedAt": "2026-11-19T07:42:00",
+    "vehicle": "Skoda Octavia",
+    "from": "Station Antwerpen-Centraal",
+    "to": "Havenlaan 88",
+    "km": 6.4
+  },
+  "fare": {
+    "base": 9.4,
+    "waiting": 1.8,
+    "total": 13.6
+  },
+  "payment": {
+    "method": "Card",
+    "paid": 13.6
+  },
+  "footer": {
+    "thanks": "Thank you for riding with us",
+    "note": "Lost something? Call 03 000 00 01"
+  }
+}

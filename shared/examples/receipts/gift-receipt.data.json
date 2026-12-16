@@ -1,0 +1,30 @@
+{
+  "shop": {
+    "name": "De Hoek",
+    "address": "Kerkstraat 12",
+    "postcode": "8911 AB",
+    "city": "Leeuwarden"
+  },
+  "ticket": {
+    "number": "#004219",
+    "dateTime": "2026-11-19T15:02:00",
+    "channel": "Gift receipt",
+    "order": "WEB-88214"
+  },
+  "items": [
+    {
+      "qty": 1,
+      "description": "Cappuccino cup set, 4 pieces"
+    },
+    {
+      "qty": 1,
+      "description": "Coffee beans 1 kg"
+    }
+  ],
+  "totals": {},
+  "payment": {},
+  "footer": {
+    "exchange": "Exchange within 30 days with this receipt",
+    "note": "Gift receipt - no prices shown"
+  }
+}

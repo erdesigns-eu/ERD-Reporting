@@ -1,7 +1,11 @@
-release=designer-v2.9.5
+release=designer-v0.0.0-dev.fceb724c811e
 component=designer
-published_at=20261130T182035Z
-commit=7d99f1db252b2bc3e227a9f3787f6e43990c38d8
-built_on=macos
-tree=67472949026032eb7ce4c8ac2bf26da0098a946c
+archive=erd-report-designer-fceb724c811e.zip
+upstream_tree=fceb724c811e983c7440338d1dbbc0357771539a
+built_from=f2b0f5d160d260a730a7114d95d30343e79fbbc8
+built_at=2026-12-16T11:26:37Z
+node=v26.15.0
+pnpm=8.15.5
+esbuild=0.27.2
+javascript-obfuscator=5.7.0
 hub_protocol_version=1

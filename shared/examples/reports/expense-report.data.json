@@ -1,0 +1,46 @@
+{
+  "document": {
+    "number": "EXP-2026-0188",
+    "periodLabel": "October 2026",
+    "submittedOn": "2026-11-02",
+    "costCentre": "ENG-ATLAS",
+    "currency": "EUR",
+    "advance": 250.0,
+    "approval": "Approved by the engineering lead on 2026-11-04.",
+    "receipts": "All receipts are attached to the claim in the portal.",
+    "footerNote": "Reimbursed with the next payroll run.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · finance@erdesigns.be"
+  },
+  "party": {
+    "name": "Lotte de Vries",
+    "number": "ERD-0142",
+    "role": "Embedded engineer",
+    "department": "Engineering"
+  },
+  "lines": [
+    {
+      "bookedOn": "2026-10-06",
+      "category": "Travel",
+      "description": "Return train Antwerp - Gothenburg",
+      "amount": 312.4
+    },
+    {
+      "bookedOn": "2026-10-06",
+      "category": "Lodging",
+      "description": "Hotel, two nights",
+      "amount": 236.0
+    },
+    {
+      "bookedOn": "2026-10-07",
+      "category": "Meals",
+      "description": "Working lunch with the supplier",
+      "amount": 48.6
+    },
+    {
+      "bookedOn": "2026-10-07",
+      "category": "Materials",
+      "description": "Prototype connectors",
+      "amount": 37.95
+    }
+  ]
+}

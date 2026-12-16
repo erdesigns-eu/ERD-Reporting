@@ -1,0 +1,43 @@
+{
+  "bar": {
+    "name": "Koffiebar Zeven",
+    "address": "Vlasmarkt 7",
+    "postcode": "2000",
+    "city": "Antwerp"
+  },
+  "ticket": {
+    "number": "#0231",
+    "dateTime": "2026-11-19T08:05:00",
+    "barista": "Noor",
+    "channel": "Counter",
+    "pickup": "Order #0231 is ready at the bar"
+  },
+  "items": [
+    {
+      "qty": 2,
+      "description": "Flat white",
+      "amount": 7.0
+    },
+    {
+      "qty": 1,
+      "description": "Espresso",
+      "amount": 2.6
+    },
+    {
+      "qty": 2,
+      "description": "Croissant",
+      "amount": 5.6
+    }
+  ],
+  "totals": {
+    "subtotal": 15.2,
+    "total": 15.2
+  },
+  "payment": {
+    "method": "Card",
+    "paid": 15.2
+  },
+  "footer": {
+    "note": "Oat milk available on request"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "shop": {
+    "name": "De Hoek",
+    "address": "Kerkstraat 12",
+    "postcode": "8911 AB",
+    "city": "Leeuwarden",
+    "vatId": "NL123456789B01"
+  },
+  "ticket": {
+    "number": "#004220",
+    "dateTime": "2026-11-19T16:10:00",
+    "original": "#004217",
+    "register": "2",
+    "reason": "Wrong size"
+  },
+  "items": [
+    {
+      "qty": 1,
+      "description": "Tosti ham kaas",
+      "amount": 6.5
+    },
+    {
+      "qty": 1,
+      "description": "Fles water 0,5 l",
+      "amount": 2.4
+    }
+  ],
+  "totals": {
+    "returned": 8.9,
+    "refunded": 8.9
+  },
+  "payment": {
+    "method": "Back on card",
+    "refunded": 8.9
+  },
+  "footer": {
+    "note": "Refunds appear on your statement within 3 working days",
+    "web": "www.dehoek.example"
+  }
+}

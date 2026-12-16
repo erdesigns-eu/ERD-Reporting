@@ -1,0 +1,121 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "equipment-cable-label",
+    "name": "Equipment cable label",
+    "description": "A cable label: the port tag, the device it belongs to, the port and patch-panel position, with a barcode of the tag."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          },
+          "text": "EQUIPMENT",
+          "size": 10,
+          "bold": true
+        },
+        {
+          "id": "primary",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 36,
+            "width": 252,
+            "height": 26
+          },
+          "text": "",
+          "expression": "device.tag",
+          "size": 18,
+          "bold": true
+        },
+        {
+          "id": "line-0",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 70,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "device.name",
+          "size": 12
+        },
+        {
+          "id": "line-1",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 90,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Port: ', device.port)",
+          "size": 12
+        },
+        {
+          "id": "line-2",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 110,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Patch panel: ', device.patchPanel)",
+          "size": 12
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 136,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "text": "",
+          "expression": "device.tag",
+          "frame": {
+            "x": 18,
+            "y": 300,
+            "width": 252,
+            "height": 96
+          }
+        }
+      ]
+    }
+  ]
+}

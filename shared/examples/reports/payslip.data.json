@@ -1,0 +1,45 @@
+{
+  "document": {
+    "number": "PS-2026-11-0142",
+    "periodLabel": "November 2026",
+    "paidOn": "2026-11-25",
+    "currency": "EUR",
+    "deductions": 1784.35,
+    "note": "Includes 12 overtime hours at 125%.",
+    "questions": "Payroll answers within two working days.",
+    "footerNote": "This payslip is generated automatically and needs no signature.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · payroll@erdesigns.be"
+  },
+  "party": {
+    "name": "Lotte de Vries",
+    "number": "ERD-0142",
+    "role": "Embedded engineer",
+    "department": "Engineering"
+  },
+  "lines": [
+    {
+      "description": "Base salary",
+      "hours": 168,
+      "rate": 32.5,
+      "amount": 5460.0
+    },
+    {
+      "description": "Overtime 125%",
+      "hours": 12,
+      "rate": 40.63,
+      "amount": 487.5
+    },
+    {
+      "description": "Travel allowance",
+      "hours": 21,
+      "rate": 8.4,
+      "amount": 176.4
+    },
+    {
+      "description": "Remote-work allowance",
+      "hours": 1,
+      "rate": 40.0,
+      "amount": 40.0
+    }
+  ]
+}

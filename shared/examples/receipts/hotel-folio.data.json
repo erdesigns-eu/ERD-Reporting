@@ -1,0 +1,50 @@
+{
+  "hotel": {
+    "name": "Hotel De Witte Lelie",
+    "address": "Keizerstraat 10",
+    "postcode": "2000",
+    "city": "Antwerp",
+    "vatId": "BE0987654321"
+  },
+  "guest": {
+    "name": "Meridian Systems BV"
+  },
+  "stay": {
+    "room": "304",
+    "from": "2026-11-16",
+    "to": "2026-11-19",
+    "nights": 3
+  },
+  "items": [
+    {
+      "qty": 3,
+      "description": "Room 304, per night",
+      "amount": 435.0
+    },
+    {
+      "qty": 3,
+      "description": "Breakfast",
+      "amount": 54.0
+    },
+    {
+      "qty": 1,
+      "description": "Minibar",
+      "amount": 12.5
+    },
+    {
+      "qty": 2,
+      "description": "Parking, per day",
+      "amount": 40.0
+    }
+  ],
+  "totals": {
+    "room": 435.0,
+    "extras": 106.5,
+    "total": 541.5,
+    "balance": 541.5
+  },
+  "footer": {
+    "thanks": "Thank you for staying with us",
+    "note": "Invoices are sent by e-mail"
+  }
+}

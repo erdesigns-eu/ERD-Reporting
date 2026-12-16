@@ -52,5 +52,95 @@
     "category": "Analytics",
     "name": "Sales summary",
     "description": "A landscape A4 management summary: key figures, a bar chart of revenue by month and a donut of revenue by channel in the report header, and a top-products detail band."
+  },
+  {
+    "slug": "statement-camt053",
+    "category": "Business",
+    "name": "Bank statement (camt.053)",
+    "description": "A bank account statement: the account holder and period, one line per movement with the balance after it, and the closing balance. The same movements export as a camt.053 XML file through exportOptions.iso20022."
+  },
+  {
+    "slug": "european-invoice",
+    "category": "Business",
+    "name": "European invoice",
+    "description": "An EU invoice with VAT numbers, Peppol endpoints, a SEPA QR with Belgian structured communication, and exportOptions mappings for Factur-X (EN 16931) and Peppol BIS Billing 3.0 UBL. Builds the files only: no Access Point delivery or bank transmission."
+  },
+  {
+    "slug": "sepa-payment-run",
+    "category": "Business",
+    "name": "SEPA payment run",
+    "description": "A SEPA credit transfer payment run with debtor account, execution date, beneficiaries, IBANs and remittance information, mapped to ISO 20022 pain.001 in exportOptions.iso20022."
+  },
+  {
+    "slug": "sales-lines-export",
+    "category": "Business",
+    "name": "Sales lines export",
+    "description": "A landscape sales-line report with one table of invoice lines and a total, and exportOptions.tabular so the same table downloads as CSV, TSV or JSON."
+  },
+  {
+    "slug": "sepa-direct-debit-run",
+    "category": "Business",
+    "name": "SEPA direct debit run",
+    "description": "A SEPA direct debit collection run with creditor, mandate, debtor, IBAN and remittance information, mapped to ISO 20022 pain.008 in exportOptions.iso20022."
+  },
+  {
+    "slug": "notice-pdfua1",
+    "category": "Compliance",
+    "name": "PDF/UA-1 service notice",
+    "description": "Render as PDF for PDF/UA-1. A single reading column with explicit language, heading levels and a bound maintenance window."
+  },
+  {
+    "slug": "notice-pdfua2",
+    "category": "Compliance",
+    "name": "PDF/UA-2 service notice",
+    "description": "Render as PDF for PDF/UA-2. A single reading column with explicit language, heading levels and a bound maintenance window."
+  },
+  {
+    "slug": "notice-pdfa2u",
+    "category": "Compliance",
+    "name": "PDF/A-2u service notice",
+    "description": "Render as PDF for PDF/A-2u. A single reading column with explicit language, heading levels and a bound maintenance window."
+  },
+  {
+    "slug": "quote-estimate",
+    "category": "Sales",
+    "name": "Quotation",
+    "description": "A quotation: prepared-for block, priced lines, the total and its validity, and the terms the price stands on."
+  },
+  {
+    "slug": "credit-note",
+    "category": "Finance",
+    "name": "Credit note",
+    "description": "A credit note: the invoice it corrects, the credited lines, the amount including VAT and the reason for the credit."
+  },
+  {
+    "slug": "payslip",
+    "category": "Payroll",
+    "name": "Payslip",
+    "description": "A monthly payslip: employee and period block, earnings and deductions per component, and the net pay."
+  },
+  {
+    "slug": "expense-report",
+    "category": "Finance",
+    "name": "Expense report",
+    "description": "An expense claim: the employee and period, each expense with its date and category, and the amount to reimburse."
+  },
+  {
+    "slug": "inventory-stock",
+    "category": "Warehouse",
+    "name": "Stock report",
+    "description": "A stock report: the warehouse and cut-off date, on-hand quantities with the reorder level, and the stock value per line."
+  },
+  {
+    "slug": "project-timesheet",
+    "category": "Projects",
+    "name": "Timesheet",
+    "description": "A weekly timesheet: consultant and client, the hours per day and task, and the billable total for the week."
+  },
+  {
+    "slug": "barcode-symbologies",
+    "category": "Barcode",
+    "name": "Barcode symbologies",
+    "description": "A scannable A4 test sheet: twelve common 1D and 2D symbologies, from Code 128 and EAN-13 to GS1-128, Data Matrix and PDF417."
   }
 ]

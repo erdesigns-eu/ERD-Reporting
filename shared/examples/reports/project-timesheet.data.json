@@ -1,0 +1,58 @@
+{
+  "document": {
+    "number": "TS-2026-0447",
+    "weekLabel": "46 (9 - 13 November 2026)",
+    "client": "Meridian Systems BV",
+    "approver": "J. Peeters",
+    "billable": 34.5,
+    "nonBillable": 5.5,
+    "notes": "Two hours of onboarding for the new mapping tool.",
+    "signOff": "Client signs off within five working days.",
+    "footerNote": "Hours above 40 are invoiced at the agreed overtime rate.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · projects@erdesigns.be"
+  },
+  "party": {
+    "name": "Lotte de Vries",
+    "number": "ERD-0142",
+    "role": "Embedded engineer",
+    "department": "Engineering"
+  },
+  "lines": [
+    {
+      "workedOn": "2026-11-09",
+      "project": "Atlas",
+      "task": "Report template build",
+      "hours": 7.5
+    },
+    {
+      "workedOn": "2026-11-10",
+      "project": "Atlas",
+      "task": "Report template build",
+      "hours": 8.0
+    },
+    {
+      "workedOn": "2026-11-11",
+      "project": "Atlas",
+      "task": "Data mapping workshop",
+      "hours": 6.0
+    },
+    {
+      "workedOn": "2026-11-12",
+      "project": "Atlas",
+      "task": "Label layout review",
+      "hours": 8.0
+    },
+    {
+      "workedOn": "2026-11-13",
+      "project": "Internal",
+      "task": "Onboarding mapping tool",
+      "hours": 5.0
+    },
+    {
+      "workedOn": "2026-11-13",
+      "project": "Atlas",
+      "task": "Revision round",
+      "hours": 5.5
+    }
+  ]
+}

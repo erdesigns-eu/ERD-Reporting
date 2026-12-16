@@ -1,0 +1,163 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "gs1-pallet-label",
+    "name": "GS1 pallet label",
+    "description": "A 4 x 6 inch pallet label: the SSCC, contents and destination, with a GS1-128 barcode that carries the SSCC in application identifier 00."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4,
+      "gap": 3
+    }
+  },
+  "dataSchema": {
+    "type": "object",
+    "properties": {
+      "pallet": {
+        "type": "object",
+        "title": "Pallet",
+        "properties": {
+          "sscc": {
+            "type": "string",
+            "title": "SSCC (18 digits)"
+          },
+          "contents": {
+            "type": "string",
+            "title": "Contents"
+          },
+          "quantity": {
+            "type": "string",
+            "title": "Quantity"
+          },
+          "destination": {
+            "type": "string",
+            "title": "Destination"
+          }
+        }
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "PALLET / SSCC",
+          "size": 10,
+          "bold": true,
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          }
+        },
+        {
+          "id": "sscc",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 18,
+          "bold": true,
+          "text": "",
+          "expression": "pallet.sscc",
+          "frame": {
+            "x": 18,
+            "y": 34,
+            "width": 252,
+            "height": 26
+          }
+        },
+        {
+          "id": "contents",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 12,
+          "text": "",
+          "expression": "pallet.contents",
+          "frame": {
+            "x": 18,
+            "y": 68,
+            "width": 252,
+            "height": 18
+          }
+        },
+        {
+          "id": "quantity",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 12,
+          "text": "",
+          "expression": "concat('Quantity: ', pallet.quantity)",
+          "frame": {
+            "x": 18,
+            "y": 88,
+            "width": 252,
+            "height": 18
+          }
+        },
+        {
+          "id": "destination",
+          "kind": "text",
+          "font": "Roboto",
+          "size": 12,
+          "text": "",
+          "expression": "concat('To: ', pallet.destination)",
+          "frame": {
+            "x": 18,
+            "y": 108,
+            "width": 252,
+            "height": 18
+          }
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 136,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "ai",
+          "kind": "text",
+          "font": "Roboto",
+          "text": "GS1-128  ·  AI (00)",
+          "size": 8,
+          "frame": {
+            "x": 18,
+            "y": 252,
+            "width": 252,
+            "height": 12
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "gs1_128",
+          "font": "Roboto",
+          "text": "",
+          "expression": "concat('(00)', pallet.sscc)",
+          "frame": {
+            "x": 18,
+            "y": 268,
+            "width": 252,
+            "height": 100
+          }
+        }
+      ]
+    }
+  ]
+}

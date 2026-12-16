@@ -1,0 +1,107 @@
+{
+  "message": {
+    "id": "SDD-2026-1016",
+    "createdAt": "2026-10-16T09:15:00"
+  },
+  "creditor": {
+    "name": "ERDesigns BV",
+    "street": "Kaaistraat 12",
+    "postcode": "2000",
+    "city": "Antwerpen",
+    "country": "BE",
+    "iban": "BE68539007547034",
+    "bic": "GEBABEBB",
+    "id": "BE68ZZZ0123456789"
+  },
+  "collections": [
+    {
+      "id": "COLL-2026-1016",
+      "collectionDate": "2026-10-22",
+      "batchBooking": true,
+      "sddScheme": "CORE",
+      "creditorId": "BE68ZZZ0123456789",
+      "debits": [
+        {
+          "amount": "980.00",
+          "currency": "EUR",
+          "endToEndId": "SDD-2026-0001",
+          "remittance": "Invoice 2026-0801",
+          "mandateId": "MD-2024-041",
+          "mandateSignatureDate": "2024-03-12",
+          "sequenceType": "RCUR",
+          "debtorName": "Kade Techniek BV",
+          "debtorStreet": "Nieuwpoortlaan 40",
+          "debtorPostcode": "9000",
+          "debtorCity": "Gent",
+          "debtorCountry": "BE",
+          "debtorIban": "BE68539007547034",
+          "debtorBic": "KREDBEBB"
+        },
+        {
+          "amount": "290.00",
+          "currency": "EUR",
+          "endToEndId": "SDD-2026-0002",
+          "remittance": "Invoice 2026-0802",
+          "mandateId": "MD-2024-042",
+          "mandateSignatureDate": "2024-04-02",
+          "sequenceType": "RCUR",
+          "debtorName": "Antwerp Cloud Services NV",
+          "debtorStreet": "Meir 100",
+          "debtorPostcode": "2000",
+          "debtorCity": "Antwerpen",
+          "debtorCountry": "BE",
+          "debtorIban": "BE68539007547034",
+          "debtorBic": "GEBABEBB"
+        },
+        {
+          "amount": "480.00",
+          "currency": "EUR",
+          "endToEndId": "SDD-2026-0003",
+          "remittance": "Invoice 2026-0803",
+          "mandateId": "MD-2024-043",
+          "mandateSignatureDate": "2024-05-20",
+          "sequenceType": "RCUR",
+          "debtorName": "Scheldt Logistics BV",
+          "debtorStreet": "Noordkasteel Oost 6",
+          "debtorPostcode": "2030",
+          "debtorCity": "Antwerpen",
+          "debtorCountry": "BE",
+          "debtorIban": "BE68539007547034",
+          "debtorBic": "KREDBEBB"
+        },
+        {
+          "amount": "180.00",
+          "currency": "EUR",
+          "endToEndId": "SDD-2026-0004",
+          "remittance": "Invoice 2026-0804",
+          "mandateId": "MD-2024-044",
+          "mandateSignatureDate": "2024-06-11",
+          "sequenceType": "RCUR",
+          "debtorName": "Studio Noord BV",
+          "debtorStreet": "Rue du Nord 18",
+          "debtorPostcode": "1000",
+          "debtorCity": "Brussel",
+          "debtorCountry": "BE",
+          "debtorIban": "BE68539007547034",
+          "debtorBic": "GEBABEBB"
+        },
+        {
+          "amount": "640.00",
+          "currency": "EUR",
+          "endToEndId": "SDD-2026-0005",
+          "remittance": "Invoice 2026-0805",
+          "mandateId": "MD-2024-045",
+          "mandateSignatureDate": "2024-07-03",
+          "sequenceType": "RCUR",
+          "debtorName": "Harbour Data NV",
+          "debtorStreet": "Havenlaan 22",
+          "debtorPostcode": "3011 AA",
+          "debtorCity": "Rotterdam",
+          "debtorCountry": "NL",
+          "debtorIban": "NL91ABNA0417164300",
+          "debtorBic": "ABNANL2A"
+        }
+      ]
+    }
+  ]
+}

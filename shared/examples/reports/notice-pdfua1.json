@@ -1,0 +1,107 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "notice-pdfua1",
+    "name": "PDF/UA-1 service notice",
+    "description": "Render as PDF for PDF/UA-1. A single reading column with explicit language, heading levels and a bound maintenance window."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-US"
+  },
+  "pages": [
+    {
+      "id": "notice",
+      "width": 595,
+      "height": 842,
+      "elements": [
+        {
+          "id": "line0",
+          "kind": "text",
+          "frame": {
+            "x": 48,
+            "y": 50,
+            "width": 490,
+            "height": 28
+          },
+          "size": 16,
+          "font": "Arimo",
+          "text": "Annual service notice",
+          "accessibleRole": "heading1",
+          "styleName": "house-subtitle"
+        },
+        {
+          "id": "line1",
+          "kind": "text",
+          "frame": {
+            "x": 48,
+            "y": 94,
+            "width": 490,
+            "height": 28
+          },
+          "size": 16,
+          "font": "Arimo",
+          "text": "Service window",
+          "accessibleRole": "heading2"
+        },
+        {
+          "id": "line2",
+          "kind": "text",
+          "frame": {
+            "x": 48,
+            "y": 138,
+            "width": 490,
+            "height": 28
+          },
+          "size": 11,
+          "font": "Arimo",
+          "text": "",
+          "expression": "notice.window"
+        },
+        {
+          "id": "line3",
+          "kind": "text",
+          "frame": {
+            "x": 48,
+            "y": 182,
+            "width": 490,
+            "height": 28
+          },
+          "size": 16,
+          "font": "Arimo",
+          "text": "Support",
+          "accessibleRole": "heading2"
+        },
+        {
+          "id": "line4",
+          "kind": "text",
+          "frame": {
+            "x": 48,
+            "y": 226,
+            "width": 490,
+            "height": 28
+          },
+          "size": 11,
+          "font": "Arimo",
+          "text": "Your local support team is available throughout the upgrade."
+        }
+      ]
+    }
+  ],
+  "exportOptions": {
+    "pdf": {
+      "pdfUACompatibility": "pdfUA1"
+    }
+  },
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    }
+  ]
+}

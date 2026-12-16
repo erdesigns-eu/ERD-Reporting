@@ -60,6 +60,18 @@
     "description": "A DYMO S0904980 roll: 104.4 x 159.4 mm of liner with 101.6 x 152.4 mm printable, which is what the page is. Carrier, recipient and sender blocks above a Code 128 of the tracking number. A DYMO label names its roll by SKU and the page is the roll’s printable area, not its liner — the head cannot reach the difference."
   },
   {
+    "slug": "dymo-address",
+    "category": "Office",
+    "name": "Large address (DYMO 99012)",
+    "description": "A portrait DYMO 99012 address label with a recipient and three address lines inside the printable area."
+  },
+  {
+    "slug": "dymo-badge",
+    "category": "Events",
+    "name": "Name badge (DYMO 99014)",
+    "description": "A portrait DYMO 99014 event badge with attendee details, a QR code and the ticket number."
+  },
+  {
     "slug": "dymo-multipurpose",
     "category": "Office",
     "name": "Multipurpose (DYMO 11354)",
@@ -82,5 +94,83 @@
     "category": "Facilities",
     "name": "Visitor pass (EPL2)",
     "description": "A 100 x 50 mm EPL2 label at 8 dots/mm: visitor name and host as text, a framed date box, and a Code 128 of the pass number the printer generates itself."
+  },
+  {
+    "slug": "shipping-cpcl",
+    "category": "Logistics",
+    "name": "Mobile shipping label (CPCL)",
+    "description": "A 50 × 30 mm shipping label with a bound recipient and town for mobile CPCL printers."
+  },
+  {
+    "slug": "parcel-shipping-label",
+    "category": "Logistics",
+    "name": "Parcel shipping label",
+    "description": "A 4 x 6 inch shipping label: the recipient block, the order reference and a Code 128 tracking barcode for the parcel."
+  },
+  {
+    "slug": "product-ean13-label",
+    "category": "Retail",
+    "name": "EAN-13 product label",
+    "description": "A 50 x 30 mm retail label: product name, price, an EAN-13 symbol for the till and a QR code to the product page."
+  },
+  {
+    "slug": "return-address-label",
+    "category": "Logistics",
+    "name": "Return address label",
+    "description": "A return label: the sender block, the RMA number and a Code 128 barcode the returns desk scans."
+  },
+  {
+    "slug": "product-label",
+    "category": "Retail",
+    "name": "Product label",
+    "description": "A product label: the product name, SKU, batch and price, with a Code 128 barcode of the SKU."
+  },
+  {
+    "slug": "shelf-price-label",
+    "category": "Retail",
+    "name": "Shelf price label",
+    "description": "A shelf label: the price as the large value, the unit and promotion, and a barcode of the SKU."
+  },
+  {
+    "slug": "asset-tag-label",
+    "category": "Facility",
+    "name": "Asset tag",
+    "description": "An asset tag: the asset number as the key value, what the asset is, where it lives and a Code 128 barcode of its number."
+  },
+  {
+    "slug": "pallet-label",
+    "category": "Warehouse",
+    "name": "Pallet label",
+    "description": "A pallet label: the SSCC as the key value, the contents, the piece count and a Code 128 barcode of the SSCC."
+  },
+  {
+    "slug": "fragile-handling-label",
+    "category": "Logistics",
+    "name": "Fragile handling label",
+    "description": "A handling label: FRAGILE and HANDLE WITH CARE, the order, contents and piece count, and a barcode of the order."
+  },
+  {
+    "slug": "gs1-pallet-label",
+    "category": "Warehouse",
+    "name": "GS1 pallet label",
+    "description": "A 4 x 6 inch pallet label: the SSCC, contents and destination, with a GS1-128 barcode that carries the SSCC in application identifier 00."
+  },
+  {
+    "slug": "qr-tracking-label",
+    "category": "Logistics",
+    "name": "QR tracking label",
+    "description": "A tracking label with a QR code that opens the carrier's tracking page, plus the tracking number and carrier."
+  },
+  {
+    "slug": "sample-specimen-label",
+    "category": "Laboratory",
+    "name": "Sample specimen label",
+    "description": "A specimen label: the sample number as the key value, when it was collected, what it is and which tests are ordered."
+  },
+  {
+    "slug": "equipment-cable-label",
+    "category": "Facility",
+    "name": "Equipment cable label",
+    "description": "A cable label: the port tag, the device it belongs to, the port and patch-panel position, with a barcode of the tag."
   }
 ]

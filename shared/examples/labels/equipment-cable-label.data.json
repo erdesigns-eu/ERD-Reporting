@@ -1,0 +1,8 @@
+{
+  "device": {
+    "tag": "NET-B2-SW14-P07",
+    "name": "Access switch, rack B2",
+    "port": "Gi1/0/7",
+    "patchPanel": "PP-14 port 7"
+  }
+}

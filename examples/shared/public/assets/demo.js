@@ -7,7 +7,7 @@ const KIND = document.body.dataset.demo;
 
 // Only these formats can be previewed in the browser. Every other format
 // is download-only: the preview stays as it was.
-const PREVIEW_FORMATS = ['png', 'pdf'];
+const PREVIEW_FORMATS = ['png', 'jpeg', 'webp', 'pdf', 'facturx'];
 
 const CONFIGS = {
   report: {
@@ -15,12 +15,18 @@ const CONFIGS = {
     composition: { mode: 'report' },
     templateButton: false,
     unit: ['page', 'pages'],
-    outputs: [
+    outputs: ({ exportOptions = {} }) => [
       { format: 'png', label: 'PNG (preview)' },
       { format: 'pdf', label: 'PDF' },
       { format: 'docx', label: 'DOCX' },
       { format: 'xlsx', label: 'XLSX' },
       { format: 'html', label: 'HTML' },
+      { format: 'jpeg', label: 'JPEG' },
+      { format: 'webp', label: 'WebP' },
+      ...(exportOptions.peppol ? [{ format: 'peppol', label: 'Peppol UBL' }] : []),
+      ...(exportOptions.facturX ? [{ format: 'facturx', label: 'Factur-X' }] : []),
+      ...(exportOptions.iso20022 ? [{ format: 'iso20022', label: 'ISO 20022' }] : []),
+      ...(exportOptions.tabular ? ['csv', 'tsv', 'json'].map(format => ({ format, label: format.toUpperCase() })) : []),
     ],
   },
   label: {
@@ -370,7 +376,7 @@ async function render(format) {
 
 function showPreview(format, url) {
   clearPreview();
-  if (format === 'pdf') {
+  if (format === 'pdf' || format === 'facturx') {
     const frame = document.createElement('iframe');
     frame.src = url;
     frame.title = 'PDF preview';
@@ -387,7 +393,8 @@ function download() {
   if (!state.download || !state.current) return;
   const link = document.createElement('a');
   link.href = state.download.url;
-  link.download = `${state.current.slug}.${state.download.format}`;
+  const extensions = { facturx: 'pdf', peppol: 'xml', iso20022: 'xml' };
+  link.download = `${state.current.slug}.${extensions[state.download.format] ?? state.download.format}`;
   document.body.append(link);
   link.click();
   link.remove();

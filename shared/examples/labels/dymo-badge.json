@@ -1,0 +1,128 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "dymo-badge",
+    "name": "Name badge (99014)",
+    "description": "A portrait DYMO 99014 event badge with attendee details, a QR code and the ticket number."
+  },
+  "target": {
+    "kind": "label",
+    "language": "dymo",
+    "media": {
+      "sku": "99014"
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 145.92,
+      "height": 266.16,
+      "elements": [
+        {
+          "id": "event",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 7.5,
+          "frame": {
+            "x": 7,
+            "y": 16,
+            "width": 132,
+            "height": 14
+          },
+          "expression": "badge.event",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "direction": "horizontal",
+          "thickness": 0.4,
+          "frame": {
+            "x": 7,
+            "y": 34,
+            "width": 132,
+            "height": 2
+          }
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 15,
+          "frame": {
+            "x": 7,
+            "y": 53,
+            "width": 132,
+            "height": 23
+          },
+          "expression": "badge.name",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "id": "role",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 7,
+            "y": 82,
+            "width": 132,
+            "height": 15
+          },
+          "expression": "badge.role",
+          "align": "center"
+        },
+        {
+          "id": "org",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 10,
+          "frame": {
+            "x": 7,
+            "y": 99,
+            "width": 132,
+            "height": 15
+          },
+          "expression": "badge.organisation",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "id": "qr",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "text": "",
+          "expression": "badge.ticket",
+          "frame": {
+            "x": 31,
+            "y": 128,
+            "width": 84,
+            "height": 84
+          }
+        },
+        {
+          "id": "ticket",
+          "kind": "text",
+          "font": "Cousine",
+          "text": "",
+          "size": 9,
+          "frame": {
+            "x": 7,
+            "y": 222,
+            "width": 132,
+            "height": 16
+          },
+          "expression": "badge.ticket",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}

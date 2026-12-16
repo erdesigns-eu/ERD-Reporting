@@ -1,0 +1,8 @@
+{
+  "shipment": {
+    "tracking": "3SERD88201456",
+    "carrier": "PostNL",
+    "pieces": "1 of 2",
+    "url": "https://tracking.example.com/3SERD88201456"
+  }
+}

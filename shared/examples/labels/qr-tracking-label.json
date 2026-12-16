@@ -1,0 +1,120 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "qr-tracking-label",
+    "name": "QR tracking label",
+    "description": "A tracking label with a QR code that opens the carrier's tracking page, plus the tracking number and carrier."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          },
+          "text": "TRACKING",
+          "size": 10,
+          "bold": true
+        },
+        {
+          "id": "primary",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 36,
+            "width": 252,
+            "height": 26
+          },
+          "text": "",
+          "expression": "shipment.tracking",
+          "size": 18,
+          "bold": true
+        },
+        {
+          "id": "line-0",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 70,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Carrier: ', shipment.carrier)",
+          "size": 12
+        },
+        {
+          "id": "line-1",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 90,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Pieces: ', shipment.pieces)",
+          "size": 12
+        },
+        {
+          "id": "line-2",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 110,
+            "width": 252,
+            "height": 18
+          },
+          "text": "Scan the code for the current status",
+          "size": 12
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 136,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "qr",
+          "text": "",
+          "expression": "shipment.url",
+          "frame": {
+            "x": 94,
+            "y": 292,
+            "width": 100,
+            "height": 100
+          }
+        }
+      ]
+    }
+  ]
+}

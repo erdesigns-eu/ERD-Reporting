@@ -16,5 +16,65 @@
     "category": "Kitchen",
     "name": "Kitchen ticket (80 mm)",
     "description": "An 80 mm ESC/POS kitchen ticket: the table in large type, one line per dish with its quantity, and a QR of the order number the printer draws as dots, ending in a full cut."
+  },
+  {
+    "slug": "retail-shop-receipt",
+    "category": "Retail",
+    "name": "Retail shop receipt",
+    "description": "An 80 mm shop receipt: the shop block, the item lines, the VAT breakdown, the total, the payment and the change."
+  },
+  {
+    "slug": "restaurant-bill",
+    "category": "Hospitality",
+    "name": "Restaurant bill",
+    "description": "An 80 mm restaurant bill: table and waiter, the ordered dishes with quantities, the subtotal, service and total."
+  },
+  {
+    "slug": "kitchen-order-ticket",
+    "category": "Hospitality",
+    "name": "Kitchen order ticket",
+    "description": "An 80 mm kitchen ticket: the order number large, the time, and every item with its quantity and preparation note, without prices."
+  },
+  {
+    "slug": "parking-ticket",
+    "category": "Mobility",
+    "name": "Parking ticket",
+    "description": "A 58 mm parking ticket: the plate, the zone and entry time, the tariff, and a barcode the pay station scans."
+  },
+  {
+    "slug": "hotel-folio",
+    "category": "Hospitality",
+    "name": "Hotel folio",
+    "description": "An 80 mm hotel folio: the guest and room, the nights, every charge with its date, the total and the balance due."
+  },
+  {
+    "slug": "taxi-receipt",
+    "category": "Mobility",
+    "name": "Taxi receipt",
+    "description": "An 80 mm taxi receipt: the driver and licence, the trip from and to, the distance and time, and the fare breakdown."
+  },
+  {
+    "slug": "coffee-bar-order",
+    "category": "Hospitality",
+    "name": "Coffee bar order",
+    "description": "An 80 mm coffee bar receipt: the order number large, the drinks and extras, the total and the pick-up note."
+  },
+  {
+    "slug": "car-wash-receipt",
+    "category": "Mobility",
+    "name": "Car wash receipt",
+    "description": "An 80 mm car wash receipt: the plate and package, the services performed, the total and a loyalty code."
+  },
+  {
+    "slug": "gift-receipt",
+    "category": "Retail",
+    "name": "Gift receipt",
+    "description": "An 80 mm gift receipt: what was bought without prices, the exchange window and a barcode the shop scans."
+  },
+  {
+    "slug": "refund-receipt",
+    "category": "Retail",
+    "name": "Refund receipt",
+    "description": "An 80 mm refund receipt: the original receipt, the returned items with their amounts, the amount refunded and the method."
   }
 ]

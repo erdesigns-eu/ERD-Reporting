@@ -1,0 +1,135 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "parcel-shipping-label",
+    "name": "Parcel shipping label",
+    "description": "A 4 x 6 inch shipping label: the recipient block, the order reference and a Code 128 tracking barcode for the parcel."
+  },
+  "target": {
+    "kind": "label",
+    "language": "zpl",
+    "density": 8,
+    "media": {
+      "width": 101.6,
+      "height": 152.4
+    }
+  },
+  "pages": [
+    {
+      "id": "label-1",
+      "width": 288,
+      "height": 432,
+      "elements": [
+        {
+          "id": "heading",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 16,
+            "width": 252,
+            "height": 14
+          },
+          "text": "SHIP TO",
+          "size": 10,
+          "bold": true
+        },
+        {
+          "id": "primary",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 36,
+            "width": 252,
+            "height": 26
+          },
+          "text": "",
+          "expression": "recipient.name",
+          "size": 18,
+          "bold": true
+        },
+        {
+          "id": "line-0",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 70,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "recipient.street",
+          "size": 12
+        },
+        {
+          "id": "line-1",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 90,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat(recipient.postcode, ' ', recipient.city)",
+          "size": 12
+        },
+        {
+          "id": "line-2",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 110,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "recipient.country",
+          "size": 12
+        },
+        {
+          "id": "line-3",
+          "kind": "text",
+          "font": "Roboto",
+          "frame": {
+            "x": 18,
+            "y": 130,
+            "width": 252,
+            "height": 18
+          },
+          "text": "",
+          "expression": "concat('Ref: ', reference)",
+          "size": 12
+        },
+        {
+          "id": "rule",
+          "kind": "line",
+          "frame": {
+            "x": 18,
+            "y": 156,
+            "width": 252,
+            "height": 1
+          }
+        },
+        {
+          "id": "barcode",
+          "kind": "barcode",
+          "barcodeKind": "code128",
+          "text": "",
+          "expression": "tracking",
+          "frame": {
+            "x": 18,
+            "y": 300,
+            "width": 252,
+            "height": 96
+          }
+        }
+      ]
+    }
+  ]
+}

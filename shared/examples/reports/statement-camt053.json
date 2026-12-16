@@ -1,0 +1,355 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "statement-camt053",
+    "name": "Bank statement (camt.053)",
+    "description": "A bank account statement: the account holder and period, one line per movement with the balance after it, and the closing balance. The same movements export as a camt.053 XML file through exportOptions.iso20022."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Amsterdam"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "header",
+          "kind": "pageHeader",
+          "height": 102,
+          "elements": [
+            {
+              "id": "statement-title",
+              "kind": "text",
+              "text": "Account statement",
+              "frame": {
+                "x": 48,
+                "y": 28,
+                "width": 300,
+                "height": 22
+              },
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "account-line",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(account.holder, '  ·  ', account.iban)",
+              "frame": {
+                "x": 48,
+                "y": 54,
+                "width": 340,
+                "height": 14
+              }
+            },
+            {
+              "id": "period",
+              "kind": "text",
+              "text": "",
+              "expression": "concat(format.date(period.from), ' – ', format.date(period.to))",
+              "frame": {
+                "x": 396,
+                "y": 54,
+                "width": 151,
+                "height": 14
+              },
+              "zIndex": 1
+            },
+            {
+              "id": "col-date",
+              "kind": "text",
+              "text": "Date",
+              "frame": {
+                "x": 48,
+                "y": 78,
+                "width": 72,
+                "height": 14
+              }
+            },
+            {
+              "id": "col-counterparty",
+              "kind": "text",
+              "text": "Counterparty",
+              "frame": {
+                "x": 128,
+                "y": 78,
+                "width": 204,
+                "height": 14
+              }
+            },
+            {
+              "id": "col-reference",
+              "kind": "text",
+              "text": "Ref",
+              "frame": {
+                "x": 336,
+                "y": 78,
+                "width": 60,
+                "height": 14
+              }
+            },
+            {
+              "id": "col-amount",
+              "kind": "text",
+              "text": "Amount",
+              "frame": {
+                "x": 400,
+                "y": 78,
+                "width": 68,
+                "height": 14
+              }
+            },
+            {
+              "id": "col-balance",
+              "kind": "text",
+              "text": "Balance",
+              "frame": {
+                "x": 472,
+                "y": 78,
+                "width": 75,
+                "height": 14
+              }
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 96,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "movement",
+          "kind": "detail",
+          "height": 18,
+          "dataSource": "movements",
+          "elements": [
+            {
+              "id": "booked-on",
+              "kind": "text",
+              "text": "",
+              "expression": "format.date(row.bookedOn)",
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 72,
+                "height": 14
+              }
+            },
+            {
+              "id": "counterparty",
+              "kind": "text",
+              "text": "",
+              "expression": "row.counterparty",
+              "frame": {
+                "x": 128,
+                "y": 2,
+                "width": 204,
+                "height": 14
+              }
+            },
+            {
+              "id": "reference",
+              "kind": "text",
+              "text": "",
+              "expression": "coalesce(row.reference, '—')",
+              "frame": {
+                "x": 336,
+                "y": 2,
+                "width": 60,
+                "height": 14
+              }
+            },
+            {
+              "id": "amount",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.amount, account.currency)",
+              "frame": {
+                "x": 400,
+                "y": 2,
+                "width": 68,
+                "height": 14
+              }
+            },
+            {
+              "id": "balance",
+              "kind": "text",
+              "text": "",
+              "expression": "format.currency(row.balance, account.currency)",
+              "frame": {
+                "x": 472,
+                "y": 2,
+                "width": 75,
+                "height": 14
+              }
+            }
+          ]
+        },
+        {
+          "id": "statement-foot",
+          "kind": "reportFooter",
+          "height": 64,
+          "elements": [
+            {
+              "id": "closing-rule",
+              "kind": "line",
+              "frame": {
+                "x": 320,
+                "y": 8,
+                "width": 227,
+                "height": 1
+              }
+            },
+            {
+              "id": "closing-label",
+              "kind": "richText",
+              "frame": {
+                "x": 320,
+                "y": 18,
+                "width": 120,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "'Closing balance'",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "closing-value",
+              "kind": "richText",
+              "frame": {
+                "x": 447,
+                "y": 18,
+                "width": 100,
+                "height": 20
+              },
+              "spans": [
+                {
+                  "text": "",
+                  "expression": "format.currency(account.closingBalance, account.currency)",
+                  "size": 11,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "id": "movement-count",
+              "kind": "text",
+              "frame": {
+                "x": 48,
+                "y": 18,
+                "width": 260,
+                "height": 14
+              },
+              "text": "",
+              "expression": "account.movementLabel"
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "kind": "pageFooter",
+          "height": 50,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-page",
+              "kind": "pageNumber",
+              "text": "",
+              "expression": "concat('Page ', report.pageNumber())",
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 120,
+                "height": 14
+              }
+            },
+            {
+              "id": "footer-count",
+              "kind": "pageCount",
+              "text": "",
+              "expression": "concat('of ', report.pageCount())",
+              "frame": {
+                "x": 470,
+                "y": 12,
+                "width": 77,
+                "height": 14
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exportOptions": {
+    "iso20022": {
+      "message": "camt053",
+      "mapping": {
+        "messageId": "statement.id",
+        "creationDateTime": "statement.createdAt",
+        "reportId": "statement.id",
+        "iban": "account.iban",
+        "ownerName": "account.holder",
+        "currency": "account.currency",
+        "balances": {
+          "source": "account.balances",
+          "type": "row.type",
+          "amount": "row.amount",
+          "date": "row.date"
+        },
+        "entries": {
+          "source": "movements",
+          "amount": "abs(row.amount)",
+          "credit": "row.amount > 0",
+          "bookingDate": "row.bookedOn",
+          "valueDate": "row.bookedOn",
+          "entryReference": "row.reference",
+          "transactions": {
+            "source": "row.transactions",
+            "counterpartyName": "row.counterparty",
+            "additionalRemittance": "row.reference"
+          }
+        }
+      }
+    }
+  },
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    }
+  ]
+}

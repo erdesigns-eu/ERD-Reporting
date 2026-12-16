@@ -1,0 +1,86 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "dymo-address",
+    "name": "Large address (99012)",
+    "description": "A portrait DYMO 99012 address label with a recipient and three address lines inside the printable area."
+  },
+  "target": {
+    "kind": "label",
+    "language": "dymo",
+    "media": {
+      "sku": "99012"
+    }
+  },
+  "pages": [
+    {
+      "id": "media",
+      "width": 94.08,
+      "height": 230.64,
+      "elements": [
+        {
+          "id": "name",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "size": 8.5,
+          "frame": {
+            "x": 4,
+            "y": 64,
+            "width": 86,
+            "height": 22
+          },
+          "expression": "letter.name",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "id": "address-1",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "letter.address_1",
+          "size": 8,
+          "frame": {
+            "x": 4,
+            "y": 92,
+            "width": 86,
+            "height": 22
+          },
+          "align": "center"
+        },
+        {
+          "id": "address-2",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "letter.address_2",
+          "size": 8,
+          "frame": {
+            "x": 4,
+            "y": 116,
+            "width": 86,
+            "height": 22
+          },
+          "align": "center"
+        },
+        {
+          "id": "address-3",
+          "kind": "text",
+          "font": "Arimo",
+          "text": "",
+          "expression": "letter.address_3",
+          "size": 8,
+          "frame": {
+            "x": 4,
+            "y": 140,
+            "width": 86,
+            "height": 22
+          },
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}

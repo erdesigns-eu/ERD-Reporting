@@ -58,6 +58,7 @@ export type {
   ReportFormat,
   ReportTemplate,
   SigningRequest,
+  StructuredRenderRequest,
   Subreport,
   TabularExportOptions,
   XlsxRenderRequest,

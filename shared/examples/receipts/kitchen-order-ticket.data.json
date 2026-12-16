@@ -1,0 +1,30 @@
+{
+  "shop": {
+    "name": "Brasserie Zeven"
+  },
+  "ticket": {
+    "orderNumber": "ORDER #0188",
+    "table": "12",
+    "service": "Dinner service",
+    "dateTime": "2026-11-18T20:41:00",
+    "waiter": "Milan",
+    "noPrices": "No prices on this ticket"
+  },
+  "items": [
+    {
+      "qty": 2,
+      "description": "Steak frites - one medium, one well done"
+    },
+    {
+      "qty": 1,
+      "description": "Mosselen naturel - no celery"
+    },
+    {
+      "qty": 2,
+      "description": "Crème brûlée - serve together"
+    }
+  ],
+  "footer": {
+    "note": "Fire the mains after the starters"
+  }
+}

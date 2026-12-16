@@ -1,0 +1,36 @@
+{
+  "document": {
+    "number": "CN-2026-0044",
+    "issuedOn": "2026-11-19",
+    "invoiceNumber": "INV-2026-0871",
+    "reason": "Returned units",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "settlement": "Deducted from the next invoice.",
+    "reference": "RMA-2026-007",
+    "footerNote": "The original invoice stays valid for the remaining lines.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · billing@erdesigns.be"
+  },
+  "party": {
+    "name": "Meridian Systems BV",
+    "addressLine1": "Havenlaan 88",
+    "postcode": "1000",
+    "city": "Brussels",
+    "country": "Belgium",
+    "email": "ap@meridian-systems.be"
+  },
+  "lines": [
+    {
+      "description": "DIN-rail enclosure kit, damaged in transit",
+      "quantity": 6,
+      "unitPrice": 12.9,
+      "amount": 77.4
+    },
+    {
+      "description": "M12 sensor cable, wrong length",
+      "quantity": 10,
+      "unitPrice": 7.35,
+      "amount": 73.5
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "sales-lines-export",
+    "name": "Sales lines export",
+    "description": "A landscape sales-line report with one table of invoice lines and a total, and exportOptions.tabular so the same table downloads as CSV, TSV or JSON."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Brussels"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "exportOptions": {
+    "tabular": {
+      "table": "sales-lines"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 842,
+      "height": 595,
+      "margins": {
+        "top": 28,
+        "right": 40,
+        "bottom": 40,
+        "left": 40
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 104,
+          "elements": [
+            {
+              "id": "logo-mark",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 40,
+                "y": 20,
+                "width": 44,
+                "height": 44
+              }
+            },
+            {
+              "id": "company-name",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 11,
+              "frame": {
+                "x": 94,
+                "y": 20,
+                "width": 260,
+                "height": 15
+              },
+              "expression": "company.name",
+              "bold": true,
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "company-street",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 94,
+                "y": 37,
+                "width": 260,
+                "height": 11
+              },
+              "expression": "company.addressLine1",
+              "color": "#444444"
+            },
+            {
+              "id": "company-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 94,
+                "y": 48,
+                "width": 260,
+                "height": 11
+              },
+              "expression": "concat(company.postcode, ' ', company.city, ' · ', company.country)",
+              "color": "#444444"
+            },
+            {
+              "id": "company-vat",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 94,
+                "y": 59,
+                "width": 260,
+                "height": 11
+              },
+              "expression": "concat('VAT ', company.vat, ' · ', company.email)",
+              "color": "#444444"
+            },
+            {
+              "id": "doc-title",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 22,
+              "frame": {
+                "x": 520,
+                "y": 16,
+                "width": 282,
+                "height": 28
+              },
+              "expression": "'SALES LINES EXPORT'",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "doc-subtitle",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 480,
+                "y": 48,
+                "width": 322,
+                "height": 12
+              },
+              "expression": "'Invoice lines · table export'",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "period-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 480,
+                "y": 61,
+                "width": 322,
+                "height": 11
+              },
+              "expression": "concat('Period ', period.label)",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "currency-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 480,
+                "y": 73,
+                "width": 322,
+                "height": 11
+              },
+              "expression": "concat('Currency ', period.currency, ' · ', company.name)",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 94,
+                "width": 762,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "table-body",
+          "kind": "reportHeader",
+          "height": 360,
+          "elements": [
+            {
+              "id": "sales-lines",
+              "kind": "table",
+              "dataSource": "lines",
+              "canGrow": true,
+              "cellPadding": 4,
+              "frame": {
+                "x": 40,
+                "y": 8,
+                "width": 762,
+                "height": 320
+              },
+              "columns": [
+                {
+                  "id": "invoice",
+                  "header": "Invoice",
+                  "value": "row.invoice",
+                  "width": 62
+                },
+                {
+                  "id": "date",
+                  "header": "Date",
+                  "value": "format.date(row.date)",
+                  "width": 70
+                },
+                {
+                  "id": "customer",
+                  "header": "Customer",
+                  "value": "row.customer",
+                  "width": 152
+                },
+                {
+                  "id": "description",
+                  "header": "Description",
+                  "value": "row.description",
+                  "width": 220
+                },
+                {
+                  "id": "quantity",
+                  "header": "Qty",
+                  "value": "row.quantity",
+                  "width": 38,
+                  "align": "end",
+                  "format": "{0:#,##0}"
+                },
+                {
+                  "id": "unit-price",
+                  "header": "Unit price",
+                  "value": "row.unitPrice",
+                  "width": 92,
+                  "align": "end",
+                  "format": "{0:#,##0.00}"
+                },
+                {
+                  "id": "amount",
+                  "header": "Amount",
+                  "value": "row.amount",
+                  "width": 128,
+                  "align": "end",
+                  "format": "{0:#,##0.00}"
+                }
+              ],
+              "totalRows": [
+                {
+                  "cells": [
+                    {
+                      "text": "Total",
+                      "columnSpan": 6,
+                      "align": "end"
+                    },
+                    {
+                      "expression": "format.currency(sum(lines.amount), 'EUR')",
+                      "align": "end"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "table-foot",
+          "kind": "reportFooter",
+          "height": 44,
+          "elements": [
+            {
+              "id": "export-note",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "The CSV, TSV and JSON buttons export this same table with its headers and total. The PDF shows the same rows.",
+              "size": 8,
+              "frame": {
+                "x": 40,
+                "y": 10,
+                "width": 762,
+                "height": 14
+              },
+              "color": "#666666"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 34,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 40,
+                "y": 2,
+                "width": 762,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-company",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "frame": {
+                "x": 40,
+                "y": 9,
+                "width": 560,
+                "height": 12
+              },
+              "expression": "concat(company.name, ' · ', company.addressLine1, ' · ', company.postcode, ' ', company.city, ' · VAT ', company.vat)",
+              "color": "#666666"
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "color": "#666666",
+              "align": "end",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 702,
+                "y": 9,
+                "width": 100,
+                "height": 12
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    }
+  ]
+}

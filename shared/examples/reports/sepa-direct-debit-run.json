@@ -1,0 +1,701 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "sepa-direct-debit-run",
+    "name": "SEPA direct debit run",
+    "description": "A SEPA direct debit collection run with creditor, mandate, debtor, IBAN and remittance information, mapped to ISO 20022 pain.008 in exportOptions.iso20022."
+  },
+  "target": {
+    "kind": "paper"
+  },
+  "defaults": {
+    "locale": "en-GB",
+    "timeZone": "Europe/Brussels"
+  },
+  "assets": [
+    {
+      "id": "logo",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVR42u3bQQ6CQBBE0S7DJWSp94ToPXGpx9AtEMQRYsx0/VkTknrpSYqEVhSee3d6RkWnvd5U8pwyhd6CoezhPyHIIfwaglzCv0OQU/glBLmFnyPIMfwY4RDmxx5AruPPBAAAAAAAAABANHtfcLwMfw/x6M9MAAAAAMDHEBMAAAAApGyCe5oeEwAAAADQBJkAAAAAoOYm+MtmyBUAAACaIE0QAAAAAAAAAAAAAADHKhzB7/JcAfsr4HgNJiszbgiLS1MuCKtrc9kRihYnsyJ8tTqbDWHT8nTtGKXr8y+ctFOHckDyRgAAAABJRU5ErkJggg==",
+      "mediaType": "image/png"
+    }
+  ],
+  "exportOptions": {
+    "iso20022": {
+      "message": "pain008",
+      "mapping": {
+        "messageId": "message.id",
+        "creationDateTime": "message.createdAt",
+        "initiatingParty": "creditor.name",
+        "batches": {
+          "source": "collections",
+          "id": "row.id",
+          "collectionDate": "row.collectionDate",
+          "batchBooking": "row.batchBooking",
+          "sddScheme": "row.sddScheme",
+          "creditorId": "row.creditorId",
+          "creditor": {
+            "name": "creditor.name",
+            "street": "creditor.street",
+            "postCode": "creditor.postcode",
+            "town": "creditor.city",
+            "country": "creditor.country"
+          },
+          "creditorIban": "creditor.iban",
+          "creditorBic": "creditor.bic",
+          "debits": {
+            "source": "row.debits",
+            "amount": "row.amount",
+            "currency": "row.currency",
+            "endToEndId": "row.endToEndId",
+            "remittance": "row.remittance",
+            "mandateId": "row.mandateId",
+            "mandateSignatureDate": "row.mandateSignatureDate",
+            "sequence": "row.sequenceType",
+            "debtor": {
+              "name": "row.debtorName",
+              "street": "row.debtorStreet",
+              "postCode": "row.debtorPostcode",
+              "town": "row.debtorCity",
+              "country": "row.debtorCountry"
+            },
+            "debtorIban": "row.debtorIban",
+            "debtorBic": "row.debtorBic"
+          }
+        }
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "width": 595,
+      "height": 842,
+      "margins": {
+        "top": 28,
+        "right": 48,
+        "bottom": 48,
+        "left": 48
+      },
+      "elements": [],
+      "bands": [
+        {
+          "id": "letterhead",
+          "kind": "pageHeader",
+          "height": 224,
+          "elements": [
+            {
+              "id": "logo-mark",
+              "kind": "image",
+              "assetId": "logo",
+              "frame": {
+                "x": 48,
+                "y": 24,
+                "width": 52,
+                "height": 52
+              }
+            },
+            {
+              "id": "creditor-name",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 12,
+              "frame": {
+                "x": 112,
+                "y": 24,
+                "width": 230,
+                "height": 16
+              },
+              "expression": "creditor.name",
+              "bold": true,
+              "styleName": "house-subtitle"
+            },
+            {
+              "id": "creditor-street",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 43,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "creditor.street",
+              "color": "#444444"
+            },
+            {
+              "id": "creditor-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 56,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "concat(creditor.postcode, ' ', creditor.city, ' · ', creditor.country)",
+              "color": "#444444"
+            },
+            {
+              "id": "creditor-bank",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 112,
+                "y": 69,
+                "width": 230,
+                "height": 12
+              },
+              "expression": "concat('IBAN ', creditor.iban, ' · BIC ', creditor.bic)",
+              "color": "#444444"
+            },
+            {
+              "id": "doc-title",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 24,
+              "frame": {
+                "x": 360,
+                "y": 20,
+                "width": 187,
+                "height": 30
+              },
+              "expression": "'DIRECT DEBIT'",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "doc-subtitle",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 300,
+                "y": 51,
+                "width": 247,
+                "height": 13
+              },
+              "expression": "'SEPA direct debit · ISO 20022 pain.008'",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "message-number",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 11,
+              "frame": {
+                "x": 350,
+                "y": 67,
+                "width": 197,
+                "height": 14
+              },
+              "expression": "concat('No. ', message.id)",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "batch-id",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 83,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Batch ', collections[0].id)",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "collection-date",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 95,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Collection ', format.date(collections[0].collectionDate, 'long'))",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "created-at",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 350,
+                "y": 107,
+                "width": 197,
+                "height": 11
+              },
+              "expression": "concat('Created ', format.dateTime(message.createdAt))",
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "summary-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 108,
+                "width": 200,
+                "height": 12
+              },
+              "expression": "'Creditor account'",
+              "bold": true,
+              "color": "#555555"
+            },
+            {
+              "id": "summary-creditor",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 11,
+              "frame": {
+                "x": 48,
+                "y": 123,
+                "width": 290,
+                "height": 16
+              },
+              "expression": "creditor.name",
+              "bold": true
+            },
+            {
+              "id": "summary-street",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 141,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "creditor.street"
+            },
+            {
+              "id": "summary-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 155,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "concat(creditor.postcode, ' ', creditor.city, ' · ', creditor.country)"
+            },
+            {
+              "id": "summary-bank",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 169,
+                "width": 290,
+                "height": 12
+              },
+              "expression": "concat('IBAN ', creditor.iban, ' · BIC ', creditor.bic)",
+              "color": "#444444"
+            },
+            {
+              "id": "rule-top",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 187,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "col-beneficiary",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 195,
+                "width": 150,
+                "height": 14
+              },
+              "expression": "'Debtor'",
+              "bold": true,
+              "color": "#444444"
+            },
+            {
+              "id": "col-iban",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 204,
+                "y": 195,
+                "width": 115,
+                "height": 14
+              },
+              "expression": "'Mandate'",
+              "bold": true,
+              "color": "#444444"
+            },
+            {
+              "id": "col-remittance",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 326,
+                "y": 195,
+                "width": 115,
+                "height": 14
+              },
+              "expression": "'Remittance'",
+              "bold": true,
+              "color": "#444444"
+            },
+            {
+              "id": "col-amount",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8.5,
+              "frame": {
+                "x": 448,
+                "y": 195,
+                "width": 99,
+                "height": 14
+              },
+              "expression": "'Amount'",
+              "bold": true,
+              "color": "#444444",
+              "align": "end"
+            },
+            {
+              "id": "header-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 217,
+                "width": 499,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "debit",
+          "kind": "detail",
+          "height": 36,
+          "dataSource": "collections[0].debits",
+          "elements": [
+            {
+              "id": "debit-name",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "bold": true,
+              "frame": {
+                "x": 48,
+                "y": 2,
+                "width": 150,
+                "height": 13
+              },
+              "expression": "row.debtorName"
+            },
+            {
+              "id": "debit-city",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "color": "#666666",
+              "frame": {
+                "x": 48,
+                "y": 14,
+                "width": 150,
+                "height": 11
+              },
+              "expression": "concat(row.debtorCity, ' · ', row.debtorCountry)"
+            },
+            {
+              "id": "debit-iban",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7,
+              "color": "#666666",
+              "frame": {
+                "x": 48,
+                "y": 24,
+                "width": 150,
+                "height": 10
+              },
+              "expression": "row.debtorIban"
+            },
+            {
+              "id": "debit-mandate",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 204,
+                "y": 2,
+                "width": 115,
+                "height": 13
+              },
+              "expression": "row.mandateId"
+            },
+            {
+              "id": "debit-mandate-date",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7,
+              "color": "#666666",
+              "frame": {
+                "x": 204,
+                "y": 15,
+                "width": 115,
+                "height": 10
+              },
+              "expression": "concat('Signed ', format.date(row.mandateSignatureDate, 'long'))"
+            },
+            {
+              "id": "debit-remittance",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 326,
+                "y": 2,
+                "width": 115,
+                "height": 13
+              },
+              "expression": "row.remittance"
+            },
+            {
+              "id": "debit-e2e",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7,
+              "color": "#666666",
+              "frame": {
+                "x": 326,
+                "y": 15,
+                "width": 115,
+                "height": 10
+              },
+              "expression": "row.endToEndId"
+            },
+            {
+              "id": "debit-amount",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 9,
+              "frame": {
+                "x": 448,
+                "y": 2,
+                "width": 99,
+                "height": 13
+              },
+              "expression": "format.currency(row.amount, row.currency)"
+            }
+          ]
+        },
+        {
+          "id": "totals",
+          "kind": "reportFooter",
+          "height": 128,
+          "elements": [
+            {
+              "id": "totals-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 0,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "total-label",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "Total collection",
+              "size": 11,
+              "frame": {
+                "x": 48,
+                "y": 14,
+                "width": 300,
+                "height": 18
+              },
+              "bold": true
+            },
+            {
+              "id": "total-value",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 12,
+              "frame": {
+                "x": 448,
+                "y": 14,
+                "width": 99,
+                "height": 18
+              },
+              "expression": "format.currency(sum(collections[0].debits.amount), 'EUR')",
+              "bold": true,
+              "align": "end"
+            },
+            {
+              "id": "note-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 48,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "iso-heading",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "ISO 20022 direct debit",
+              "size": 9,
+              "frame": {
+                "x": 48,
+                "y": 60,
+                "width": 499,
+                "height": 14
+              },
+              "bold": true,
+              "color": "#333333"
+            },
+            {
+              "id": "iso-note",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "Use the ISO 20022 button in the menu to download the pain.008 XML file. It is built from exportOptions.iso20022 and the same data as this page.",
+              "size": 8.5,
+              "frame": {
+                "x": 48,
+                "y": 76,
+                "width": 499,
+                "height": 24
+              },
+              "color": "#555555"
+            },
+            {
+              "id": "iso-mapping-note",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 8,
+              "frame": {
+                "x": 48,
+                "y": 104,
+                "width": 499,
+                "height": 14
+              },
+              "color": "#666666",
+              "expression": "concat('Message type: pain.008.001.08 · SEPA CORE direct debit · Creditor ID ', creditor.id)"
+            }
+          ]
+        },
+        {
+          "id": "page-foot",
+          "kind": "pageFooter",
+          "height": 40,
+          "elements": [
+            {
+              "id": "footer-rule",
+              "kind": "line",
+              "frame": {
+                "x": 48,
+                "y": 4,
+                "width": 499,
+                "height": 1
+              }
+            },
+            {
+              "id": "footer-creditor",
+              "kind": "text",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "frame": {
+                "x": 48,
+                "y": 12,
+                "width": 400,
+                "height": 12
+              },
+              "expression": "concat(creditor.name, ' · ', creditor.street, ' · ', creditor.postcode, ' ', creditor.city)",
+              "color": "#666666"
+            },
+            {
+              "id": "page-no",
+              "kind": "pageNumber",
+              "font": "Roboto",
+              "text": "",
+              "size": 7.5,
+              "color": "#666666",
+              "align": "end",
+              "expression": "concat('Page ', report.pageNumber(), ' of ', report.pageCount())",
+              "frame": {
+                "x": 447,
+                "y": 12,
+                "width": 100,
+                "height": 12
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styleSheet": [
+    {
+      "id": "house-subtitle",
+      "size": 11,
+      "bold": true,
+      "color": "#1f3a5f"
+    }
+  ]
+}

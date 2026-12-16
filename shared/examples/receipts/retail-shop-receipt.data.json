@@ -1,0 +1,51 @@
+{
+  "shop": {
+    "name": "De Hoek",
+    "address": "Kerkstraat 12",
+    "postcode": "8911 AB",
+    "city": "Leeuwarden",
+    "vatId": "NL123456789B01"
+  },
+  "ticket": {
+    "number": "#004217",
+    "dateTime": "2026-11-19T14:32:00",
+    "cashier": "Sanne",
+    "register": "2"
+  },
+  "items": [
+    {
+      "qty": 2,
+      "description": "Cappuccino",
+      "amount": 7.2
+    },
+    {
+      "qty": 1,
+      "description": "Appelgebak",
+      "amount": 4.8
+    },
+    {
+      "qty": 1,
+      "description": "Tosti ham kaas",
+      "amount": 6.5
+    },
+    {
+      "qty": 1,
+      "description": "Fles water 0,5 l",
+      "amount": 2.4
+    }
+  ],
+  "totals": {
+    "subtotal": 20.9,
+    "vat": 1.27,
+    "total": 20.9
+  },
+  "payment": {
+    "method": "Card (contactless)",
+    "tendered": 20.9,
+    "change": 0.0
+  },
+  "footer": {
+    "thanks": "Thank you for your visit",
+    "web": "www.dehoek.example"
+  }
+}

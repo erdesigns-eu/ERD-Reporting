@@ -1,0 +1,47 @@
+{
+  "restaurant": {
+    "name": "Brasserie Zeven",
+    "address": "Vlasmarkt 7",
+    "postcode": "2000",
+    "city": "Antwerp",
+    "vatId": "BE0123456789"
+  },
+  "ticket": {
+    "number": "#0188",
+    "table": "12",
+    "dateTime": "2026-11-18T20:41:00",
+    "waiter": "Milan"
+  },
+  "items": [
+    {
+      "qty": 2,
+      "description": "Steak frites",
+      "amount": 47.0
+    },
+    {
+      "qty": 1,
+      "description": "Mosselen naturel",
+      "amount": 22.5
+    },
+    {
+      "qty": 3,
+      "description": "Tripel 33 cl",
+      "amount": 13.5
+    },
+    {
+      "qty": 2,
+      "description": "Crème brûlée",
+      "amount": 15.0
+    }
+  ],
+  "totals": {
+    "subtotal": 98.0,
+    "service": 7.5,
+    "total": 105.5
+  },
+  "footer": {
+    "thanks": "Thank you and see you soon",
+    "tipNote": "Tip is not included",
+    "note": "Reservations: 03 000 00 00"
+  }
+}

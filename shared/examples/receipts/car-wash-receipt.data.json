@@ -1,0 +1,42 @@
+{
+  "wash": {
+    "name": "Wash Point Noord",
+    "address": "Noorderlaan 200, Antwerp",
+    "hours": "Mon - Sat 08:00 - 19:00"
+  },
+  "vehicle": {
+    "plate": "1-ABC-234",
+    "type": "Estate car"
+  },
+  "ticket": {
+    "number": "#0091",
+    "dateTime": "2026-11-19T11:20:00"
+  },
+  "package": {
+    "name": "Deluxe outside and inside"
+  },
+  "items": [
+    {
+      "qty": 1,
+      "description": "Deluxe wash",
+      "amount": 24.0
+    },
+    {
+      "qty": 1,
+      "description": "Wheel treatment",
+      "amount": 6.0
+    }
+  ],
+  "totals": {
+    "extras": 6.0,
+    "total": 30.0
+  },
+  "payment": {
+    "method": "Card",
+    "paid": 30.0
+  },
+  "footer": {
+    "loyalty": "Loyalty code: WPN-4821",
+    "note": "Every tenth wash is free"
+  }
+}

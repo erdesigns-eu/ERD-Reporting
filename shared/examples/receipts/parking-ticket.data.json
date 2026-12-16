@@ -1,0 +1,22 @@
+{
+  "garage": {
+    "name": "Parkeergarage Centraal",
+    "address": "Stationsplein 1, Antwerp",
+    "hours": "Open 24 hours"
+  },
+  "ticket": {
+    "plate": "1-ABC-234",
+    "zone": "ZONE B",
+    "bay": "BAY 214",
+    "enteredAt": "2026-11-19T09:12:00"
+  },
+  "tariff": {
+    "firstHour": 2.5,
+    "nextHour": 1.8,
+    "dayMax": 14.0
+  },
+  "footer": {
+    "pay": "Pay at the machine before you leave",
+    "note": "Keep this ticket with you"
+  }
+}

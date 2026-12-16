@@ -1,0 +1,57 @@
+{
+  "document": {
+    "number": "ST-2026-0093",
+    "asOf": "2026-11-17",
+    "warehouse": "Antwerp, hall B",
+    "countedBy": "Cycle count, week 46",
+    "currency": "EUR",
+    "belowReorder": "3 of 12 lines",
+    "replenishment": "Orders are placed every Monday for lines below the reorder level.",
+    "cycle": "Full count twice a year, rolling count every week.",
+    "footerNote": "Quantities are physical counts, not reserved stock.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · warehouse@erdesigns.be"
+  },
+  "party": {
+    "name": "ERDesigns warehouse",
+    "addressLine1": "Havenlaan 88",
+    "postcode": "1000",
+    "city": "Brussels"
+  },
+  "lines": [
+    {
+      "sku": "GW-ESP32S3",
+      "description": "ESP32-S3 gateway board",
+      "onHand": 84,
+      "reorderAt": 60,
+      "value": 3570.0
+    },
+    {
+      "sku": "EN-DIN6",
+      "description": "DIN-rail enclosure kit, 6 modules",
+      "onHand": 42,
+      "reorderAt": 50,
+      "value": 541.8
+    },
+    {
+      "sku": "ISO-RS485",
+      "description": "RS-485 isolator module",
+      "onHand": 118,
+      "reorderAt": 40,
+      "value": 2171.2
+    },
+    {
+      "sku": "CAB-M12-5",
+      "description": "M12 sensor cable, 5 m",
+      "onHand": 260,
+      "reorderAt": 100,
+      "value": 1911.0
+    },
+    {
+      "sku": "PSU-24-60",
+      "description": "Industrial PSU 24 V 60 W",
+      "onHand": 36,
+      "reorderAt": 40,
+      "value": 1368.0
+    }
+  ]
+}

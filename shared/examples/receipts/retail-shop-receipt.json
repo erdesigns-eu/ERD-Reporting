@@ -1,0 +1,466 @@
+{
+  "format": "erd-report-template",
+  "templateVersion": 1,
+  "metadata": {
+    "id": "retail-shop-receipt",
+    "name": "Retail shop receipt",
+    "description": "An 80 mm shop receipt: the shop block, the item lines, the VAT breakdown, the total, the payment and the change."
+  },
+  "target": {
+    "kind": "receipt",
+    "receiptLanguage": "escpos",
+    "paperWidth": "80mm",
+    "density": 8,
+    "cut": "partial",
+    "feedBeforeCut": 4
+  },
+  "styleSheet": [
+    {
+      "id": "name",
+      "size": 16,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "id": "c",
+      "size": 8,
+      "align": "center"
+    },
+    {
+      "id": "t",
+      "size": 8.5
+    },
+    {
+      "id": "r",
+      "size": 8.5,
+      "align": "end"
+    },
+    {
+      "id": "b",
+      "size": 9,
+      "bold": true
+    },
+    {
+      "id": "br",
+      "size": 9,
+      "bold": true,
+      "align": "end"
+    },
+    {
+      "id": "thx",
+      "size": 10,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "id": "big",
+      "size": 14,
+      "bold": true
+    },
+    {
+      "id": "bigr",
+      "size": 14,
+      "bold": true,
+      "align": "end"
+    }
+  ],
+  "pages": [
+    {
+      "id": "receipt",
+      "width": 204.0944881889764,
+      "height": 300,
+      "elements": [],
+      "bands": [
+        {
+          "id": "head",
+          "kind": "reportHeader",
+          "height": 154,
+          "elements": [
+            {
+              "id": "shop",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 4,
+                "width": 204.0944881889764,
+                "height": 22
+              },
+              "styleName": "name",
+              "expression": "shop.name",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "addr-0",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 28,
+                "width": 204.0944881889764,
+                "height": 12
+              },
+              "styleName": "c",
+              "expression": "shop.address",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "addr-1",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 40,
+                "width": 204.0944881889764,
+                "height": 12
+              },
+              "styleName": "c",
+              "expression": "concat(shop.postcode, ' ', shop.city)",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "addr-2",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 52,
+                "width": 204.0944881889764,
+                "height": 12
+              },
+              "styleName": "c",
+              "expression": "concat('VAT ', shop.vatId)",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "meta-l-0",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 68,
+                "width": 142.0944881889764,
+                "height": 12
+              },
+              "styleName": "t",
+              "expression": "format.dateTime(ticket.dateTime, 'short', 'short')"
+            },
+            {
+              "id": "meta-v-0",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 68,
+                "width": 62.0,
+                "height": 12
+              },
+              "styleName": "r",
+              "expression": "concat('Receipt ', ticket.number)",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "meta-l-1",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 82,
+                "width": 142.0944881889764,
+                "height": 12
+              },
+              "styleName": "t",
+              "expression": "concat('Cashier: ', ticket.cashier)"
+            },
+            {
+              "id": "meta-v-1",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 82,
+                "width": 62.0,
+                "height": 12
+              },
+              "styleName": "r",
+              "expression": "concat('Register ', ticket.register)",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "head-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 98,
+                "width": 204.0944881889764,
+                "height": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "items",
+          "kind": "detail",
+          "height": 15,
+          "dataSource": "items",
+          "elements": [
+            {
+              "id": "i-qty",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 1.0,
+                "width": 22.0,
+                "height": 13
+              },
+              "styleName": "t",
+              "expression": "row.qty"
+            },
+            {
+              "id": "i-desc",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 22.0,
+                "y": 1.0,
+                "width": 120.0944881889764,
+                "height": 13
+              },
+              "styleName": "t",
+              "expression": "row.description"
+            },
+            {
+              "id": "i-amount",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 1.0,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "r",
+              "expression": "format.currency(row.amount, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "foot",
+          "kind": "reportFooter",
+          "height": 300,
+          "elements": [
+            {
+              "id": "foot-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 2,
+                "width": 204.0944881889764,
+                "height": 1
+              }
+            },
+            {
+              "id": "tot-l-0",
+              "kind": "text",
+              "text": "Subtotal",
+              "frame": {
+                "x": 0.0,
+                "y": 8,
+                "width": 142.0944881889764,
+                "height": 13
+              },
+              "styleName": "t"
+            },
+            {
+              "id": "tot-v-0",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 8,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "r",
+              "expression": "format.currency(totals.subtotal, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "tot-l-1",
+              "kind": "text",
+              "text": "VAT",
+              "frame": {
+                "x": 0.0,
+                "y": 22,
+                "width": 142.0944881889764,
+                "height": 13
+              },
+              "styleName": "t"
+            },
+            {
+              "id": "tot-v-1",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 22,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "r",
+              "expression": "format.currency(totals.vat, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "tot-l-2",
+              "kind": "text",
+              "text": "TOTAL",
+              "frame": {
+                "x": 0.0,
+                "y": 36,
+                "width": 142.0944881889764,
+                "height": 13
+              },
+              "styleName": "big"
+            },
+            {
+              "id": "tot-v-2",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 36,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "bigr",
+              "expression": "format.currency(totals.total, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "tot-l-3",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 56,
+                "width": 142.0944881889764,
+                "height": 13
+              },
+              "styleName": "t",
+              "expression": "payment.method"
+            },
+            {
+              "id": "tot-v-3",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 56,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "r",
+              "expression": "format.currency(payment.tendered, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "tot-l-4",
+              "kind": "text",
+              "text": "Change",
+              "frame": {
+                "x": 0.0,
+                "y": 70,
+                "width": 142.0944881889764,
+                "height": 13
+              },
+              "styleName": "t"
+            },
+            {
+              "id": "tot-v-4",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 142.0944881889764,
+                "y": 70,
+                "width": 62.0,
+                "height": 13
+              },
+              "styleName": "r",
+              "expression": "format.currency(payment.change, 'EUR')",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "closing-rule",
+              "kind": "line",
+              "frame": {
+                "x": 0,
+                "y": 88,
+                "width": 204.0944881889764,
+                "height": 1
+              }
+            },
+            {
+              "id": "close-0",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 94,
+                "width": 204.0944881889764,
+                "height": 16
+              },
+              "styleName": "thx",
+              "expression": "footer.thanks",
+              "stylePriority": {
+                "useAlign": true
+              }
+            },
+            {
+              "id": "close-1",
+              "kind": "text",
+              "text": "",
+              "frame": {
+                "x": 0.0,
+                "y": 114,
+                "width": 204.0944881889764,
+                "height": 14
+              },
+              "styleName": "c",
+              "expression": "footer.web",
+              "stylePriority": {
+                "useAlign": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

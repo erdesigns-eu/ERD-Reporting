@@ -1,0 +1,42 @@
+{
+  "document": {
+    "number": "QUO-2026-0091",
+    "issuedOn": "2026-11-10",
+    "validUntil": "2026-12-10",
+    "reference": "Reporting pilot",
+    "currency": "EUR",
+    "vatRate": 0.21,
+    "includes": "Template set-up, one data mapping and two revision rounds.",
+    "excludes": "On-site installation and travel.",
+    "footerNote": "Prices hold for 30 days from the issue date.",
+    "footerLine": "ERDesigns (Ernst Reidinga) · sales@erdesigns.be"
+  },
+  "party": {
+    "name": "Meridian Systems BV",
+    "addressLine1": "Havenlaan 88",
+    "postcode": "1000",
+    "city": "Brussels",
+    "country": "Belgium",
+    "email": "ap@meridian-systems.be"
+  },
+  "lines": [
+    {
+      "description": "Reporting pilot, set-up",
+      "quantity": 1,
+      "unitPrice": 2400.0,
+      "amount": 2400.0
+    },
+    {
+      "description": "Template build, per report",
+      "quantity": 4,
+      "unitPrice": 480.0,
+      "amount": 1920.0
+    },
+    {
+      "description": "Data mapping workshop, half day",
+      "quantity": 2,
+      "unitPrice": 650.0,
+      "amount": 1300.0
+    }
+  ]
+}

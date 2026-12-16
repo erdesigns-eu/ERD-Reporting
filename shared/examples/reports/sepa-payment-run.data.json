@@ -1,0 +1,84 @@
+{
+  "message": {
+    "id": "PAY-2026-1016",
+    "createdAt": "2026-10-16T08:30:00"
+  },
+  "debtor": {
+    "name": "ERDesigns BV",
+    "street": "Kaaistraat 12",
+    "postcode": "2000",
+    "city": "Antwerpen",
+    "country": "BE",
+    "iban": "BE68539007547034",
+    "bic": "KREDBEBB"
+  },
+  "payments": [
+    {
+      "id": "BATCH-2026-1016",
+      "executionDate": "2026-10-20",
+      "batchBooking": true,
+      "transfers": [
+        {
+          "amount": "1250.00",
+          "currency": "EUR",
+          "endToEndId": "E2E-2026-0042",
+          "remittance": "Invoice 2026-0042",
+          "creditorName": "Kade Techniek BV",
+          "creditorStreet": "Nieuwpoortlaan 40",
+          "creditorCity": "Gent",
+          "creditorCountry": "BE",
+          "creditorIban": "BE68539007547034",
+          "creditorBic": "KREDBEBB"
+        },
+        {
+          "amount": "480.00",
+          "currency": "EUR",
+          "endToEndId": "E2E-2026-0043",
+          "remittance": "Invoice 2026-0043",
+          "creditorName": "Antwerp Cloud Services NV",
+          "creditorStreet": "Meir 100",
+          "creditorCity": "Antwerpen",
+          "creditorCountry": "BE",
+          "creditorIban": "BE68539007547034",
+          "creditorBic": "KREDBEBB"
+        },
+        {
+          "amount": "640.00",
+          "currency": "EUR",
+          "endToEndId": "E2E-2026-0044",
+          "remittance": "Invoice 2026-0044",
+          "creditorName": "Scheldt Logistics BV",
+          "creditorStreet": "Noordkasteel Oost 6",
+          "creditorCity": "Antwerpen",
+          "creditorCountry": "BE",
+          "creditorIban": "BE68539007547034",
+          "creditorBic": "KREDBEBB"
+        },
+        {
+          "amount": "290.00",
+          "currency": "EUR",
+          "endToEndId": "E2E-2026-0045",
+          "remittance": "Invoice 2026-0045",
+          "creditorName": "Studio Noord BV",
+          "creditorStreet": "Rue du Nord 18",
+          "creditorCity": "Brussel",
+          "creditorCountry": "BE",
+          "creditorIban": "BE68539007547034",
+          "creditorBic": "KREDBEBB"
+        },
+        {
+          "amount": "180.00",
+          "currency": "EUR",
+          "endToEndId": "E2E-2026-0046",
+          "remittance": "Invoice 2026-0046",
+          "creditorName": "Harbour Data NV",
+          "creditorStreet": "Havenlaan 22",
+          "creditorCity": "Antwerpen",
+          "creditorCountry": "BE",
+          "creditorIban": "BE68539007547034",
+          "creditorBic": "KREDBEBB"
+        }
+      ]
+    }
+  ]
+}
