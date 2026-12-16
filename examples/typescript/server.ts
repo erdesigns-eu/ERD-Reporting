@@ -199,6 +199,121 @@ async function loadExamples(kind: string): Promise<unknown[]> {
   return examples;
 }
 
+/** Versions shown in the badge on every demo page. */
+export interface DemoVersions {
+  designer: string;
+  sdk: string;
+  server?: string;
+}
+
+/** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`). */
+async function readDesignerVersion(): Promise<string> {
+  let text: string;
+  try {
+    text = await readFile(join(DESIGNER_DIR, 'PROVENANCE'), 'utf8');
+  } catch {
+    throw new HttpError(500, 'designer/PROVENANCE is missing');
+  }
+  const match = /^release=designer-v(.+)$/m.exec(text);
+  const version = match?.[1]?.trim();
+  if (version === undefined || version === '') {
+    throw new HttpError(500, 'designer/PROVENANCE has no designer release line');
+  }
+  return version;
+}
+
+/** Reads the SDK version from sdk/typescript/package.json. */
+async function readSdkVersion(): Promise<string> {
+  let text: string;
+  try {
+    text = await readFile(join(ROOT, 'sdk', 'typescript', 'package.json'), 'utf8');
+  } catch {
+    throw new HttpError(500, 'sdk/typescript/package.json is missing');
+  }
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(text) as unknown;
+  } catch {
+    throw new HttpError(500, 'sdk/typescript/package.json is not valid JSON');
+  }
+  if (!isRecord(parsed) || typeof parsed.version !== 'string' || parsed.version.trim() === '') {
+    throw new HttpError(500, 'sdk/typescript/package.json has no version');
+  }
+  return parsed.version.trim();
+}
+
+/** How long the report server version stays cached after one health check. */
+const SERVER_VERSION_TTL_MS = 10_000;
+
+/** Reads the report server version from its health answer, with a short cache. */
+function createServerVersionReader(client: ReportClient): () => Promise<string | undefined> {
+  let cached: { value: string | undefined; at: number } | undefined;
+  return async (): Promise<string | undefined> => {
+    const now = Date.now();
+    if (cached !== undefined && now - cached.at < SERVER_VERSION_TTL_MS) {
+      return cached.value;
+    }
+    let value: string | undefined;
+    try {
+      value = (await client.health()).version;
+    } catch {
+      value = undefined;
+    }
+    cached = { value, at: now };
+    return value;
+  };
+}
+
+/** Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
+export function formatVersionBadge(versions: DemoVersions): string {
+  return [
+    `Designer v${versions.designer}`,
+    `SDK ${versions.sdk}`,
+    versions.server !== undefined && versions.server !== ''
+      ? `ERD-Report Server ${versions.server}`
+      : 'ERD-Report Server ?',
+  ].join(' · ');
+}
+
+function escapeHtml(text: string): string {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/** Slot in every page HTML; the server fills it with the version badge. */
+const VERSION_SLOT = '<span class="demo-badge" data-demo-versions></span>';
+
+/** Serves one demo page with the version badge filled in. */
+async function servePage(
+  req: IncomingMessage,
+  res: ServerResponse,
+  page: string,
+  badgeText: string
+): Promise<void> {
+  let html: string;
+  try {
+    html = await readFile(join(PUBLIC_DIR, page), 'utf8');
+  } catch {
+    throw new HttpError(404, 'not found');
+  }
+  if (!html.includes(VERSION_SLOT)) {
+    throw new HttpError(500, `${page} has no version badge slot`);
+  }
+  const body = Buffer.from(
+    html.replace(VERSION_SLOT, `<span class="demo-badge">${escapeHtml(badgeText)}</span>`),
+    'utf8'
+  );
+  res.writeHead(200, {
+    'Content-Type': 'text/html; charset=utf-8',
+    'Content-Length': String(body.length),
+    'Cache-Control': 'no-store',
+  });
+  res.end(req.method === 'HEAD' ? undefined : body);
+}
+
 interface RenderInput {
   template: ReportTemplate;
   data: JsonObject;
@@ -255,7 +370,12 @@ async function handleRender(req: IncomingMessage, res: ServerResponse, client: R
   res.end(Buffer.from(result.bytes.buffer, result.bytes.byteOffset, result.bytes.byteLength));
 }
 
-async function handle(req: IncomingMessage, res: ServerResponse, client: ReportClient): Promise<void> {
+async function handle(
+  req: IncomingMessage,
+  res: ServerResponse,
+  client: ReportClient,
+  versionBadge: () => Promise<string>
+): Promise<void> {
   const method = req.method ?? 'GET';
   const url = new URL(req.url ?? '/', 'http://localhost');
   const pathname = url.pathname;
@@ -263,7 +383,7 @@ async function handle(req: IncomingMessage, res: ServerResponse, client: ReportC
   if (method === 'GET' || method === 'HEAD') {
     const page = PAGES[pathname];
     if (page !== undefined) {
-      await serveStatic(req, res, PUBLIC_DIR, page, 'no-store');
+      await servePage(req, res, page, await versionBadge());
       return;
     }
     if (pathname.startsWith('/assets/')) {
@@ -326,8 +446,15 @@ function handleError(res: ServerResponse, error: unknown): void {
 
 /** Builds the demo HTTP server around an already configured SDK client. */
 export function createDemoServer(client: ReportClient): Server {
+  const serverVersion = createServerVersionReader(client);
+  const versionBadge = async (): Promise<string> =>
+    formatVersionBadge({
+      designer: await readDesignerVersion(),
+      sdk: await readSdkVersion(),
+      server: await serverVersion(),
+    });
   return createServer((req, res) => {
-    handle(req, res, client).catch((error: unknown) => {
+    handle(req, res, client, versionBadge).catch((error: unknown) => {
       handleError(res, error);
     });
   });
