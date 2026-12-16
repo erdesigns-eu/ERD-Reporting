@@ -1,10 +1,10 @@
 # ERD Reporting: end-to-end examples
 
-This repo shows the full reporting stack in a TypeScript and a Python example:
+This repo shows the full reporting stack in a TypeScript, Python and Go example:
 
 1. **Designer**: the report designer embedded in our own web pages, not its stock demo page.
 2. **Report server**: a container that turns a template and data into a document.
-3. **SDK**: the TypeScript client in `sdk/typescript/` and the Python client in `sdk/python/`.
+3. **SDK**: the TypeScript client in `sdk/typescript/`, the Python client in `sdk/python/` and the Go client in `sdk/go/`.
    The demo server of each language calls its SDK to render.
 
 The demo has three pages that use the same designer with another target:
@@ -29,7 +29,7 @@ You need Docker. No API key is needed.
 2. Start the report server and the demo server of the language you want:
 
    ```bash
-   cd examples/typescript   # or examples/python
+   cd examples/typescript   # or examples/python or examples/go
    docker compose up -d
    ```
 
@@ -40,7 +40,7 @@ You need Docker. No API key is needed.
    docker compose down
    ```
 
-Both examples use the same ports (3000 and 8080), so run one at a time.
+All examples use the same ports (3000 and 8080), so run one at a time.
 
 If your image has another tag, set `ERD_REPORT_IMAGE` first, for example
 `ERD_REPORT_IMAGE=erd-report-server:1.3.0`.
@@ -56,6 +56,7 @@ The pages and assets are the same for every language. Only the backend differs.
 |---|---|
 | `examples/typescript/server.ts` | Node HTTP server: serves the pages, the designer files and `/assets`, and exposes `GET /api/examples/:kind`, `POST /api/render`. The render route calls `client.render({ template, data, format })` from `sdk/typescript`. No npm dependencies. |
 | `examples/python/server.py` | Python HTTP server with the same routes and headers. The render route calls `client.render()` from `sdk/python`. Standard library only. |
+| `examples/go/server.go` | Go HTTP server with the same routes and headers. The render route calls `client.Render()` from `sdk/go`. Standard library only. |
 | `examples/shared/public/index.html` | Overview page with links to the three target demos. |
 | `examples/shared/public/reports.html` | Demo page for paper reports. |
 | `examples/shared/public/labels.html` | Demo page for labels. |
@@ -100,6 +101,13 @@ result = client.render(RenderRequest.in_format(format, template).with_data(data)
 # result.bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
 ```
 
+```go
+// examples/go/server.go
+client, err := reportclient.FromEnv()             // ERD_REPORT_URL, container mode
+result, err := client.Render(reportclient.NewRequest(format, template).WithData(data))
+// result.Bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
+```
+
 Routes of the demo server:
 
 | Route | Purpose |
@@ -116,15 +124,18 @@ Routes of the demo server:
 | `designer/` | The report designer v2.9.5 (browser script, stylesheet, fonts, schema). |
 | `sdk/typescript/` | The TypeScript SDK. |
 | `sdk/python/` | The Python SDK. |
+| `sdk/go/` | The Go SDK (`sdk/go/VERSION` holds its version for the badge). |
 | `examples/shared/public/` | The demo pages and assets, shared by all languages. |
 | `examples/typescript/` | The TypeScript demo: server and `compose.yaml`. |
 | `examples/python/` | The Python demo: server and `compose.yaml`. |
+| `examples/go/` | The Go demo: server, `go.mod` and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
 `examples/<language>/`. It uses the pages in `examples/shared/public/` and does not change
-the others.
+the others. The Go demo runs in `golang:1.27-alpine`; `ERD_REPORT_IMAGE` picks the report
+server image, as in the other demos.
 
 ## Licence
 
