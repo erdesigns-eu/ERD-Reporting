@@ -1,45 +1,47 @@
 /*
  * Demo page styles. Every selector is a class or an id of this demo, so nothing here
- * reaches the designer's own elements. The house style for the designer is set in the
- * --rd-* variables below. The designer reads those variables (see designer/report-designer.css).
+ * reaches the designer's own elements. The theme below is the default Bootstrap 5
+ * palette, so the demo looks like a common Bootstrap page; it is not the ERDesigns
+ * brand style. The designer gets the same values through the --rd-* variables
+ * (see designer/report-designer.css).
  */
 
 /*
- * House style for the designer. The designer sets its own --rd-* variables on .rd-shell and
- * .rd-menu, so these are repeated there with a selector that wins over them. Light theme only:
- * the designer's dark mode (data-theme="dark") keeps its own colours.
+ * Bootstrap 5 demo theme for the designer. The designer sets its own --rd-* variables on
+ * .rd-shell and .rd-menu, so these are repeated there with a selector that wins over them.
+ * Light theme only: the designer's dark mode (data-theme="dark") keeps its own colours.
  */
 :root:not([data-theme="dark"]) .demo-page .rd-shell,
 :root:not([data-theme="dark"]) body.demo-page .rd-menu {
-  --rd-primary: #2251c9;
-  --rd-bg: #f3f5f8;
+  --rd-primary: #0d6efd;
+  --rd-bg: #f8f9fa;
   --rd-surface: #ffffff;
-  --rd-text: #1b2430;
-  --rd-text-muted: #5f6b7a;
-  --rd-border: #dde2e9;
-  --rd-radius: 8px;
-  --rd-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --rd-text: #212529;
+  --rd-text-muted: #6c757d;
+  --rd-border: #dee2e6;
+  --rd-radius: 6px;
+  --rd-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 .demo-page {
-  --rd-primary: #2251c9;
-  --rd-bg: #f3f5f8;
+  --rd-primary: #0d6efd;
+  --rd-bg: #f8f9fa;
   --rd-surface: #ffffff;
-  --rd-text: #1b2430;
-  --rd-text-muted: #5f6b7a;
-  --rd-border: #dde2e9;
-  --rd-radius: 8px;
-  --rd-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --rd-text: #212529;
+  --rd-text-muted: #6c757d;
+  --rd-border: #dee2e6;
+  --rd-radius: 6px;
+  --rd-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   --ink: var(--rd-text);
   --muted: var(--rd-text-muted);
   --line: var(--rd-border);
-  --soft: #f7f9fc;
+  --soft: #f8f9fa;
   --accent: var(--rd-primary);
-  --accent-dark: #1a3f9e;
-  --ok: #0d6b45;
-  --err: #b42318;
-  --warn: #9a5b08;
+  --accent-dark: #0a58ca;
+  --ok: #198754;
+  --err: #dc3545;
+  --warn: #664d03;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
   display: flex;
@@ -118,7 +120,7 @@
 
 .demo-page .demo-tab:hover {
   color: var(--ink);
-  background: #eef2f8;
+  background: #e9ecef;
 }
 
 .demo-page .demo-tab[aria-current="page"] {
@@ -324,7 +326,7 @@
 .demo-page .demo-chip {
   padding: 2px 8px;
   border-radius: 999px;
-  background: #fff4e5;
+  background: #fff3cd;
   color: var(--warn);
   font-size: 12px;
   font-weight: 600;
@@ -344,13 +346,13 @@
   border: 1px solid var(--line);
   border-radius: 9px;
   background:
-    linear-gradient(45deg, #eef1f6 25%, transparent 25%),
-    linear-gradient(-45deg, #eef1f6 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #eef1f6 75%),
-    linear-gradient(-45deg, transparent 75%, #eef1f6 75%);
+    linear-gradient(45deg, #e9ecef 25%, transparent 25%),
+    linear-gradient(-45deg, #e9ecef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e9ecef 75%),
+    linear-gradient(-45deg, transparent 75%, #e9ecef 75%);
   background-size: 16px 16px;
   background-position: 0 0, 0 8px, 8px -8px, -8px 0;
-  background-color: #f8f9fb;
+  background-color: #f8f9fa;
 }
 
 .demo-page .demo-preview img {
