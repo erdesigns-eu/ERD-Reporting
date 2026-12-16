@@ -1,0 +1,60 @@
+ERD Reporting Example Licence
+Copyright (c) 2024-2026 ERDesigns (Ernst Reidinga). All rights reserved.
+
+1. Demo materials
+
+This licence covers the ERDesigns demo applications in examples/, templates
+and sample data in shared/, and the repository README and documentation
+in docs/. It excludes separately licensed components and third-party material.
+
+ERDesigns grants you permission, free of charge, to copy, run, study and
+adapt these materials and to incorporate the example code and templates
+into your own applications, including commercial applications. You may
+distribute the incorporated code and templates as part of those applications.
+Keep this copyright and licence notice with copies of the materials. You
+may include it in your application's third-party notices. You do not need
+to print it on documents you generate.
+
+No right to distribute the collection as a standalone product or to use
+ERDesigns branding to imply endorsement is granted. All rights not expressly
+granted are reserved.
+
+2. Separately licensed components
+
+You may clone this repository and run the included demo locally for personal
+use, development, testing and evaluation. This permission includes making
+the local copies of the bundled products required to run the demo. The
+permission to adapt and distribute demo materials in section 1 does not
+extend to those products.
+
+Designer (designer/)
+ERDesigns permits you to embed and serve the unmodified Designer with your
+own application free of charge, including in commercial applications.
+Retain the product notices. Do not publish the Designer on a public CDN.
+See designer/NOTICE.txt and any applicable Designer agreement.
+
+SDKs (sdk/)
+The SDKs are supplied under the Apache License, Version 2.0. See the
+LICENSE files in the SDK directories and sdk/php/composer.json.
+
+Report Server (report-server/)
+Personal, non-commercial use and evaluation are free. Commercial use
+requires an appropriate commercial licence from ERDesigns. This repository
+licence does not grant permission to redistribute the server binaries or
+container image. See report-server/NOTICE.txt and the applicable server
+agreement. Editions and commercial terms are available at
+https://erdesigns.be/products/erd-report-server/licence
+
+Third-party components
+Fonts, libraries and other third-party materials retain their own licences.
+See the individual font directories and report-server/THIRD-PARTY-NOTICES.md.
+Nothing here limits rights granted under those licences.
+
+3. Disclaimer
+
+To the extent permitted by law, the demo materials are provided as is,
+without warranties of any kind, including merchantability, fitness for a
+particular purpose or non-infringement. ERDesigns is not liable for claims,
+losses or damages arising from their use to the extent permitted by law.
+
+For other permissions, contact https://erdesigns.be/contact

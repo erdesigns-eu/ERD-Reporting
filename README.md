@@ -2,6 +2,8 @@
 
 Build reports, shipping labels and receipts into your app. Design a template in the browser, fill it with JSON data and generate a file using the ERD Reporting SDK for your language.
 
+[Try the online demo](https://erdesigns.be/reporting?template=business-european-invoice) · [Latest downloads](#products-and-downloads) · [Licensing](#licensing)
+
 ![ERD Reporting designer with the European invoice template on the left and its sample data and PDF preview on the right](docs/designer.png)
 
 ## Run the demo
@@ -63,9 +65,26 @@ To see how the app creates the file, open the backend code for your language abo
 
 Reports also support DOCX, XLSX, HTML, PNG, JPEG and WebP. Available formats depend on the selected template.
 
-## Licence
+## Products and downloads
 
-A licence for this repo is not added yet; it will be added last. The files in `designer/`
-keep the terms of the designer release they come from (see `designer/NOTICE.txt` and
-`designer/PROVENANCE`). Host the designer with its own application; do not publish it on a
-public CDN.
+The demo includes everything you need to run locally. For the latest releases, visit [ERDesigns](https://erdesigns.be/) or choose a product below.
+
+| Product | What it does | Get started |
+|---|---|---|
+| [ERD Report Designer](https://erdesigns.be/products/erd-report-designer) | Embed the visual template editor in your web app. | [Embedding guide](https://erdesigns.be/products/erd-report-designer/embedding) · [Release notes](https://erdesigns.be/products/erd-report-designer/changelog) |
+| [ERD Report SDK](sdk/) | Send a template and data from your application and receive the finished file. | [Download the latest SDK](https://erdesigns.be/get/f16820bd741150fe75ddd74fa1163b89aa764fa07a0e87f8384471dd3e003619/stable/any) |
+| [ERD Report Server](https://erdesigns.be/products/erd-report-server) | Run your own report service in Docker. | [Setup guide](https://erdesigns.be/products/erd-report-server/setup) · [Release notes](https://erdesigns.be/products/erd-report-server/changelog) |
+| [ERD Report Renderer](https://erdesigns.be/products/erd-report-renderer) | Generate documents locally with a standalone executable. | [Release notes](https://erdesigns.be/products/erd-report-renderer/changelog) |
+| [ERD Report Cloud](https://erdesigns.be/products/erd-report-cloud) | Use the hosted API instead of running a server. | [Release notes](https://erdesigns.be/products/erd-report-cloud/changelog) |
+
+[Documentation](https://erdesigns.be/help) · [Supported output formats](https://erdesigns.be/products/erd-report-server/output-formats) · [Contact ERDesigns](https://erdesigns.be/contact)
+
+## Licensing
+
+**You can run the demo immediately, without a licence key.** The [repository licence](LICENSE) covers the demo code, templates, sample data and documentation. The bundled products have separate terms.
+
+- **[Designer](designer/NOTICE.txt)** is free to embed in your application. Serve it with your app and keep it off public CDNs.
+- **SDKs** are free for personal and commercial use under the [Apache License 2.0](sdk/typescript/LICENSE).
+- **[Report Server](report-server/NOTICE.txt)** is free for personal, non-commercial use and evaluation, including development and testing. There is no expiry, watermark or render limit.
+
+For commercial use of Report Server, choose **Standard** for your own business documents or **ISV/OEM** to offer the service to customers or redistribute it with your product. [Compare licences](https://erdesigns.be/products/erd-report-server/licence) · [Request a commercial licence](https://erdesigns.be/products/erd-report-server/licence-request)

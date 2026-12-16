@@ -1,10 +1,18 @@
 ERD Report Server
 Copyright (c) 2024-2026 ERDesigns (Ernst Reidinga). All rights reserved.
 
-This archive is private software and may not be copied, modified, or distributed without
-explicit written permission from Ernst Reidinga. It is provided to ERD Report Cloud customers
-and to report server licensees for rendering ERDesigns report, label and receipt templates
-under their service or licence agreement.
+You may install and run ERD Report Server free of charge for personal and
+non-commercial projects, learning, development, testing and evaluation.
+No licence key is needed for these uses. The Free edition has full
+functionality with no expiry, watermark or render limit.
+
+Commercial use requires a commercial licence from ERDesigns. Standard
+covers internal commercial use for your own organisation. To offer the
+service to customers or redistribute the software with your product,
+obtain an appropriate ISV/OEM licence. The Free edition does not grant
+redistribution rights. Your commercial agreement governs licensed use.
+
+https://erdesigns.be/products/erd-report-server/licence
 
 The bundled fonts are third-party fonts, each under the licence in its own
 fonts/<family>/LICENSE.txt. The components linked into erd-report-server, and the CA bundle the

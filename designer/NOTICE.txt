@@ -1,7 +1,13 @@
 ERD Report Designer
 Copyright (c) 2024-2026 ERDesigns (Ernst Reidinga). All rights reserved.
 
-This archive is private software and may not be copied, modified, or distributed without
-explicit written permission from Ernst Reidinga. It is provided to ERD Report Cloud
-customers for embedding the designer in their own applications under their service
-agreement.
+You may embed and serve the unmodified ERD Report Designer with your own
+applications free of charge, including commercial applications. No ERD
+Report Cloud subscription is required. Keep this notice with the Designer.
+Do not publish the Designer on a public CDN. This permission does not
+include modification or redistribution as a standalone product.
+
+Rendering products have their own terms. Each bundled font is subject to
+the licence in fonts/<family>/LICENSE.txt.
+
+https://erdesigns.be/products/erd-report-designer

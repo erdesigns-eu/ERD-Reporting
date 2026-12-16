@@ -12,7 +12,7 @@ This folder holds the release files of the report server container. The demo com
 | `fonts/` | The shipped font set (`fonts/index.json` and the families). |
 | `resources/` | An empty host-resources directory templates may name. |
 | `ca-certificates.crt` | The CA bundle for PDF time-stamp requests over TLS. |
-| `LICENCE.md`, `LICENSE`, `NOTICE.txt`, `THIRD-PARTY-NOTICES.md`, `licences/` | The licence terms and third-party notices that come with the release. |
+| `LICENCE.md`, `NOTICE.txt`, `THIRD-PARTY-NOTICES.md`, `licences/` | The licence terms and third-party notices that come with the release. |
 
 The image is built by `docker compose up -d` in any `examples/<language>/` folder. To build and run
 it by itself:
@@ -23,5 +23,8 @@ docker run --rm -p 8080:8080 erd-report-server:1.3.0
 curl -sS http://127.0.0.1:8080/
 ```
 
-Without a licence the container runs in evaluation and says so in its log. Pass a signed token as
+Personal and non-commercial projects, development, testing and evaluation are free.
+The container logs evaluation mode without a key. Commercial use requires a
+[commercial licence](https://erdesigns.be/products/erd-report-server/licence).
+See [the product terms](NOTICE.txt). Pass a signed token as
 `ERD_REPORT_LICENSE` or mount a file and set `ERD_REPORT_LICENSE_FILE`.
