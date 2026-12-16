@@ -30,12 +30,6 @@
     "description": "An A4 delivery note with a Code 128 tracking barcode: recipient and shipment details in the page header, ordered against shipped quantities per line, and package summary with signature lines in the report footer."
   },
   {
-    "slug": "shipping-label",
-    "category": "Logistics",
-    "name": "Shipping label",
-    "description": "A 4 × 6 inch shipping label with fixed page elements only: sender and recipient blocks, a routing box, a Code 128 tracking barcode and a QR code."
-  },
-  {
     "slug": "price-list",
     "category": "Catalogue",
     "name": "Price list",
