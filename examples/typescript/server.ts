@@ -36,6 +36,8 @@ const EXAMPLES_DIR = join(ROOT, 'shared', 'examples');
 const EXAMPLE_KINDS = new Set(['reports', 'labels', 'receipts']);
 const MAX_BODY_BYTES = 32 * 1024 * 1024;
 const DEFAULT_REPORT_URL = 'http://127.0.0.1:8080';
+/** Language name shown on the demo pages. */
+const LANGUAGE = 'TypeScript';
 
 const PAGES: Record<string, string> = {
   '/': 'index.html',
@@ -283,10 +285,11 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
-/** Slot in every page HTML; the server fills it with the version badge. */
+/** Slots in every page HTML; the server fills the version badge and the language name. */
 const VERSION_SLOT = '<span class="demo-badge" data-demo-versions></span>';
+const LANGUAGE_SLOT = '<span data-demo-language></span>';
 
-/** Serves one demo page with the version badge filled in. */
+/** Serves one demo page with the version badge and the language filled in. */
 async function servePage(
   req: IncomingMessage,
   res: ServerResponse,
@@ -302,8 +305,13 @@ async function servePage(
   if (!html.includes(VERSION_SLOT)) {
     throw new HttpError(500, `${page} has no version badge slot`);
   }
+  if (!html.includes(LANGUAGE_SLOT)) {
+    throw new HttpError(500, `${page} has no language slot`);
+  }
   const body = Buffer.from(
-    html.replace(VERSION_SLOT, `<span class="demo-badge">${escapeHtml(badgeText)}</span>`),
+    html
+      .replace(VERSION_SLOT, `<span class="demo-badge">${escapeHtml(badgeText)}</span>`)
+      .replaceAll(LANGUAGE_SLOT, escapeHtml(LANGUAGE)),
     'utf8'
   );
   res.writeHead(200, {

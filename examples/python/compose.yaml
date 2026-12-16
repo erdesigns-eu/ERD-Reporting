@@ -1,0 +1,31 @@
+name: erd-reporting-python
+
+# Start the report server and the Python demo:
+#   docker compose up -d
+# Open the demo:
+#   http://127.0.0.1:3000
+#
+# Needs the image erd-report-server:1.3.0 on this machine (see the README).
+# Set ERD_REPORT_IMAGE to use another local image tag.
+
+services:
+  report-server:
+    image: ${ERD_REPORT_IMAGE:-erd-report-server:1.3.0}
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  python:
+    image: python:3.12-alpine
+    depends_on:
+      - report-server
+    working_dir: /repo/examples/python
+    command: ["python3", "server.py"]
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      ERD_REPORT_URL: http://report-server:8080
+      HOST: 0.0.0.0
+      PORT: "3000"
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ../..:/repo

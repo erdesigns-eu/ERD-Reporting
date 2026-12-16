@@ -19,7 +19,6 @@
     ]
   },
   "include": [
-    "server.ts",
-    "server.test.ts"
+    "server.ts"
   ]
 }

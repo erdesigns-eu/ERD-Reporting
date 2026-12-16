@@ -1,0 +1,553 @@
+/*
+ * Demo page styles. Every selector is a class or an id of this demo, so nothing here
+ * reaches the designer's own elements. The theme below is the default Bootstrap 5
+ * palette, so the demo looks like a common Bootstrap page; it is not the ERDesigns
+ * brand style. The designer gets the same values through the --rd-* variables
+ * (see designer/report-designer.css).
+ */
+
+/*
+ * Bootstrap 5 demo theme for the designer. The designer sets its own --rd-* variables on
+ * .rd-shell and .rd-menu, so these are repeated there with a selector that wins over them.
+ * Light theme only: the designer's dark mode (data-theme="dark") keeps its own colours.
+ */
+:root:not([data-theme="dark"]) .demo-page .rd-shell,
+:root:not([data-theme="dark"]) body.demo-page .rd-menu {
+  --rd-primary: #0d6efd;
+  --rd-bg: #f8f9fa;
+  --rd-surface: #ffffff;
+  --rd-text: #212529;
+  --rd-text-muted: #6c757d;
+  --rd-border: #dee2e6;
+  --rd-radius: 6px;
+  --rd-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.demo-page {
+  --rd-primary: #0d6efd;
+  --rd-bg: #f8f9fa;
+  --rd-surface: #ffffff;
+  --rd-text: #212529;
+  --rd-text-muted: #6c757d;
+  --rd-border: #dee2e6;
+  --rd-radius: 6px;
+  --rd-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --ink: var(--rd-text);
+  --muted: var(--rd-text-muted);
+  --line: var(--rd-border);
+  --soft: #f8f9fa;
+  --accent: var(--rd-primary);
+  --accent-dark: #0a58ca;
+  --ok: #198754;
+  --err: #dc3545;
+  --warn: #664d03;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  margin: 0;
+  background: var(--rd-bg);
+  color: var(--ink);
+  font-family: var(--rd-font);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.demo-page .demo-topbar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 52px;
+  padding: 8px 18px;
+  background: var(--rd-surface);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+
+.demo-page .demo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.demo-page .demo-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.demo-page .demo-brand-sub {
+  margin-left: 7px;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.demo-page .demo-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.demo-page .demo-tab {
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.demo-page .demo-tab:hover {
+  color: var(--ink);
+  background: #e9ecef;
+}
+
+.demo-page .demo-tab[aria-current="page"] {
+  color: #fff;
+  background: var(--accent);
+}
+
+.demo-page .demo-badge {
+  margin-left: auto;
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.demo-page .demo-workspace {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(330px, 1fr);
+}
+
+.demo-page .demo-designer-pane {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  padding: 12px;
+  border-right: 1px solid var(--line);
+}
+
+.demo-page #designer {
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: var(--rd-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--rd-radius);
+  overflow: hidden;
+}
+
+.demo-page .demo-panel {
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 18px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--rd-surface);
+}
+
+.demo-page .demo-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.demo-page .demo-panel-title {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.demo-page .demo-intro {
+  margin: -6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.demo-page .demo-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.demo-page .demo-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.demo-page .demo-field-label {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.demo-page .demo-field-select,
+.demo-page .demo-field-textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--rd-surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.demo-page .demo-field-textarea {
+  resize: vertical;
+  min-height: 108px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.5;
+  tab-size: 2;
+}
+
+.demo-page .demo-field-select:focus-visible,
+.demo-page .demo-field-textarea:focus-visible,
+.demo-page .demo-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.demo-page .demo-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.demo-page #example-description {
+  min-height: 34px;
+}
+
+.demo-page .demo-render-row .demo-row {
+  display: flex;
+  gap: 8px;
+}
+
+.demo-page .demo-render-row .demo-field-select {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.demo-page .demo-btn {
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--rd-surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.demo-page .demo-btn:hover:not(:disabled) {
+  background: var(--soft);
+}
+
+.demo-page .demo-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.demo-page .demo-btn-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.demo-page .demo-btn-primary:hover:not(:disabled) {
+  background: var(--accent-dark);
+}
+
+.demo-page .demo-btn-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.demo-page .demo-btn-link:hover:not(:disabled) {
+  background: none;
+  color: var(--accent-dark);
+}
+
+.demo-page .demo-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 20px;
+}
+
+.demo-page .demo-status {
+  color: var(--ok);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.demo-page .demo-chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fff3cd;
+  color: var(--warn);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.demo-page .demo-chip[hidden] {
+  display: none;
+}
+
+.demo-page .demo-preview {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 360px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background:
+    linear-gradient(45deg, #e9ecef 25%, transparent 25%),
+    linear-gradient(-45deg, #e9ecef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e9ecef 75%),
+    linear-gradient(-45deg, transparent 75%, #e9ecef 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  background-color: #f8f9fa;
+}
+
+.demo-page .demo-preview img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: var(--rd-surface);
+  box-shadow: 0 1px 5px rgba(20, 30, 50, 0.16);
+}
+
+.demo-page .demo-preview iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: var(--rd-surface);
+}
+
+.demo-page .demo-preview pre.demo-printer-text {
+  align-self: stretch;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  background: #0f1720;
+  color: #d7e2ee;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: pre;
+  text-align: left;
+}
+
+.demo-page .demo-preview .demo-placeholder,
+.demo-page .demo-preview .demo-error {
+  margin: 0;
+  padding: 18px;
+  max-width: 88%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.demo-page .demo-preview .demo-error {
+  color: var(--err);
+  font-weight: 500;
+}
+
+.demo-page .demo-how {
+  min-width: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.demo-page .demo-how summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.demo-page .demo-how pre {
+  margin: 10px 0 0;
+  padding: 11px 12px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #101a26;
+  color: #dbe6f3;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.demo-page .demo-how p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Landing page */
+
+.demo-page.demo-landing {
+  display: block;
+  height: auto;
+  min-height: 100%;
+  overflow-y: auto;
+}
+
+.demo-page .demo-landing-main {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 36px 22px 56px;
+}
+
+.demo-page .demo-hero {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.demo-page .demo-eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.demo-page .demo-hero-title {
+  margin: 0 0 10px;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.demo-page .demo-hero-text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.demo-page .demo-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.demo-page .demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+  width: 560px;
+  max-width: 100%;
+  padding: 20px;
+  background: var(--rd-surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease, transform 120ms ease;
+}
+
+.demo-page .demo-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(30, 50, 90, 0.1);
+  transform: translateY(-1px);
+}
+
+.demo-page .demo-card-title {
+  margin: 0;
+  font-size: 19px;
+}
+
+.demo-page .demo-card-text {
+  margin: 0;
+  color: var(--muted);
+  flex: 1 1 auto;
+}
+
+.demo-page .demo-card-meta {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.demo-page .demo-card-go {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .demo-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .demo-page .demo-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(420px, 55vh) auto;
+  }
+
+  .demo-page .demo-designer-pane {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .demo-page .demo-panel {
+    overflow: visible;
+  }
+
+
+  .demo-page .demo-brand-sub {
+    display: none;
+  }
+}

@@ -1,10 +1,11 @@
-# ERD Reporting: end-to-end example
+# ERD Reporting: end-to-end examples
 
-This repo shows the full reporting stack in one TypeScript example:
+This repo shows the full reporting stack in a TypeScript and a Python example:
 
 1. **Designer**: the report designer embedded in our own web pages, not its stock demo page.
 2. **Report server**: a container that turns a template and data into a document.
-3. **SDK**: the TypeScript client in `sdk/typescript/`. The demo server calls it to render.
+3. **SDK**: the TypeScript client in `sdk/typescript/` and the Python client in `sdk/python/`.
+   The demo server of each language calls its SDK to render.
 
 The demo has three pages that use the same designer with another target:
 
@@ -17,7 +18,7 @@ The demo has three pages that use the same designer with another target:
 On every page you can pick an example, edit the template in the designer, change the sample
 data, press **Render**, see the result in the browser and **Download** it with the right file
 extension. The designer runs fully in the browser; rendering happens on the demo server with
-the TypeScript SDK.
+the SDK of that language. The page shows which language it runs.
 
 You need Docker. No API key is needed.
 
@@ -25,10 +26,10 @@ You need Docker. No API key is needed.
 
 1. Get the report server image. It is built locally; it is not on a registry yet.
    Build it from the Report Cloud repo, then tag it `erd-report-server:1.3.0`.
-2. Start the report server and the demo server:
+2. Start the report server and the demo server of the language you want:
 
    ```bash
-   cd examples/typescript
+   cd examples/typescript   # or examples/python
    docker compose up -d
    ```
 
@@ -39,6 +40,8 @@ You need Docker. No API key is needed.
    docker compose down
    ```
 
+Both examples use the same ports (3000 and 8080), so run one at a time.
+
 If your image has another tag, set `ERD_REPORT_IMAGE` first, for example
 `ERD_REPORT_IMAGE=erd-report-server:1.3.0`.
 
@@ -47,20 +50,26 @@ server through `ERD_REPORT_URL`; inside compose that is `http://report-server:80
 
 ## How the demo is built
 
+The pages and assets are the same for every language. Only the backend differs.
+
 | File | Role |
 |---|---|
 | `examples/typescript/server.ts` | Node HTTP server: serves the pages, the designer files and `/assets`, and exposes `GET /api/examples/:kind`, `POST /api/render`. The render route calls `client.render({ template, data, format })` from `sdk/typescript`. No npm dependencies. |
-| `examples/typescript/public/index.html` | Overview page with links to the three target demos. |
-| `examples/typescript/public/reports.html` | Demo page for paper reports. |
-| `examples/typescript/public/labels.html` | Demo page for labels. |
-| `examples/typescript/public/receipts.html` | Demo page for receipts. |
-| `examples/typescript/public/assets/demo.js` | Shared page code: loads an example, calls `ErdReportDesigner.mountReportDesigner({ root, template, composition, fonts })`, reads `designer.documentJson()`, posts it to `/api/render`, previews the response and offers the download. |
-| `examples/typescript/public/assets/demo.css` | Layout and styling for the demo pages. |
-| `examples/typescript/server.test.ts` | Tests for the server routes and the three targets, against a real report server. |
-| `examples/typescript/compose.yaml` | Starts `report-server` and the demo server. |
+| `examples/python/server.py` | Python HTTP server with the same routes and headers. The render route calls `client.render()` from `sdk/python`. Standard library only. |
+| `examples/<language>/public/index.html` | Overview page with links to the three target demos. |
+| `examples/<language>/public/reports.html` | Demo page for paper reports. |
+| `examples/<language>/public/labels.html` | Demo page for labels. |
+| `examples/<language>/public/receipts.html` | Demo page for receipts. |
+| `examples/<language>/public/assets/demo.js` | Shared page code: loads an example, calls `ErdReportDesigner.mountReportDesigner({ root, template, composition, fonts })`, reads `designer.documentJson()`, posts it to `/api/render`, previews the response and offers the download. |
+| `examples/<language>/public/assets/demo.css` | Layout and styling for the demo pages. |
+| `examples/<language>/compose.yaml` | Starts `report-server` and the demo server. |
 
-The page embeds the designer like this (the full snippet is in the "How this page embeds the
-designer" block on each page):
+Each server fills two slots in the pages: the language name (`<span data-demo-language></span>`)
+and the version badge (`<span class="demo-badge" data-demo-versions></span>`). The badge joins
+the designer version from `designer/PROVENANCE`, the SDK version from the SDK package file and
+the report server version from its health answer.
+
+The page embeds the designer like this:
 
 ```html
 <link rel="stylesheet" href="/designer/report-designer.css" />
@@ -84,6 +93,13 @@ const result = await client.render({ template, data, format });
 res.end(result.bytes);                           // PDF, DOCX, PNG, ZPL, ESC/POS, ...
 ```
 
+```python
+# examples/python/server.py
+client = Client.from_env()                        # ERD_REPORT_URL, container mode
+result = client.render(RenderRequest.in_format(format, template).with_data(data))
+# result.bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
+```
+
 Routes of the demo server:
 
 | Route | Purpose |
@@ -98,41 +114,19 @@ Routes of the demo server:
 | Folder | What is in it |
 |---|---|
 | `designer/` | The report designer v2.9.5 (browser script, stylesheet, fonts, schema). |
-| `sdk/typescript/` | The TypeScript SDK and its own tests. |
-| `examples/typescript/` | The TypeScript demo: server, pages, assets, tests and `compose.yaml`. |
+| `sdk/typescript/` | The TypeScript SDK. |
+| `sdk/python/` | The Python SDK. |
+| `examples/typescript/` | The TypeScript demo: server, pages, assets and `compose.yaml`. |
+| `examples/python/` | The Python demo: server, pages, assets and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
 `examples/<language>/`. It does not change the others.
 
-## Tests
-
-The demo tests run against a running report server (`ERD_REPORT_URL`, default
-`http://127.0.0.1:8080`). Start the stack first, then run:
-
-```bash
-cd examples/typescript
-docker compose up -d
-docker compose exec typescript node --test server.test.ts
-npm run typecheck   # needs npm install in sdk/typescript once
-```
-
-The tests check the pages, the designer assets, path traversal, the example endpoints, and
-real renders for each target: report PDF/PNG/DOCX/XLSX, label PNG/PDF/ZPL, receipt PNG/PDF/ESC/POS.
-
-Test the TypeScript SDK itself:
-
-```bash
-cd sdk/typescript
-npm install
-npm run typecheck
-npm test
-```
-
 ## Licence
 
 A licence for this repo is not added yet; it will be added last. The files in `designer/`
 keep the terms of the designer release they come from (see `designer/NOTICE.txt` and
-`designer/PROVENANCE`). Host the designer with your own application; do not publish it on a
+`designer/PROVENANCE`). Host the designer with its own application; do not publish it on a
 public CDN.
