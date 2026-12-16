@@ -182,6 +182,15 @@ function previewMessage(text, className = 'demo-placeholder') {
   dom.preview.append(p);
 }
 
+// A failed render removes the previous result, so Download never serves a file
+// that does not match the error shown in the preview.
+function failRender(message) {
+  setDownload(null);
+  setPreviewUrl(null);
+  previewMessage(message, 'demo-error');
+  setStatus('Render failed.');
+}
+
 function fillExamples() {
   dom.example.replaceChildren();
   for (const example of state.examples) {
@@ -286,29 +295,25 @@ async function render(format) {
   if (!state.handle) return;
   const design = currentDesign();
   if (design === null) {
-    previewMessage('The designer did not return a JSON template.', 'demo-error');
-    setStatus('Render failed.');
+    failRender('The designer did not return a JSON template.');
     return;
   }
   let template;
   try {
     template = JSON.parse(design);
   } catch (error) {
-    previewMessage(`The designer did not return a JSON template: ${error.message}`, 'demo-error');
-    setStatus('Render failed.');
+    failRender(`The designer did not return a JSON template: ${error.message}`);
     return;
   }
   let data;
   try {
     data = JSON.parse(dom.data.value);
   } catch (error) {
-    previewMessage(`Sample data is not valid JSON: ${error.message}`, 'demo-error');
-    setStatus('Render failed.');
+    failRender(`Sample data is not valid JSON: ${error.message}`);
     return;
   }
   if (data === null || typeof data !== 'object' || Array.isArray(data)) {
-    previewMessage('Sample data must be a JSON object ({ ... }).', 'demo-error');
-    setStatus('Render failed.');
+    failRender('Sample data must be a JSON object ({ ... }).');
     return;
   }
 
@@ -363,9 +368,7 @@ async function render(format) {
     checkStale();
   } catch (error) {
     if (seq !== state.requestSeq) return;
-    setDownload(null);
-    previewMessage(error.message, 'demo-error');
-    setStatus('Render failed.');
+    failRender(error.message);
     checkStale();
   } finally {
     if (seq === state.requestSeq) {
