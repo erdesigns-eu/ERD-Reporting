@@ -32,6 +32,7 @@ The following components retain their own licences.
 | Independent JPEG Group | IJG | [licences/jpeg-README.ijg](licences/jpeg-README.ijg) |
 | JPEG SIMD routines | zlib | [licences/jpeg-simd.txt](licences/jpeg-simd.txt) |
 | zlib | Zlib | [licences/zlib-LICENSE](licences/zlib-LICENSE) |
+| libpsl | MIT | [licences/libpsl-COPYING](licences/libpsl-COPYING) |
 | AbrilFatface | Font licence | [fonts/AbrilFatface/LICENSE.txt](fonts/AbrilFatface/LICENSE.txt) |
 | Alegreya | Font licence | [fonts/Alegreya/LICENSE.txt](fonts/Alegreya/LICENSE.txt) |
 | AlfaSlabOne | Font licence | [fonts/AlfaSlabOne/LICENSE.txt](fonts/AlfaSlabOne/LICENSE.txt) |
