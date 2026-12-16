@@ -102,7 +102,6 @@ Routes of the demo server:
 | `examples/typescript/` | The TypeScript demo: server, pages, assets, tests and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
-| `protocol/`, `sdk/golden/` | Test data that the SDK tests use. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
 `examples/<language>/`. It does not change the others.
