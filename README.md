@@ -1,4 +1,4 @@
-# ERD Reporting
+# ERD-Reporting
 
 Build reports, shipping labels and receipts into your app. Design a template in the browser, fill it with JSON data and generate a file using the ERD Reporting SDK for your language.
 
