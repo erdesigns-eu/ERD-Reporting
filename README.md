@@ -1,10 +1,10 @@
 # ERD Reporting: end-to-end examples
 
-This repo shows the full reporting stack in a TypeScript, Python, Go, PHP, Ruby, Java and C# (.NET) example:
+This repo shows the full reporting stack in a TypeScript, Python, Go, PHP, Ruby, Java, C# (.NET) and Kotlin example:
 
 1. **Designer**: the report designer embedded in our own web pages, not its stock demo page.
 2. **Report server**: a container that turns a template and data into a document.
-3. **SDK**: the TypeScript client in `sdk/typescript/`, the Python client in `sdk/python/`, the Go client in `sdk/go/`, the PHP client in `sdk/php/`, the Ruby client in `sdk/ruby/`, the Java client in `sdk/java/` and the C# client in `sdk/dotnet/`.
+3. **SDK**: the TypeScript client in `sdk/typescript/`, the Python client in `sdk/python/`, the Go client in `sdk/go/`, the PHP client in `sdk/php/`, the Ruby client in `sdk/ruby/`, the Java client in `sdk/java/`, the C# client in `sdk/dotnet/` and the Kotlin client in `sdk/kotlin/`.
    The demo server of each language calls its SDK to render.
 
 The demo has three pages that use the same designer with another target:
@@ -29,7 +29,7 @@ You need Docker. No API key is needed.
 2. Start the report server and the demo server of the language you want:
 
    ```bash
-   cd examples/typescript   # or examples/python, examples/go, examples/php, examples/ruby, examples/java or examples/dotnet
+   cd examples/typescript   # or examples/python, examples/go, examples/php, examples/ruby, examples/java, examples/dotnet or examples/kotlin
    docker compose up -d
    ```
 
@@ -61,6 +61,7 @@ The pages and assets are the same for every language. Only the backend differs.
 | `examples/ruby/server.rb` | Ruby HTTP server with the same routes and headers. The render route calls `client.render()` from `sdk/ruby`. Standard library only; no gems, so it runs in `ruby:3.3-slim`. |
 | `examples/java/ErdReportingDemo.java` | Java HTTP server with the same routes and headers, on the JDK's `com.sun.net.httpserver`. The render route calls `client.render()` from `sdk/java`. `examples/java/run.sh` compiles the SDK and the demo and starts the server; no Maven or extra jars. |
 | `examples/dotnet/Program.cs` | C# HTTP server with the same routes and headers, on ASP.NET Core (part of .NET). The render route calls `client.RenderAsync()` from `sdk/dotnet`. `examples/dotnet/run.sh` builds the SDK and the demo into `/tmp` and starts the server; no NuGet packages. |
+| `examples/kotlin/ErdReportingDemo.kt` | Kotlin HTTP server with the same routes and headers, on the JDK's `com.sun.net.httpserver`. The render route calls `client.render()` from `sdk/kotlin`. `examples/kotlin/run.sh` downloads the official Kotlin compiler when it is missing, compiles the SDK and the demo into `/tmp` and starts the server; no Gradle or extra jars. |
 | `examples/shared/public/index.html` | Overview page with links to the three target demos. |
 | `examples/shared/public/reports.html` | Demo page for paper reports. |
 | `examples/shared/public/labels.html` | Demo page for labels. |
@@ -140,6 +141,13 @@ var result = await client.RenderAsync(RenderRequest.InFormat(format, template).W
 // result.Bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
 ```
 
+```kotlin
+// examples/kotlin/ErdReportingDemo.kt
+val client = ReportClient(ReportClient.Options().baseUrl(reportUrl))
+val result = client.render(RenderRequest.inFormat(format, template).withData(data))
+// result.bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
+```
+
 Routes of the demo server:
 
 | Route | Purpose |
@@ -161,6 +169,7 @@ Routes of the demo server:
 | `sdk/ruby/` | The Ruby SDK (`sdk/ruby/VERSION` holds its version for the badge). |
 | `sdk/java/` | The Java SDK (`sdk/java/VERSION` holds its version for the badge). |
 | `sdk/dotnet/` | The C#/.NET SDK (`sdk/dotnet/VERSION` holds its version for the badge). |
+| `sdk/kotlin/` | The Kotlin SDK (`sdk/kotlin/VERSION` holds its version for the badge). |
 | `examples/shared/public/` | The demo pages and assets, shared by all languages. |
 | `examples/typescript/` | The TypeScript demo: server and `compose.yaml`. |
 | `examples/python/` | The Python demo: server and `compose.yaml`. |
@@ -169,15 +178,17 @@ Routes of the demo server:
 | `examples/ruby/` | The Ruby demo: server and `compose.yaml`. |
 | `examples/java/` | The Java demo: server, `run.sh` and `compose.yaml`. |
 | `examples/dotnet/` | The .NET demo: server, `run.sh` and `compose.yaml`. |
+| `examples/kotlin/` | The Kotlin demo: server, `run.sh` and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
 `examples/<language>/`. It uses the pages in `examples/shared/public/` and does not change
 the others. The Go demo runs in `golang:1.27-alpine`, the PHP demo in `php:8.2-cli`,
-the Ruby demo in `ruby:3.3-slim`, the Java demo in `eclipse-temurin:21-jdk` and the .NET demo in
-`mcr.microsoft.com/dotnet/sdk:10.0`; `ERD_REPORT_IMAGE` picks the report server image, as in the
-other demos.
+the Ruby demo in `ruby:3.3-slim`, the Java and Kotlin demos in `eclipse-temurin:21-jdk`, and the
+.NET demo in `mcr.microsoft.com/dotnet/sdk:10.0`. The Kotlin demo downloads the official Kotlin
+compiler into the `kotlin-toolchain` Docker volume on its first start. `ERD_REPORT_IMAGE` picks
+the report server image, as in the other demos.
 
 ## Licence
 
