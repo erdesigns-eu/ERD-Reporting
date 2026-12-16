@@ -1,0 +1,12 @@
+ERD Report Server
+Copyright (c) 2024-2026 ERDesigns (Ernst Reidinga). All rights reserved.
+
+This archive is private software and may not be copied, modified, or distributed without
+explicit written permission from Ernst Reidinga. It is provided to ERD Report Cloud customers
+and to report server licensees for rendering ERDesigns report, label and receipt templates
+under their service or licence agreement.
+
+The bundled fonts are third-party fonts, each under the licence in its own
+fonts/<family>/LICENSE.txt. The components linked into erd-report-server, and the CA bundle the
+image carries, are listed with the licence each is used under in THIRD-PARTY-NOTICES.md; the
+licence texts of the bundled components are in licences/.

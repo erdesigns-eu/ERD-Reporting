@@ -1,0 +1,7 @@
+upstream_tree=2d412d9bead77512a8b2e755ece864a9d831411d
+upstream_commit=53f59010b48dfed20b55567ae05d990d99417c35
+built_from=a44314606876b89ee30bb7786c5c6473bc859dd9
+sha256=d5067ba8dfa1ab77221c020648880e3a53bcfccafedeff448cb0f2b66bc6f51b
+platform=linux-arm64
+target=linux-arm64-musl
+release=server-v1.3.0

@@ -20,21 +20,24 @@ data, press **Render**, see the result in the browser and **Download** it with t
 extension. The designer runs fully in the browser; rendering happens on the demo server with
 the SDK of that language. The page shows which language it runs.
 
-You need Docker. No API key is needed.
+You need Docker. No API key is needed. The repo has everything: the pages, the SDKs and the
+report server release in `report-server/`.
 
 ## Quick start
 
-1. Get the report server image. It is built locally; it is not on a registry yet.
-   Build it from the Report Cloud repo, then tag it `erd-report-server:1.3.0`.
-2. Start the report server and the demo server of the language you want:
+1. Clone this repo and start the report server and the demo server of the language you want:
 
    ```bash
-   cd examples/typescript   # or examples/python, examples/go, examples/php, examples/ruby, examples/java, examples/dotnet or examples/kotlin
+   git clone https://github.com/erdesigns-eu/ERD-Reporting.git
+   cd ERD-Reporting/examples/typescript   # or examples/python, examples/go, examples/php, examples/ruby, examples/java, examples/dotnet or examples/kotlin
    docker compose up -d
    ```
 
-3. Open <http://127.0.0.1:3000>.
-4. Stop everything:
+   The first start builds `erd-report-server:1.3.0` from `report-server/` (a `FROM scratch`
+   image; no report server download or second checkout is needed). Later starts reuse the image.
+
+2. Open <http://127.0.0.1:3000>.
+3. Stop everything:
 
    ```bash
    docker compose down
@@ -42,8 +45,8 @@ You need Docker. No API key is needed.
 
 All examples use the same ports (3000 and 8080), so run one at a time.
 
-If your image has another tag, set `ERD_REPORT_IMAGE` first, for example
-`ERD_REPORT_IMAGE=erd-report-server:1.3.0`.
+Set `ERD_REPORT_IMAGE` to build the report server image under another tag, for example
+`ERD_REPORT_IMAGE=erd-report-server:my-tag`.
 
 The demo server listens on port 3000 (`PORT` and `HOST` change that). It reaches the report
 server through `ERD_REPORT_URL`; inside compose that is `http://report-server:8080`.
@@ -68,7 +71,7 @@ The pages and assets are the same for every language. Only the backend differs.
 | `examples/shared/public/receipts.html` | Demo page for receipts. |
 | `examples/shared/public/assets/demo.js` | Shared page code: loads an example, calls `ErdReportDesigner.mountReportDesigner({ root, template, composition, fonts })`, reads `designer.documentJson()`, posts it to `/api/render`, previews the response and offers the download. |
 | `examples/shared/public/assets/demo.css` | Layout and styling for the demo pages. |
-| `examples/<language>/compose.yaml` | Starts `report-server` and the demo server. |
+| `examples/<language>/compose.yaml` | Builds `report-server` from `report-server/` and starts it with the demo server. |
 
 Each server fills two slots in the pages: the language name (`<span data-demo-language></span>`)
 and the version badge (`<span class="demo-badge" data-demo-versions></span>`). The badge joins
@@ -162,6 +165,7 @@ Routes of the demo server:
 | Folder | What is in it |
 |---|---|
 | `designer/` | The report designer v2.9.5 (browser script, stylesheet, fonts, schema). |
+| `report-server/` | The report server 1.3.0 release: binaries for linux/amd64 and linux/arm64, fonts, Dockerfile, licences and provenance. Compose builds `erd-report-server:1.3.0` from this folder. |
 | `sdk/typescript/` | The TypeScript SDK. |
 | `sdk/python/` | The Python SDK. |
 | `sdk/go/` | The Go SDK (`sdk/go/VERSION` holds its version for the badge). |
@@ -187,8 +191,8 @@ Each language has its own compose file. A new language adds `sdk/<language>/` an
 the others. The Go demo runs in `golang:1.27-alpine`, the PHP demo in `php:8.2-cli`,
 the Ruby demo in `ruby:3.3-slim`, the Java and Kotlin demos in `eclipse-temurin:21-jdk`, and the
 .NET demo in `mcr.microsoft.com/dotnet/sdk:10.0`. The Kotlin demo downloads the official Kotlin
-compiler into the `kotlin-toolchain` Docker volume on its first start. `ERD_REPORT_IMAGE` picks
-the report server image, as in the other demos.
+compiler into the `kotlin-toolchain` Docker volume on its first start. `ERD_REPORT_IMAGE` sets
+the tag of the report server image that compose builds, as in the other demos.
 
 ## Licence
 

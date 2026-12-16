@@ -5,11 +5,13 @@ name: erd-reporting-kotlin
 # Open the demo:
 #   http://127.0.0.1:3000
 #
-# Needs the image erd-report-server:1.3.0 on this machine (see the README).
-# Set ERD_REPORT_IMAGE to use another local image tag.
+# Builds the report server from report-server/ on first start.
+# Set ERD_REPORT_IMAGE to use another tag for the built image.
 
 services:
   report-server:
+    build:
+      context: ../../report-server
     image: ${ERD_REPORT_IMAGE:-erd-report-server:1.3.0}
     ports:
       - "127.0.0.1:8080:8080"

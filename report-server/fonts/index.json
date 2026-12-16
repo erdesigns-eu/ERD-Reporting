@@ -1,0 +1,638 @@
+{
+    "format": "erd-report-fonts",
+    "version": 1,
+    "families": {
+        "Abril Fatface": [
+            "AbrilFatface/AbrilFatface-Regular.ttf"
+        ],
+        "Alegreya": [
+            "Alegreya/Alegreya-Bold.ttf",
+            "Alegreya/Alegreya-BoldItalic.ttf",
+            "Alegreya/Alegreya-Italic.ttf",
+            "Alegreya/Alegreya-Regular.ttf"
+        ],
+        "Alfa Slab One": [
+            "AlfaSlabOne/AlfaSlabOne-Regular.ttf"
+        ],
+        "Amatic SC": [
+            "AmaticSC/AmaticSC-Bold.ttf",
+            "AmaticSC/AmaticSC-Regular.ttf"
+        ],
+        "Anonymous Pro": [
+            "AnonymousPro/AnonymousPro-Bold.ttf",
+            "AnonymousPro/AnonymousPro-BoldItalic.ttf",
+            "AnonymousPro/AnonymousPro-Italic.ttf",
+            "AnonymousPro/AnonymousPro-Regular.ttf"
+        ],
+        "Anton": [
+            "Anton/Anton-Regular.ttf"
+        ],
+        "Architects Daughter": [
+            "ArchitectsDaughter/ArchitectsDaughter-Regular.ttf"
+        ],
+        "Archivo": [
+            "Archivo/Archivo-Bold.ttf",
+            "Archivo/Archivo-BoldItalic.ttf",
+            "Archivo/Archivo-Italic.ttf",
+            "Archivo/Archivo-Regular.ttf"
+        ],
+        "Archivo Black": [
+            "ArchivoBlack/ArchivoBlack-Regular.ttf"
+        ],
+        "Arimo": [
+            "Arimo/Arimo-Bold.ttf",
+            "Arimo/Arimo-BoldItalic.ttf",
+            "Arimo/Arimo-Italic.ttf",
+            "Arimo/Arimo-Regular.ttf"
+        ],
+        "Arvo": [
+            "Arvo/Arvo-Bold.ttf",
+            "Arvo/Arvo-BoldItalic.ttf",
+            "Arvo/Arvo-Italic.ttf",
+            "Arvo/Arvo-Regular.ttf"
+        ],
+        "Asap": [
+            "Asap/Asap-Bold.ttf",
+            "Asap/Asap-BoldItalic.ttf",
+            "Asap/Asap-Italic.ttf",
+            "Asap/Asap-Regular.ttf"
+        ],
+        "Assistant": [
+            "Assistant/Assistant-Bold.ttf",
+            "Assistant/Assistant-Regular.ttf"
+        ],
+        "Audiowide": [
+            "Audiowide/Audiowide-Regular.ttf"
+        ],
+        "Bangers": [
+            "Bangers/Bangers-Regular.ttf"
+        ],
+        "Barlow": [
+            "Barlow/Barlow-Bold.ttf",
+            "Barlow/Barlow-BoldItalic.ttf",
+            "Barlow/Barlow-Italic.ttf",
+            "Barlow/Barlow-Regular.ttf"
+        ],
+        "Be Vietnam Pro": [
+            "BeVietnamPro/BeVietnamPro-Bold.ttf",
+            "BeVietnamPro/BeVietnamPro-BoldItalic.ttf",
+            "BeVietnamPro/BeVietnamPro-Italic.ttf",
+            "BeVietnamPro/BeVietnamPro-Regular.ttf"
+        ],
+        "Bebas Neue": [
+            "BebasNeue/BebasNeue-Regular.ttf"
+        ],
+        "Bitter": [
+            "Bitter/Bitter-Bold.ttf",
+            "Bitter/Bitter-BoldItalic.ttf",
+            "Bitter/Bitter-Italic.ttf",
+            "Bitter/Bitter-Regular.ttf"
+        ],
+        "Cabin": [
+            "Cabin/Cabin-Bold.ttf",
+            "Cabin/Cabin-BoldItalic.ttf",
+            "Cabin/Cabin-Italic.ttf",
+            "Cabin/Cabin-Regular.ttf"
+        ],
+        "Cardo": [
+            "Cardo/Cardo-Bold.ttf",
+            "Cardo/Cardo-Italic.ttf",
+            "Cardo/Cardo-Regular.ttf"
+        ],
+        "Catamaran": [
+            "Catamaran/Catamaran-Bold.ttf",
+            "Catamaran/Catamaran-Regular.ttf"
+        ],
+        "Caveat": [
+            "Caveat/Caveat-Bold.ttf",
+            "Caveat/Caveat-Regular.ttf"
+        ],
+        "Cinzel": [
+            "Cinzel/Cinzel-Bold.ttf",
+            "Cinzel/Cinzel-Regular.ttf"
+        ],
+        "Comfortaa": [
+            "Comfortaa/Comfortaa-Bold.ttf",
+            "Comfortaa/Comfortaa-Regular.ttf"
+        ],
+        "Cormorant Garamond": [
+            "CormorantGaramond/CormorantGaramond-Bold.ttf",
+            "CormorantGaramond/CormorantGaramond-BoldItalic.ttf",
+            "CormorantGaramond/CormorantGaramond-Italic.ttf",
+            "CormorantGaramond/CormorantGaramond-Regular.ttf"
+        ],
+        "Courgette": [
+            "Courgette/Courgette-Regular.ttf"
+        ],
+        "Courier Prime": [
+            "CourierPrime/CourierPrime-Bold.ttf",
+            "CourierPrime/CourierPrime-BoldItalic.ttf",
+            "CourierPrime/CourierPrime-Italic.ttf",
+            "CourierPrime/CourierPrime-Regular.ttf"
+        ],
+        "Cousine": [
+            "Cousine/Cousine-Bold.ttf",
+            "Cousine/Cousine-BoldItalic.ttf",
+            "Cousine/Cousine-Italic.ttf",
+            "Cousine/Cousine-Regular.ttf"
+        ],
+        "Crimson Text": [
+            "CrimsonText/CrimsonText-Bold.ttf",
+            "CrimsonText/CrimsonText-BoldItalic.ttf",
+            "CrimsonText/CrimsonText-Italic.ttf",
+            "CrimsonText/CrimsonText-Regular.ttf"
+        ],
+        "DM Mono": [
+            "DMMono/DMMono-Italic.ttf",
+            "DMMono/DMMono-Regular.ttf"
+        ],
+        "DM Sans": [
+            "DMSans/DMSans-Bold.ttf",
+            "DMSans/DMSans-BoldItalic.ttf",
+            "DMSans/DMSans-Italic.ttf",
+            "DMSans/DMSans-Regular.ttf"
+        ],
+        "DM Serif Display": [
+            "DMSerifDisplay/DMSerifDisplay-Italic.ttf",
+            "DMSerifDisplay/DMSerifDisplay-Regular.ttf"
+        ],
+        "DM Serif Text": [
+            "DMSerifText/DMSerifText-Italic.ttf",
+            "DMSerifText/DMSerifText-Regular.ttf"
+        ],
+        "Dancing Script": [
+            "DancingScript/DancingScript-Bold.ttf",
+            "DancingScript/DancingScript-Regular.ttf"
+        ],
+        "Domine": [
+            "Domine/Domine-Bold.ttf",
+            "Domine/Domine-Regular.ttf"
+        ],
+        "EB Garamond": [
+            "EBGaramond/EBGaramond-Bold.ttf",
+            "EBGaramond/EBGaramond-BoldItalic.ttf",
+            "EBGaramond/EBGaramond-Italic.ttf",
+            "EBGaramond/EBGaramond-Regular.ttf"
+        ],
+        "Encode Sans": [
+            "EncodeSans/EncodeSans-Bold.ttf",
+            "EncodeSans/EncodeSans-Regular.ttf"
+        ],
+        "Exo 2": [
+            "Exo2/Exo2-Bold.ttf",
+            "Exo2/Exo2-BoldItalic.ttf",
+            "Exo2/Exo2-Italic.ttf",
+            "Exo2/Exo2-Regular.ttf"
+        ],
+        "Figtree": [
+            "Figtree/Figtree-Bold.ttf",
+            "Figtree/Figtree-BoldItalic.ttf",
+            "Figtree/Figtree-Italic.ttf",
+            "Figtree/Figtree-Regular.ttf"
+        ],
+        "Fira Code": [
+            "FiraCode/FiraCode-Bold.ttf",
+            "FiraCode/FiraCode-Regular.ttf"
+        ],
+        "Fira Sans": [
+            "FiraSans/FiraSans-Bold.ttf",
+            "FiraSans/FiraSans-BoldItalic.ttf",
+            "FiraSans/FiraSans-Italic.ttf",
+            "FiraSans/FiraSans-Regular.ttf"
+        ],
+        "Frank Ruhl Libre": [
+            "FrankRuhlLibre/FrankRuhlLibre-Bold.ttf",
+            "FrankRuhlLibre/FrankRuhlLibre-Regular.ttf"
+        ],
+        "Fredoka": [
+            "Fredoka/Fredoka-Bold.ttf",
+            "Fredoka/Fredoka-Regular.ttf"
+        ],
+        "Gelasio": [
+            "Gelasio/Gelasio-Bold.ttf",
+            "Gelasio/Gelasio-BoldItalic.ttf",
+            "Gelasio/Gelasio-Italic.ttf",
+            "Gelasio/Gelasio-Regular.ttf"
+        ],
+        "Great Vibes": [
+            "GreatVibes/GreatVibes-Regular.ttf"
+        ],
+        "Heebo": [
+            "Heebo/Heebo-Bold.ttf",
+            "Heebo/Heebo-Regular.ttf"
+        ],
+        "Hind": [
+            "Hind/Hind-Bold.ttf",
+            "Hind/Hind-Regular.ttf"
+        ],
+        "Homemade Apple": [
+            "HomemadeApple/HomemadeApple-Regular.ttf"
+        ],
+        "IBM Plex Mono": [
+            "IBMPlexMono/IBMPlexMono-Bold.ttf",
+            "IBMPlexMono/IBMPlexMono-BoldItalic.ttf",
+            "IBMPlexMono/IBMPlexMono-Italic.ttf",
+            "IBMPlexMono/IBMPlexMono-Regular.ttf"
+        ],
+        "IBM Plex Sans": [
+            "IBMPlexSans/IBMPlexSans-Bold.ttf",
+            "IBMPlexSans/IBMPlexSans-BoldItalic.ttf",
+            "IBMPlexSans/IBMPlexSans-Italic.ttf",
+            "IBMPlexSans/IBMPlexSans-Regular.ttf"
+        ],
+        "IBM Plex Serif": [
+            "IBMPlexSerif/IBMPlexSerif-Bold.ttf",
+            "IBMPlexSerif/IBMPlexSerif-BoldItalic.ttf",
+            "IBMPlexSerif/IBMPlexSerif-Italic.ttf",
+            "IBMPlexSerif/IBMPlexSerif-Regular.ttf"
+        ],
+        "Inconsolata": [
+            "Inconsolata/Inconsolata-Bold.ttf",
+            "Inconsolata/Inconsolata-Regular.ttf"
+        ],
+        "Indie Flower": [
+            "IndieFlower/IndieFlower-Regular.ttf"
+        ],
+        "Inter": [
+            "Inter/Inter-Bold.ttf",
+            "Inter/Inter-BoldItalic.ttf",
+            "Inter/Inter-Italic.ttf",
+            "Inter/Inter-Regular.ttf"
+        ],
+        "JetBrains Mono": [
+            "JetBrainsMono/JetBrainsMono-Bold.ttf",
+            "JetBrainsMono/JetBrainsMono-BoldItalic.ttf",
+            "JetBrainsMono/JetBrainsMono-Italic.ttf",
+            "JetBrainsMono/JetBrainsMono-Regular.ttf"
+        ],
+        "Josefin Sans": [
+            "JosefinSans/JosefinSans-Bold.ttf",
+            "JosefinSans/JosefinSans-BoldItalic.ttf",
+            "JosefinSans/JosefinSans-Italic.ttf",
+            "JosefinSans/JosefinSans-Regular.ttf"
+        ],
+        "Jost": [
+            "Jost/Jost-Bold.ttf",
+            "Jost/Jost-BoldItalic.ttf",
+            "Jost/Jost-Italic.ttf",
+            "Jost/Jost-Regular.ttf"
+        ],
+        "Kanit": [
+            "Kanit/Kanit-Bold.ttf",
+            "Kanit/Kanit-BoldItalic.ttf",
+            "Kanit/Kanit-Italic.ttf",
+            "Kanit/Kanit-Regular.ttf"
+        ],
+        "Karla": [
+            "Karla/Karla-Bold.ttf",
+            "Karla/Karla-BoldItalic.ttf",
+            "Karla/Karla-Italic.ttf",
+            "Karla/Karla-Regular.ttf"
+        ],
+        "Kaushan Script": [
+            "KaushanScript/KaushanScript-Regular.ttf"
+        ],
+        "Lato": [
+            "Lato/Lato-Bold.ttf",
+            "Lato/Lato-BoldItalic.ttf",
+            "Lato/Lato-Italic.ttf",
+            "Lato/Lato-Regular.ttf"
+        ],
+        "Lexend": [
+            "Lexend/Lexend-Bold.ttf",
+            "Lexend/Lexend-Regular.ttf"
+        ],
+        "Libre Baskerville": [
+            "LibreBaskerville/LibreBaskerville-Bold.ttf",
+            "LibreBaskerville/LibreBaskerville-BoldItalic.ttf",
+            "LibreBaskerville/LibreBaskerville-Italic.ttf",
+            "LibreBaskerville/LibreBaskerville-Regular.ttf"
+        ],
+        "Libre Franklin": [
+            "LibreFranklin/LibreFranklin-Bold.ttf",
+            "LibreFranklin/LibreFranklin-BoldItalic.ttf",
+            "LibreFranklin/LibreFranklin-Italic.ttf",
+            "LibreFranklin/LibreFranklin-Regular.ttf"
+        ],
+        "Lilita One": [
+            "LilitaOne/LilitaOne-Regular.ttf"
+        ],
+        "Literata": [
+            "Literata/Literata-Bold.ttf",
+            "Literata/Literata-BoldItalic.ttf",
+            "Literata/Literata-Italic.ttf",
+            "Literata/Literata-Regular.ttf"
+        ],
+        "Lobster": [
+            "Lobster/Lobster-Regular.ttf"
+        ],
+        "Lora": [
+            "Lora/Lora-Bold.ttf",
+            "Lora/Lora-BoldItalic.ttf",
+            "Lora/Lora-Italic.ttf",
+            "Lora/Lora-Regular.ttf"
+        ],
+        "Luckiest Guy": [
+            "LuckiestGuy/LuckiestGuy-Regular.ttf"
+        ],
+        "Manrope": [
+            "Manrope/Manrope-Bold.ttf",
+            "Manrope/Manrope-Regular.ttf"
+        ],
+        "Merriweather": [
+            "Merriweather/Merriweather-Bold.ttf",
+            "Merriweather/Merriweather-BoldItalic.ttf",
+            "Merriweather/Merriweather-Italic.ttf",
+            "Merriweather/Merriweather-Regular.ttf"
+        ],
+        "Montserrat": [
+            "Montserrat/Montserrat-Bold.ttf",
+            "Montserrat/Montserrat-BoldItalic.ttf",
+            "Montserrat/Montserrat-Italic.ttf",
+            "Montserrat/Montserrat-Regular.ttf"
+        ],
+        "Mulish": [
+            "Mulish/Mulish-Bold.ttf",
+            "Mulish/Mulish-BoldItalic.ttf",
+            "Mulish/Mulish-Italic.ttf",
+            "Mulish/Mulish-Regular.ttf"
+        ],
+        "Newsreader": [
+            "Newsreader/Newsreader-Bold.ttf",
+            "Newsreader/Newsreader-BoldItalic.ttf",
+            "Newsreader/Newsreader-Italic.ttf",
+            "Newsreader/Newsreader-Regular.ttf"
+        ],
+        "Noto Sans": [
+            "NotoSans/NotoSans-Bold.ttf",
+            "NotoSans/NotoSans-BoldItalic.ttf",
+            "NotoSans/NotoSans-Italic.ttf",
+            "NotoSans/NotoSans-Regular.ttf"
+        ],
+        "Noto Sans Mono": [
+            "NotoSansMono/NotoSansMono-Bold.ttf",
+            "NotoSansMono/NotoSansMono-Regular.ttf"
+        ],
+        "Noto Serif": [
+            "NotoSerif/NotoSerif-Bold.ttf",
+            "NotoSerif/NotoSerif-BoldItalic.ttf",
+            "NotoSerif/NotoSerif-Italic.ttf",
+            "NotoSerif/NotoSerif-Regular.ttf"
+        ],
+        "Nunito": [
+            "Nunito/Nunito-Bold.ttf",
+            "Nunito/Nunito-BoldItalic.ttf",
+            "Nunito/Nunito-Italic.ttf",
+            "Nunito/Nunito-Regular.ttf"
+        ],
+        "Nunito Sans": [
+            "NunitoSans/NunitoSans-Bold.ttf",
+            "NunitoSans/NunitoSans-BoldItalic.ttf",
+            "NunitoSans/NunitoSans-Italic.ttf",
+            "NunitoSans/NunitoSans-Regular.ttf"
+        ],
+        "Old Standard TT": [
+            "OldStandardTT/OldStandardTT-Bold.ttf",
+            "OldStandardTT/OldStandardTT-Italic.ttf",
+            "OldStandardTT/OldStandardTT-Regular.ttf"
+        ],
+        "Open Sans": [
+            "OpenSans/OpenSans-Bold.ttf",
+            "OpenSans/OpenSans-BoldItalic.ttf",
+            "OpenSans/OpenSans-Italic.ttf",
+            "OpenSans/OpenSans-Regular.ttf"
+        ],
+        "Orbitron": [
+            "Orbitron/Orbitron-Bold.ttf",
+            "Orbitron/Orbitron-Regular.ttf"
+        ],
+        "Oswald": [
+            "Oswald/Oswald-Bold.ttf",
+            "Oswald/Oswald-Regular.ttf"
+        ],
+        "Outfit": [
+            "Outfit/Outfit-Bold.ttf",
+            "Outfit/Outfit-Regular.ttf"
+        ],
+        "Overpass": [
+            "Overpass/Overpass-Bold.ttf",
+            "Overpass/Overpass-BoldItalic.ttf",
+            "Overpass/Overpass-Italic.ttf",
+            "Overpass/Overpass-Regular.ttf"
+        ],
+        "PT Sans": [
+            "PTSans/PTSans-Bold.ttf",
+            "PTSans/PTSans-BoldItalic.ttf",
+            "PTSans/PTSans-Italic.ttf",
+            "PTSans/PTSans-Regular.ttf"
+        ],
+        "PT Serif": [
+            "PTSerif/PTSerif-Bold.ttf",
+            "PTSerif/PTSerif-BoldItalic.ttf",
+            "PTSerif/PTSerif-Italic.ttf",
+            "PTSerif/PTSerif-Regular.ttf"
+        ],
+        "Pacifico": [
+            "Pacifico/Pacifico-Regular.ttf"
+        ],
+        "Patrick Hand": [
+            "PatrickHand/PatrickHand-Regular.ttf"
+        ],
+        "Permanent Marker": [
+            "PermanentMarker/PermanentMarker-Regular.ttf"
+        ],
+        "Playfair Display": [
+            "PlayfairDisplay/PlayfairDisplay-Bold.ttf",
+            "PlayfairDisplay/PlayfairDisplay-BoldItalic.ttf",
+            "PlayfairDisplay/PlayfairDisplay-Italic.ttf",
+            "PlayfairDisplay/PlayfairDisplay-Regular.ttf"
+        ],
+        "Plus Jakarta Sans": [
+            "PlusJakartaSans/PlusJakartaSans-Bold.ttf",
+            "PlusJakartaSans/PlusJakartaSans-BoldItalic.ttf",
+            "PlusJakartaSans/PlusJakartaSans-Italic.ttf",
+            "PlusJakartaSans/PlusJakartaSans-Regular.ttf"
+        ],
+        "Poppins": [
+            "Poppins/Poppins-Bold.ttf",
+            "Poppins/Poppins-BoldItalic.ttf",
+            "Poppins/Poppins-Italic.ttf",
+            "Poppins/Poppins-Regular.ttf"
+        ],
+        "Press Start 2P": [
+            "PressStart2P/PressStart2P-Regular.ttf"
+        ],
+        "Public Sans": [
+            "PublicSans/PublicSans-Bold.ttf",
+            "PublicSans/PublicSans-BoldItalic.ttf",
+            "PublicSans/PublicSans-Italic.ttf",
+            "PublicSans/PublicSans-Regular.ttf"
+        ],
+        "Questrial": [
+            "Questrial/Questrial-Regular.ttf"
+        ],
+        "Quicksand": [
+            "Quicksand/Quicksand-Bold.ttf",
+            "Quicksand/Quicksand-Regular.ttf"
+        ],
+        "Raleway": [
+            "Raleway/Raleway-Bold.ttf",
+            "Raleway/Raleway-BoldItalic.ttf",
+            "Raleway/Raleway-Italic.ttf",
+            "Raleway/Raleway-Regular.ttf"
+        ],
+        "Red Hat Display": [
+            "RedHatDisplay/RedHatDisplay-Bold.ttf",
+            "RedHatDisplay/RedHatDisplay-BoldItalic.ttf",
+            "RedHatDisplay/RedHatDisplay-Italic.ttf",
+            "RedHatDisplay/RedHatDisplay-Regular.ttf"
+        ],
+        "Red Hat Text": [
+            "RedHatText/RedHatText-Bold.ttf",
+            "RedHatText/RedHatText-BoldItalic.ttf",
+            "RedHatText/RedHatText-Italic.ttf",
+            "RedHatText/RedHatText-Regular.ttf"
+        ],
+        "Righteous": [
+            "Righteous/Righteous-Regular.ttf"
+        ],
+        "Roboto": [
+            "Roboto/Roboto-Bold.ttf",
+            "Roboto/Roboto-BoldItalic.ttf",
+            "Roboto/Roboto-Italic.ttf",
+            "Roboto/Roboto-Regular.ttf"
+        ],
+        "Roboto Mono": [
+            "RobotoMono/RobotoMono-Bold.ttf",
+            "RobotoMono/RobotoMono-BoldItalic.ttf",
+            "RobotoMono/RobotoMono-Italic.ttf",
+            "RobotoMono/RobotoMono-Regular.ttf"
+        ],
+        "Roboto Serif": [
+            "RobotoSerif/RobotoSerif-Bold.ttf",
+            "RobotoSerif/RobotoSerif-BoldItalic.ttf",
+            "RobotoSerif/RobotoSerif-Italic.ttf",
+            "RobotoSerif/RobotoSerif-Regular.ttf"
+        ],
+        "Roboto Slab": [
+            "RobotoSlab/RobotoSlab-Bold.ttf",
+            "RobotoSlab/RobotoSlab-Regular.ttf"
+        ],
+        "Rock Salt": [
+            "RockSalt/RockSalt-Regular.ttf"
+        ],
+        "Rubik": [
+            "Rubik/Rubik-Bold.ttf",
+            "Rubik/Rubik-BoldItalic.ttf",
+            "Rubik/Rubik-Italic.ttf",
+            "Rubik/Rubik-Regular.ttf"
+        ],
+        "Russo One": [
+            "RussoOne/RussoOne-Regular.ttf"
+        ],
+        "Sacramento": [
+            "Sacramento/Sacramento-Regular.ttf"
+        ],
+        "Satisfy": [
+            "Satisfy/Satisfy-Regular.ttf"
+        ],
+        "Shadows Into Light": [
+            "ShadowsIntoLight/ShadowsIntoLight-Regular.ttf"
+        ],
+        "Sora": [
+            "Sora/Sora-Bold.ttf",
+            "Sora/Sora-Regular.ttf"
+        ],
+        "Source Code Pro": [
+            "SourceCodePro/SourceCodePro-Bold.ttf",
+            "SourceCodePro/SourceCodePro-BoldItalic.ttf",
+            "SourceCodePro/SourceCodePro-Italic.ttf",
+            "SourceCodePro/SourceCodePro-Regular.ttf"
+        ],
+        "Source Sans 3": [
+            "SourceSans3/SourceSans3-Bold.ttf",
+            "SourceSans3/SourceSans3-BoldIt.ttf",
+            "SourceSans3/SourceSans3-It.ttf",
+            "SourceSans3/SourceSans3-Regular.ttf"
+        ],
+        "Source Serif 4": [
+            "SourceSerif4/SourceSerif4-Bold.ttf",
+            "SourceSerif4/SourceSerif4-BoldItalic.ttf",
+            "SourceSerif4/SourceSerif4-Italic.ttf",
+            "SourceSerif4/SourceSerif4-Regular.ttf"
+        ],
+        "Space Mono": [
+            "SpaceMono/SpaceMono-Bold.ttf",
+            "SpaceMono/SpaceMono-BoldItalic.ttf",
+            "SpaceMono/SpaceMono-Italic.ttf",
+            "SpaceMono/SpaceMono-Regular.ttf"
+        ],
+        "Special Elite": [
+            "SpecialElite/SpecialElite-Regular.ttf"
+        ],
+        "Spectral": [
+            "Spectral/Spectral-Bold.ttf",
+            "Spectral/Spectral-BoldItalic.ttf",
+            "Spectral/Spectral-Italic.ttf",
+            "Spectral/Spectral-Regular.ttf"
+        ],
+        "Teko": [
+            "Teko/Teko-Bold.ttf",
+            "Teko/Teko-Regular.ttf"
+        ],
+        "Tinos": [
+            "Tinos/Tinos-Bold.ttf",
+            "Tinos/Tinos-BoldItalic.ttf",
+            "Tinos/Tinos-Italic.ttf",
+            "Tinos/Tinos-Regular.ttf"
+        ],
+        "Titillium Web": [
+            "TitilliumWeb/TitilliumWeb-Bold.ttf",
+            "TitilliumWeb/TitilliumWeb-BoldItalic.ttf",
+            "TitilliumWeb/TitilliumWeb-Italic.ttf",
+            "TitilliumWeb/TitilliumWeb-Regular.ttf"
+        ],
+        "Ubuntu": [
+            "Ubuntu/Ubuntu-Bold.ttf",
+            "Ubuntu/Ubuntu-BoldItalic.ttf",
+            "Ubuntu/Ubuntu-Italic.ttf",
+            "Ubuntu/Ubuntu-Regular.ttf"
+        ],
+        "Ubuntu Mono": [
+            "UbuntuMono/UbuntuMono-Bold.ttf",
+            "UbuntuMono/UbuntuMono-BoldItalic.ttf",
+            "UbuntuMono/UbuntuMono-Italic.ttf",
+            "UbuntuMono/UbuntuMono-Regular.ttf"
+        ],
+        "Urbanist": [
+            "Urbanist/Urbanist-Bold.ttf",
+            "Urbanist/Urbanist-BoldItalic.ttf",
+            "Urbanist/Urbanist-Italic.ttf",
+            "Urbanist/Urbanist-Regular.ttf"
+        ],
+        "Varela Round": [
+            "VarelaRound/VarelaRound-Regular.ttf"
+        ],
+        "Vollkorn": [
+            "Vollkorn/Vollkorn-Bold.ttf",
+            "Vollkorn/Vollkorn-BoldItalic.ttf",
+            "Vollkorn/Vollkorn-Italic.ttf",
+            "Vollkorn/Vollkorn-Regular.ttf"
+        ],
+        "Work Sans": [
+            "WorkSans/WorkSans-Bold.ttf",
+            "WorkSans/WorkSans-BoldItalic.ttf",
+            "WorkSans/WorkSans-Italic.ttf",
+            "WorkSans/WorkSans-Regular.ttf"
+        ],
+        "Yellowtail": [
+            "Yellowtail/Yellowtail-Regular.ttf"
+        ],
+        "Zilla Slab": [
+            "ZillaSlab/ZillaSlab-Bold.ttf",
+            "ZillaSlab/ZillaSlab-BoldItalic.ttf",
+            "ZillaSlab/ZillaSlab-Italic.ttf",
+            "ZillaSlab/ZillaSlab-Regular.ttf"
+        ]
+    }
+}

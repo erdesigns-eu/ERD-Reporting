@@ -1,0 +1,7 @@
+upstream_tree=84d1aff1bfd4a6ec7a7d69c0c9241f44feb5e29e
+upstream_commit=53f59010b48dfed20b55567ae05d990d99417c35
+built_from=f32a0f4768ab52e9039f17cfaf58495267c7b8d2
+sha256=76866f92ab98d04781e194a9ecb29ad230e2e6d6855a2406032b4014c445d8f3
+platform=linux-x64
+target=linux-x64-musl
+release=server-v1.3.0
