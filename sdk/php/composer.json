@@ -1,0 +1,16 @@
+{
+    "name": "erdesigns/report-client",
+    "description": "One client for ERD Report Cloud, the self-hosted report-server container and the local erd-report-render binary.",
+    "type": "library",
+    "license": "Apache-2.0",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "ERDesigns\\ReportClient\\": "src/"
+        }
+    }
+}

@@ -1,10 +1,10 @@
 # ERD Reporting: end-to-end examples
 
-This repo shows the full reporting stack in a TypeScript, Python and Go example:
+This repo shows the full reporting stack in a TypeScript, Python, Go and PHP example:
 
 1. **Designer**: the report designer embedded in our own web pages, not its stock demo page.
 2. **Report server**: a container that turns a template and data into a document.
-3. **SDK**: the TypeScript client in `sdk/typescript/`, the Python client in `sdk/python/` and the Go client in `sdk/go/`.
+3. **SDK**: the TypeScript client in `sdk/typescript/`, the Python client in `sdk/python/`, the Go client in `sdk/go/` and the PHP client in `sdk/php/`.
    The demo server of each language calls its SDK to render.
 
 The demo has three pages that use the same designer with another target:
@@ -29,7 +29,7 @@ You need Docker. No API key is needed.
 2. Start the report server and the demo server of the language you want:
 
    ```bash
-   cd examples/typescript   # or examples/python or examples/go
+   cd examples/typescript   # or examples/python, examples/go or examples/php
    docker compose up -d
    ```
 
@@ -57,6 +57,7 @@ The pages and assets are the same for every language. Only the backend differs.
 | `examples/typescript/server.ts` | Node HTTP server: serves the pages, the designer files and `/assets`, and exposes `GET /api/examples/:kind`, `POST /api/render`. The render route calls `client.render({ template, data, format })` from `sdk/typescript`. No npm dependencies. |
 | `examples/python/server.py` | Python HTTP server with the same routes and headers. The render route calls `client.render()` from `sdk/python`. Standard library only. |
 | `examples/go/server.go` | Go HTTP server with the same routes and headers. The render route calls `client.Render()` from `sdk/go`. Standard library only. |
+| `examples/php/server.php` | PHP built-in server router with the same routes and headers. The render route calls `Client::render()` from `sdk/php`. Needs PHP 8.2+ with curl and json; no other dependencies. |
 | `examples/shared/public/index.html` | Overview page with links to the three target demos. |
 | `examples/shared/public/reports.html` | Demo page for paper reports. |
 | `examples/shared/public/labels.html` | Demo page for labels. |
@@ -108,6 +109,13 @@ result, err := client.Render(reportclient.NewRequest(format, template).WithData(
 // result.Bytes: PDF, DOCX, PNG, ZPL, ESC/POS, ...
 ```
 
+```php
+// examples/php/server.php
+$client = Client::fromEnv();                      // ERD_REPORT_URL, container mode
+$result = $client->render(RenderRequest::format($format, $template)->withData($data));
+// $result->bytes(): PDF, DOCX, PNG, ZPL, ESC/POS, ...
+```
+
 Routes of the demo server:
 
 | Route | Purpose |
@@ -125,17 +133,19 @@ Routes of the demo server:
 | `sdk/typescript/` | The TypeScript SDK. |
 | `sdk/python/` | The Python SDK. |
 | `sdk/go/` | The Go SDK (`sdk/go/VERSION` holds its version for the badge). |
+| `sdk/php/` | The PHP SDK (`sdk/php/VERSION` holds its version for the badge). |
 | `examples/shared/public/` | The demo pages and assets, shared by all languages. |
 | `examples/typescript/` | The TypeScript demo: server and `compose.yaml`. |
 | `examples/python/` | The Python demo: server and `compose.yaml`. |
 | `examples/go/` | The Go demo: server, `go.mod` and `compose.yaml`. |
+| `examples/php/` | The PHP demo: server and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
 `examples/<language>/`. It uses the pages in `examples/shared/public/` and does not change
-the others. The Go demo runs in `golang:1.27-alpine`; `ERD_REPORT_IMAGE` picks the report
-server image, as in the other demos.
+the others. The Go demo runs in `golang:1.27-alpine` and the PHP demo in `php:8.2-cli`;
+`ERD_REPORT_IMAGE` picks the report server image, as in the other demos.
 
 ## Licence
 
