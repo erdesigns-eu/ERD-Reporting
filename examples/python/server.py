@@ -39,7 +39,7 @@ from erd_report_client import (  # noqa: E402
     ReportError,
 )
 
-PUBLIC_DIR = Path(__file__).resolve().parent / "public"
+PUBLIC_DIR = ROOT / "examples" / "shared" / "public"
 DESIGNER_DIR = ROOT / "designer"
 EXAMPLES_DIR = ROOT / "shared" / "examples"
 EXAMPLE_KINDS = {"reports", "labels", "receipts"}

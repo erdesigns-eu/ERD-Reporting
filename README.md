@@ -56,12 +56,12 @@ The pages and assets are the same for every language. Only the backend differs.
 |---|---|
 | `examples/typescript/server.ts` | Node HTTP server: serves the pages, the designer files and `/assets`, and exposes `GET /api/examples/:kind`, `POST /api/render`. The render route calls `client.render({ template, data, format })` from `sdk/typescript`. No npm dependencies. |
 | `examples/python/server.py` | Python HTTP server with the same routes and headers. The render route calls `client.render()` from `sdk/python`. Standard library only. |
-| `examples/<language>/public/index.html` | Overview page with links to the three target demos. |
-| `examples/<language>/public/reports.html` | Demo page for paper reports. |
-| `examples/<language>/public/labels.html` | Demo page for labels. |
-| `examples/<language>/public/receipts.html` | Demo page for receipts. |
-| `examples/<language>/public/assets/demo.js` | Shared page code: loads an example, calls `ErdReportDesigner.mountReportDesigner({ root, template, composition, fonts })`, reads `designer.documentJson()`, posts it to `/api/render`, previews the response and offers the download. |
-| `examples/<language>/public/assets/demo.css` | Layout and styling for the demo pages. |
+| `examples/shared/public/index.html` | Overview page with links to the three target demos. |
+| `examples/shared/public/reports.html` | Demo page for paper reports. |
+| `examples/shared/public/labels.html` | Demo page for labels. |
+| `examples/shared/public/receipts.html` | Demo page for receipts. |
+| `examples/shared/public/assets/demo.js` | Shared page code: loads an example, calls `ErdReportDesigner.mountReportDesigner({ root, template, composition, fonts })`, reads `designer.documentJson()`, posts it to `/api/render`, previews the response and offers the download. |
+| `examples/shared/public/assets/demo.css` | Layout and styling for the demo pages. |
 | `examples/<language>/compose.yaml` | Starts `report-server` and the demo server. |
 
 Each server fills two slots in the pages: the language name (`<span data-demo-language></span>`)
@@ -116,13 +116,15 @@ Routes of the demo server:
 | `designer/` | The report designer v2.9.5 (browser script, stylesheet, fonts, schema). |
 | `sdk/typescript/` | The TypeScript SDK. |
 | `sdk/python/` | The Python SDK. |
-| `examples/typescript/` | The TypeScript demo: server, pages, assets and `compose.yaml`. |
-| `examples/python/` | The Python demo: server, pages, assets and `compose.yaml`. |
+| `examples/shared/public/` | The demo pages and assets, shared by all languages. |
+| `examples/typescript/` | The TypeScript demo: server and `compose.yaml`. |
+| `examples/python/` | The Python demo: server and `compose.yaml`. |
 | `shared/examples/` | Example templates with sample data for reports, labels and receipts. |
 | `shared/template.json`, `shared/data.json` | The shared invoice template and data. |
 
 Each language has its own compose file. A new language adds `sdk/<language>/` and
-`examples/<language>/`. It does not change the others.
+`examples/<language>/`. It uses the pages in `examples/shared/public/` and does not change
+the others.
 
 ## Licence
 

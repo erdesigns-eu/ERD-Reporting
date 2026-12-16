@@ -30,7 +30,7 @@ import {
 } from '../../sdk/typescript/src/index.ts';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url));
-const PUBLIC_DIR = join(ROOT, 'examples', 'typescript', 'public');
+const PUBLIC_DIR = join(ROOT, 'examples', 'shared', 'public');
 const DESIGNER_DIR = join(ROOT, 'designer');
 const EXAMPLES_DIR = join(ROOT, 'shared', 'examples');
 const EXAMPLE_KINDS = new Set(['reports', 'labels', 'receipts']);
