@@ -36,8 +36,8 @@ const CONFIGS = {
     unit: ['label', 'labels'],
     outputs: (template) => {
       const list = [
+        { format: 'pdf', label: 'PDF (preview)' },
         { format: 'png', label: 'PNG (preview)' },
-        { format: 'pdf', label: 'PDF' },
       ];
       const language = template?.target?.language;
       if (typeof language === 'string' && ['zpl', 'tspl', 'epl2', 'dymo', 'cpcl'].includes(language)) {
@@ -52,8 +52,8 @@ const CONFIGS = {
     templateButton: false,
     unit: ['receipt', 'receipts'],
     outputs: [
+      { format: 'pdf', label: 'PDF (preview)' },
       { format: 'png', label: 'PNG (preview)' },
-      { format: 'pdf', label: 'PDF' },
       { format: 'escpos', label: 'ESC/POS (printer job)' },
     ],
   },
