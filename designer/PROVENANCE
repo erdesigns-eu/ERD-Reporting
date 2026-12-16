@@ -1,7 +1,7 @@
-release=designer-v2.9.5
+release=designer-v2.9.6
 component=designer
-published_at=20261130T182035Z
-commit=7d99f1db252b2bc3e227a9f3787f6e43990c38d8
+published_at=20261216T190123Z
+commit=2c11a3f6653b56f75c9499b677a7b5a12792df92
 built_on=macos
-tree=67472949026032eb7ce4c8ac2bf26da0098a946c
+tree=f68dca30a9eeabd188dbee16110aee0fdaec5396
 hub_protocol_version=1

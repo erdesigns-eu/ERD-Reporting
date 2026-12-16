@@ -11,7 +11,7 @@
 // Routes:
 //   GET  /, /reports, /labels, /receipts   the demo pages
 //   GET  /assets/*                          demo stylesheet and page script
-//   GET  /designer/*                        vendored designer v2.9.5 and fonts
+//   GET  /designer/*                        vendored designer v2.9.6 and fonts
 //   GET  /api/examples/:kind                example templates with sample data
 //   POST /api/render                        { template, data, format } -> bytes
 
@@ -627,7 +627,7 @@ internal sealed class DemoServer
         return Path.GetRelativePath(_root, path).Replace('\\', '/');
     }
 
-    /// <summary>Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`).</summary>
+    /// <summary>Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`).</summary>
     private string ReadDesignerVersion()
     {
         string[] lines;
@@ -728,7 +728,7 @@ internal sealed class DemoServer
         }
     }
 
-    /// <summary>Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`.</summary>
+    /// <summary>Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`.</summary>
     private static string FormatVersionBadge(string designer, string sdk, string server)
     {
         var serverPart = string.IsNullOrEmpty(server) ? "ERD-Report Server ?" : "ERD-Report Server " + server;

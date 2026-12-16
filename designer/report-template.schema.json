@@ -175,7 +175,7 @@
         },
         "language": {
           "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/LabelLanguage",
-          "description": "The printer language a label job is written in: zpl (Zebra), tspl (TSC), epl2 (Eltron/Zebra) or dymo (LabelWriter). One template, one language."
+          "description": "The printer language a label job is written in: zpl (Zebra), tspl (TSC), epl2 (Eltron/Zebra), cpcl (Zebra mobile/desktop) or dymo (LabelWriter). One template, one language."
         },
         "density": {
           "type": "number",
@@ -345,6 +345,7 @@
             "properties": {
               "language": {
                 "enum": [
+                  "cpcl",
                   "epl2",
                   "zpl"
                 ]
@@ -1090,6 +1091,11 @@
           "$ref": "#/$defs/identifier",
           "x-erd-references": "AssetIdentifiers",
           "description": "The asset this image shows, by the id declared under the template's assets."
+        },
+        "posterAssetId": {
+          "$ref": "#/$defs/identifier",
+          "x-erd-references": "AssetIdentifiers",
+          "description": "The image a model3d element shows in every output that cannot carry a 3D annotation, and under the annotation (drawn as page content) until it is activated, by the id declared under the template's assets."
         },
         "fit": {
           "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/ImageFit",
@@ -1878,6 +1884,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "publication",
                   "pzn",
@@ -2024,6 +2031,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "publication",
                   "pzn",
@@ -2175,6 +2183,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "publication",
                   "pzn",
@@ -2333,6 +2342,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -2488,6 +2498,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -2650,6 +2661,7 @@
                   "paletteName",
                   "parameters",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -2813,6 +2825,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -2973,6 +2986,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -3125,6 +3139,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -3269,6 +3284,7 @@
                   "paletteName",
                   "parameters",
                   "pathData",
+                  "posterAssetId",
                   "repeatHeader",
                   "reportRef",
                   "rowFields",
@@ -3415,6 +3431,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -3577,6 +3594,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -3745,6 +3763,7 @@
                   "paletteName",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -3915,6 +3934,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4063,6 +4083,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4227,6 +4248,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4394,6 +4416,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4555,6 +4578,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4713,6 +4737,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -4859,6 +4884,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -5016,6 +5042,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -5177,6 +5204,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -5341,6 +5369,7 @@
                   "parameters",
                   "pathData",
                   "payment",
+                  "posterAssetId",
                   "postpac",
                   "processDuplicates",
                   "processDuplicatesTarget",
@@ -5365,6 +5394,177 @@
                   "showRowTotals",
                   "showText",
                   "sides",
+                  "size",
+                  "sortFields",
+                  "spans",
+                  "sparkline",
+                  "sscc",
+                  "starPoints",
+                  "startBand",
+                  "startOffset",
+                  "startPageNumber",
+                  "strikethrough",
+                  "style",
+                  "summary",
+                  "swissQrBill",
+                  "tag",
+                  "tailLength",
+                  "text",
+                  "textDirection",
+                  "textFit",
+                  "thickness",
+                  "tipLength",
+                  "titles",
+                  "tocTitle",
+                  "totalAreaStyleName",
+                  "totalRows",
+                  "totalText",
+                  "trimming",
+                  "underline",
+                  "valueAxis",
+                  "valueExpression",
+                  "verticalAlign",
+                  "verticalLineWidth",
+                  "vin",
+                  "wrap",
+                  "xlsxFormat"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "model3d"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "assetId",
+              "posterAssetId"
+            ],
+            "propertyNames": {
+              "not": {
+                "enum": [
+                  "align",
+                  "anchor",
+                  "arrowHeight",
+                  "arrowWidth",
+                  "autoWidth",
+                  "background",
+                  "barcodeKind",
+                  "bold",
+                  "canGrow",
+                  "canShrink",
+                  "captionExpression",
+                  "categoryAxis",
+                  "cellHeight",
+                  "cellHorizontalSpacing",
+                  "cellPadding",
+                  "cellSizeMode",
+                  "cellVerticalSpacing",
+                  "cellWidth",
+                  "cepnet",
+                  "chartKind",
+                  "checkDigit",
+                  "checkState",
+                  "children",
+                  "color",
+                  "columnAutoWidth",
+                  "columnFields",
+                  "columnWidth",
+                  "columns",
+                  "composite",
+                  "concavity",
+                  "cornerRadius",
+                  "crossTabLayout",
+                  "crossTabPrint",
+                  "customGlyphs",
+                  "dataAreaStyleName",
+                  "dataFields",
+                  "dataSource",
+                  "direction",
+                  "embed",
+                  "endBand",
+                  "endOffset",
+                  "evenStyleName",
+                  "expression",
+                  "fill",
+                  "fillRule",
+                  "fillet",
+                  "filter",
+                  "fit",
+                  "font",
+                  "format",
+                  "fullAscii",
+                  "generateOwnPages",
+                  "glyphAlignment",
+                  "glyphSize",
+                  "glyphStyle",
+                  "grandTotalText",
+                  "gs1DigitalLink",
+                  "headerAreaStyleName",
+                  "headerRows",
+                  "hibc",
+                  "horizontalLineWidth",
+                  "identcode",
+                  "italic",
+                  "keepTogether",
+                  "legendAlign",
+                  "legendBorder",
+                  "legendGap",
+                  "legendOverflow",
+                  "legendPadding",
+                  "legendPosition",
+                  "leitcode",
+                  "levelDefault",
+                  "levels",
+                  "lineSpacing",
+                  "maxLines",
+                  "maxNestingLevel",
+                  "minSize",
+                  "moduleWidth",
+                  "nullValueText",
+                  "oddStyleName",
+                  "opacity",
+                  "padding",
+                  "pageRange",
+                  "palette",
+                  "paletteName",
+                  "parameters",
+                  "pathData",
+                  "payment",
+                  "postpac",
+                  "processDuplicates",
+                  "processDuplicatesTarget",
+                  "publication",
+                  "pzn",
+                  "qrErrorCorrection",
+                  "repeatHeader",
+                  "reportRef",
+                  "rowFields",
+                  "rowHeaderWidth",
+                  "rowHeight",
+                  "runningBand",
+                  "segmentWidth",
+                  "series",
+                  "seriesBy",
+                  "seriesSorting",
+                  "seriesTemplate",
+                  "shape",
+                  "showColumnGrandTotals",
+                  "showColumnTotals",
+                  "showRowGrandTotals",
+                  "showRowTotals",
+                  "showText",
+                  "sides",
+                  "signatureOptions",
                   "size",
                   "sortFields",
                   "spans",
@@ -10236,6 +10436,18 @@
         "peppol": {
           "$ref": "#/$defs/peppolExportOptions",
           "description": "Peppol BIS Billing 3.0 export settings; an absent block means a request for this format is refused."
+        },
+        "facturX": {
+          "$ref": "#/$defs/facturXExportOptions",
+          "description": "Factur-X / ZUGFeRD EN 16931 export settings; an absent block means a request for this format is refused."
+        },
+        "iso20022": {
+          "$ref": "#/$defs/iso20022ExportOptions",
+          "description": "ISO 20022 payment-message export settings; an absent block means a request for this format is refused."
+        },
+        "tabular": {
+          "$ref": "#/$defs/tabularExportOptions",
+          "description": "The table and options of a CSV, TSV or JSON export; an absent block means a request for one of those formats is refused."
         }
       }
     },
@@ -10285,6 +10497,18 @@
         "pdfUACompatibility": {
           "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/PdfUACompatibility",
           "description": "The PDF/UA version the document conforms to (DevExpress PdfUACompatibility)."
+        },
+        "pdfTransparencyHandling": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/PdfTransparencyHandling",
+          "description": "How a PDF/A-1 export handles transparency: refuse the render or flatten each transparent paint range to an opaque image. Meaningful only with pdfACompatibility pdfA1a or pdfA1b; any other profile refuses a non-default value."
+        },
+        "pdfAttachments": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "$ref": "#/$defs/pdfAttachment"
+          },
+          "description": "The embedded files the PDF carries, each a slot that declares the file's identity and names the request resource that supplies its bytes. Allowed with PDF/A-3a, 3b, 3u, PDF/A-4, 4f and 4e only; the request cannot add or remove a slot."
         },
         "imageQuality": {
           "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/PdfJpegImageQuality",
@@ -10910,6 +11134,10 @@
           "minLength": 1,
           "description": "Peppol profile: 01 for Billing, 02 for Billing with Response (D-095 Q5)."
         },
+        "customization": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/PeppolCustomization",
+          "description": "Which specification the document follows: Peppol BIS Billing 3.0 (UBL), or XRechnung 3.0 as UBL or CII."
+        },
         "embedPdf": {
           "type": "boolean",
           "description": "Whether the report's PDF rendition is embedded as an additional document (D-095 Q6)."
@@ -10934,6 +11162,146 @@
           "type": "string",
           "minLength": 1,
           "description": "An EREL expression for the attachment description (BT-123); absent omits it."
+        }
+      }
+    },
+    "tabularExportOptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The table a CSV, TSV or JSON export projects and the options that format applies to it. One shared block serves the three formats; a member a format cannot honour is refused rather than ignored (documentation/14_reports/REPORT_OUTPUT_EXPANSION_PLAN.md, CSV and TSV).",
+      "required": [
+        "table"
+      ],
+      "properties": {
+        "table": {
+          "$ref": "#/$defs/identifier",
+          "description": "Identifier of the table element this export projects. It must name exactly one table in the template and its subreports; a cross-tab is refused."
+        },
+        "header": {
+          "type": "boolean",
+          "description": "Write the table's header row once, before its data rows. The header repeated on a continuation page is not written twice."
+        },
+        "totals": {
+          "type": "boolean",
+          "description": "Include the table's total rows after its data rows; a table laid out more than once writes each placement's total rows after that placement's data rows."
+        },
+        "nullText": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Text a CSV or TSV field carries when its cell's value is null and its printed text is empty; absent writes an empty field. JSON preserves null instead."
+        },
+        "lineEnding": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/TabularLineEnding",
+          "description": "The line ending CSV and TSV rows use: CRLF, the default, or LF. JSON refuses the member."
+        },
+        "quote": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/TabularQuote",
+          "description": "CSV quoting: minimal, the default, or all. TSV and JSON refuse the member because they do not quote."
+        },
+        "bom": {
+          "type": "boolean",
+          "description": "Write a UTF-8 byte-order mark before a CSV or TSV file. JSON refuses the member."
+        },
+        "formulaGuard": {
+          "type": "boolean",
+          "description": "Prefix a CSV or TSV field whose first character is =, +, -, @, a tab or a carriage return with an apostrophe, so a spreadsheet reads it as text. The default preserves the data. JSON refuses the member."
+        },
+        "typedValues": {
+          "type": "boolean",
+          "description": "Write a JSON cell's typed value when it has one; false writes its formatted text as a string. CSV and TSV always write text and refuse the member."
+        },
+        "pretty": {
+          "type": "boolean",
+          "description": "Indent JSON with two spaces; false writes one line. CSV and TSV refuse the member."
+        }
+      }
+    },
+    "facturXExportOptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Factur-X / ZUGFeRD EN 16931 output settings: the shared invoice mapping, the profile and the PDF/A-3b carrier (documentation/14_reports/FACTURX_OUTPUT.md, Options).",
+      "properties": {
+        "source": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/FacturXSource",
+          "description": "Where the business-term model comes from: the mapping over the report data, or the canonical model itself."
+        },
+        "mapping": {
+          "type": "object",
+          "description": "The mapping object keyed by BT-/BG- identifier, or the canonical model when source is model; its values are EREL expressions or literals."
+        },
+        "profile": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/FacturXProfile",
+          "description": "Factur-X conformance profile: minimum, basicwl, basic, en16931, extended or xrechnung."
+        },
+        "ciiProfile": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/FacturXCiiProfile",
+          "description": "The CII schema the document must validate against: facturx (the Factur-X EN 16931 XSD, unbounded BG-3) or cend16b (the CEN D16B subset, at most one ram:InvoiceReferencedDocument, more is refused with EFACTURX_LIMIT)."
+        },
+        "projectName": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The name written beside the project reference BT-11 (ram:Name of ram:SpecifiedProcuringProject): the CII schema requires one with the project ID and EN 16931 has no term for it. Absent writes \"Project reference\". A literal, not an expression; ignored when the document carries no BT-11."
+        }
+      }
+    },
+    "pdfAttachment": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "One embedded file the PDF carries: its identity and the resource key whose bytes the request supplies. The bytes never travel in the template.",
+      "required": [
+        "filename",
+        "mediaType",
+        "relationship",
+        "resourceKey"
+      ],
+      "properties": {
+        "resourceKey": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The key under which the render request's resources supply this attachment's bytes. The template never opens a path or a URL for an attachment."
+        },
+        "filename": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The file name the reader shows: NFC, no path separator, control character or bidi control, unique across the document without regard to ASCII case."
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The file's media type, a type/subtype token without parameters; it is written as the embedded file stream's subtype and is never corrected silently."
+        },
+        "relationship": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/PdfAttachmentRelationship",
+          "description": "What the embedded file means to the document (`/AFRelationship`). PDF/A-3 allows source, data, alternative, supplement and unspecified; the PDF 2.0 values are for PDF/A-4 and later."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the file is, for the reader (`/Desc`); XML 1.0 text."
+        },
+        "schema": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The resource key of a RELAX NG schema associated with the document (PDF/A-4 and later only), written as an Associated File with relationship schema."
+        }
+      }
+    },
+    "iso20022ExportOptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "ISO 20022 payment-message output settings: which message to write and the mapping that builds it from the report data (documentation/14_reports/ISO20022_OUTPUT.md, Options).",
+      "required": [
+        "mapping",
+        "message"
+      ],
+      "properties": {
+        "message": {
+          "$ref": "https://erd.design/schemas/report-template/vocabulary.json#/$defs/Iso20022Message",
+          "description": "Which message to write: pain001, pain008, camt053 or camt054."
+        },
+        "mapping": {
+          "type": "object",
+          "description": "The mapping object whose members mirror the message (documentation/14_reports/ISO20022_OUTPUT.md, Mapping); its values are EREL expressions, and a group member carries a source expression and the row members."
         }
       }
     },

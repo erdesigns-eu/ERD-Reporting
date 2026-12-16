@@ -13,7 +13,7 @@
 # Routes:
 #   GET  /, /reports, /labels, /receipts   the demo pages
 #   GET  /assets/*                          demo stylesheet and page script
-#   GET  /designer/*                        vendored designer v2.9.5 and fonts
+#   GET  /designer/*                        vendored designer v2.9.6 and fonts
 #   GET  /api/examples/:kind                example templates with sample data
 #   POST /api/render                        { template, data, format } -> bytes
 
@@ -153,7 +153,7 @@ def load_examples(kind)
   end
 end
 
-# Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`).
+# Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`).
 def read_designer_version
   text = begin
     File.read(File.join(DESIGNER_DIR, 'PROVENANCE'))
@@ -219,7 +219,7 @@ class ServerVersionReader
   end
 end
 
-# Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`.
+# Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`.
 def format_version_badge(designer, sdk, server)
   server_part = server.nil? || server.empty? ? 'ERD-Report Server ?' : "ERD-Report Server #{server}"
   "Designer v#{designer} · SDK #{sdk} · #{server_part}"

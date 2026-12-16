@@ -11,7 +11,7 @@
 // Routes:
 //   GET  /, /reports, /labels, /receipts   the demo pages
 //   GET  /assets/*                          demo stylesheet and page script
-//   GET  /designer/*                        vendored designer v2.9.5 and fonts
+//   GET  /designer/*                        vendored designer v2.9.6 and fonts
 //   GET  /api/examples/:kind                example templates with sample data
 //   POST /api/render                        { template, data, format } -> bytes
 
@@ -310,7 +310,7 @@ public final class ErdReportingDemo {
         return examples;
     }
 
-    /** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`). */
+    /** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`). */
     private String readDesignerVersion() {
         List<String> lines;
         try {
@@ -380,7 +380,7 @@ public final class ErdReportingDemo {
         }
     }
 
-    /** Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
+    /** Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
     private static String formatVersionBadge(String designer, String sdk, String server) {
         String serverPart = server == null || server.isEmpty() ? "ERD-Report Server ?" : "ERD-Report Server " + server;
         return "Designer v" + designer + " · SDK " + sdk + " · " + serverPart;

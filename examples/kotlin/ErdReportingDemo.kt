@@ -12,7 +12,7 @@
 // Routes:
 //   GET  /, /reports, /labels, /receipts   the demo pages
 //   GET  /assets/*                          demo stylesheet and page script
-//   GET  /designer/*                        vendored designer v2.9.5 and fonts
+//   GET  /designer/*                        vendored designer v2.9.6 and fonts
 //   GET  /api/examples/:kind                example templates with sample data
 //   POST /api/render                        { template, data, format } -> bytes
 
@@ -386,7 +386,7 @@ private class DemoServer(private val root: Path, private val client: ReportClien
 
     private fun showPath(path: Path): String = root.relativize(path).toString().replace('\\', '/')
 
-    /** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`). */
+    /** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`). */
     private fun readDesignerVersion(): String {
         val lines = try {
             Files.readAllLines(designerDir.resolve("PROVENANCE"), StandardCharsets.UTF_8)
@@ -451,7 +451,7 @@ private class ServerVersionReader(private val client: ReportClient) {
     }
 }
 
-/** Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
+/** Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
 private fun formatVersionBadge(designer: String, sdk: String, server: String): String {
     val serverPart = if (server.isEmpty()) "ERD-Report Server ?" else "ERD-Report Server $server"
     return "Designer v$designer · SDK $sdk · $serverPart"

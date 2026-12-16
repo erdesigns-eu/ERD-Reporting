@@ -9,7 +9,7 @@
  * Routes:
  *   GET  /, /reports, /labels, /receipts   the demo pages
  *   GET  /assets/*                          demo stylesheet and page script
- *   GET  /designer/*                        vendored designer v2.9.5 and fonts
+ *   GET  /designer/*                        vendored designer v2.9.6 and fonts
  *   GET  /api/examples/:kind                example templates with sample data
  *   POST /api/render                        { template, data, format } -> bytes
  */
@@ -208,7 +208,7 @@ export interface DemoVersions {
   server?: string;
 }
 
-/** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`). */
+/** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`). */
 async function readDesignerVersion(): Promise<string> {
   let text: string;
   try {
@@ -266,7 +266,7 @@ function createServerVersionReader(client: ReportClient): () => Promise<string |
   };
 }
 
-/** Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
+/** Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
 export function formatVersionBadge(versions: DemoVersions): string {
   return [
     `Designer v${versions.designer}`,

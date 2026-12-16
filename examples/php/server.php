@@ -16,7 +16,7 @@ declare(strict_types=1);
  * Routes:
  *   GET  /, /reports, /labels, /receipts   the demo pages
  *   GET  /assets/*                          demo stylesheet and page script
- *   GET  /designer/*                        vendored designer v2.9.5 and fonts
+ *   GET  /designer/*                        vendored designer v2.9.6 and fonts
  *   GET  /api/examples/:kind                example templates with sample data
  *   POST /api/render                        { template, data, format } -> bytes
  */
@@ -146,7 +146,7 @@ function load_examples(string $kind): array
     return $examples;
 }
 
-/** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`). */
+/** Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`). */
 function read_designer_version(): string
 {
     $text = @file_get_contents(DESIGNER_DIR . '/PROVENANCE');
@@ -189,7 +189,7 @@ function read_server_version(Client $client): ?string
     return is_string($version) && $version !== '' ? $version : null;
 }
 
-/** Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
+/** Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`. */
 function format_version_badge(string $designer, string $sdk, ?string $server): string
 {
     $serverPart = $server !== null && $server !== '' ? 'ERD-Report Server ' . $server : 'ERD-Report Server ?';

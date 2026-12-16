@@ -9,7 +9,7 @@
 //
 //	GET  /, /reports, /labels, /receipts   the demo pages
 //	GET  /assets/*                          demo stylesheet and page script
-//	GET  /designer/*                        vendored designer v2.9.5 and fonts
+//	GET  /designer/*                        vendored designer v2.9.6 and fonts
 //	GET  /api/examples/:kind                example templates with sample data
 //	POST /api/render                        { template, data, format } -> bytes
 package main
@@ -198,7 +198,7 @@ func loadExamples(kind, root string) ([]any, error) {
 }
 
 // readDesignerVersion reads the designer version from designer/PROVENANCE
-// (`release=designer-v2.9.5`).
+// (`release=designer-v2.9.6`).
 func readDesignerVersion(root string) (string, error) {
 	text, err := os.ReadFile(filepath.Join(root, "designer", "PROVENANCE"))
 	if err != nil {
@@ -253,7 +253,7 @@ func (s *serverVersionReader) read() string {
 	return value
 }
 
-// formatVersionBadge builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`.
+// formatVersionBadge builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`.
 func formatVersionBadge(designer, sdk, server string) string {
 	serverPart := "ERD-Report Server ?"
 	if server != "" {

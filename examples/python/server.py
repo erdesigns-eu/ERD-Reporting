@@ -8,7 +8,7 @@ the report-server container named by ERD_REPORT_URL.
 Routes:
   GET  /, /reports, /labels, /receipts   the demo pages
   GET  /assets/*                          demo stylesheet and page script
-  GET  /designer/*                        vendored designer v2.9.5 and fonts
+  GET  /designer/*                        vendored designer v2.9.6 and fonts
   GET  /api/examples/:kind                example templates with sample data
   POST /api/render                        { template, data, format } -> bytes
 """
@@ -127,7 +127,7 @@ def load_examples(kind: str) -> list[Any]:
 
 
 def read_designer_version() -> str:
-    """Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.5`)."""
+    """Reads the designer version from designer/PROVENANCE (`release=designer-v2.9.6`)."""
     try:
         text = (DESIGNER_DIR / "PROVENANCE").read_text(encoding="utf-8")
     except OSError as error:
@@ -177,7 +177,7 @@ class ServerVersionReader:
 
 
 def format_version_badge(designer: str, sdk: str, server: str | None = None) -> str:
-    """Builds the badge text, e.g. `Designer v2.9.5 · SDK 1.3.0 · ERD-Report Server 1.3.0`."""
+    """Builds the badge text, e.g. `Designer v2.9.6 · SDK 1.3.0 · ERD-Report Server 1.3.0`."""
     server_part = f"ERD-Report Server {server}" if server else "ERD-Report Server ?"
     return f"Designer v{designer} · SDK {sdk} · {server_part}"
 
