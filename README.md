@@ -2,6 +2,8 @@
 
 Build reports, shipping labels and receipts into your app. Design a template in the browser, fill it with JSON data and generate a file using the ERD Reporting SDK for your language.
 
+> **No headless browser, no Node or JVM runtime** — powered by a deterministic C++ engine that renders PDF, Factur-X, Peppol, DOCX, XLSX, ZPL, DYMO and ESC/POS in under 40 ms with 64 barcode types.
+
 [Try the online demo](https://erdesigns.be/reporting?template=business-european-invoice) · [Latest downloads](#products-and-downloads) · [Licensing](#licensing)
 
 ![ERD Reporting designer with the European invoice template on the left and its sample data and PDF preview on the right](docs/designer.png)
